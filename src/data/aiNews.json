@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-27T19:44:05.573Z",
-  "from": "2026-10-28",
-  "to": "2026-11-27",
+  "updatedAt": "2026-11-28T18:36:25.409Z",
+  "from": "2026-10-29",
+  "to": "2026-11-28",
   "outlets": [
     {
       "domain": "apnews.com",
       "name": "AP News",
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
@@ -36,11 +36,29 @@
     {
       "domain": "gizmodo.com",
       "name": "Gizmodo",
-      "count": 44,
+      "count": 42,
       "error": null
     }
   ],
   "articles": [
+    {
+      "title": "Google Gemini may expose private emails to reviewers",
+      "description": "A researcher claims Google Gemini pulled private Gmail billing details into chats, and Google confirms some connected-app data may face human review.",
+      "url": "https://www.foxnews.com/tech/google-gemini-expose-private-emails-reviewers",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-11-27T13:38:58Z"
+    },
+    {
+      "title": "Necessities join gifts in Black Friday shopping carts as AI and higher costs steer spending",
+      "description": "Black Friday comes with a few twists this year. Brands and stores online and off have promoted heavy discounts all month. That's made the U.S. retail industry's version of the Super Bowl and the day once considered the holiday shopping…",
+      "url": "https://apnews.com/article/black-friday-shopping-ai-essentials-5e542ffd1f94f24e4ffb79d412223544",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": "ANNE D'INNOCENZIO",
+      "publishedAt": "2026-11-26T20:28:47Z"
+    },
     {
       "title": "Housefishing could fool you with AI real estate photos",
       "description": "Housefishing scams use AI real estate photos to fool buyers. Google Lens reverse image search and live video walkthroughs can help expose the fakes.",
@@ -2038,33 +2056,6 @@
       "domain": "gizmodo.com",
       "author": "Mike Pearl",
       "publishedAt": "2026-10-29T09:00:02Z"
-    },
-    {
-      "title": "Expert Judgement Can Be Easily Hacked by AI, Anthropic Study Finds",
-      "description": "In a recent study, 86% of participants followed Claude’s advice—but only a small fraction acknowledged the agent had played a role in their decision-making process.",
-      "url": "https://gizmodo.com/expert-judgement-can-be-easily-hacked-by-ai-anthropic-study-finds-2000832143",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-10-28T22:00:50Z"
-    },
-    {
-      "title": "China Is So Desperate for AI Memory That It’s Producing Chips With a 70% Failure Rate",
-      "description": "The country’s largest DRAM maker is expected to push ahead with limited production of advanced memory chips in the next two months.",
-      "url": "https://gizmodo.com/china-is-so-desperate-for-ai-memory-that-its-producing-chips-with-a-70-failure-rate-2000831791",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Bruce Gil",
-      "publishedAt": "2026-10-28T16:10:31Z"
-    },
-    {
-      "title": "How to get rid of unwanted AI on your phone",
-      "description": "Google AI Overviews can't be permanently turned off, but adding -AI to your searches and using the built-in Web filter can help bypass AI summaries.",
-      "url": "https://www.foxnews.com/tech/how-get-rid-unwanted-ai-your-phone",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-10-28T13:12:06Z"
     }
   ]
 }

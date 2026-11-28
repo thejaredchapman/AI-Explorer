@@ -1,57 +1,9 @@
 {
-  "updatedAt": "2026-11-27T19:44:07.976Z",
+  "updatedAt": "2026-11-28T18:36:26.771Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Claude Community x distritoQRO | Claude for Aerospace",
-          "start": "2026-11-27T23:30:00Z",
-          "allDay": false,
-          "city": "Claude Community x distritoQRO",
-          "address": "EGADE Business School Querétaro, Prol. Tecnológico, La Piedad, 76159 Santiago de Querétaro, Qro., Mexico",
-          "url": "https://luma.com/claudequeretaro"
-        },
-        {
-          "title": "Mumbai | Claude & Coffee",
-          "start": "2026-11-28T04:30:00Z",
-          "allDay": false,
-          "city": "Mumbai",
-          "address": null,
-          "url": "https://luma.com/claude-coffee"
-        },
-        {
-          "title": "Claude Community × HappyRobot Hackathon — Agents coaching agents",
-          "start": "2026-11-28T08:00:00Z",
-          "allDay": false,
-          "city": null,
-          "address": "HappyRobot Madrid Office, Madrid, Spain",
-          "url": "https://luma.com/claude-82uv"
-        },
-        {
-          "title": "Nairobi | Claude Impact Lab: Health",
-          "start": "2026-11-28T14:00:00Z",
-          "allDay": false,
-          "city": "Nairobi",
-          "address": "Hackhouse Africa, 124 Manyani East Rd, Nairobi",
-          "url": "https://luma.com/claude-ptdd"
-        },
-        {
-          "title": "Bogota | Claude Workshop | Claude for Robotics",
-          "start": "2026-11-28T14:00:00Z",
-          "allDay": false,
-          "city": "Bogota",
-          "address": null,
-          "url": "https://luma.com/claude-4sxc"
-        },
-        {
-          "title": "Mexico City | Claude Build Day At UniconHub Hack",
-          "start": "2026-11-28T15:00:00Z",
-          "allDay": false,
-          "city": "Mexico City",
-          "address": "Sandbox Hub, Luis G. Urbina 4-dpto. 103, Polanco, Polanco IV Secc, Miguel Hidalgo, 11550 Ciudad de México, CDMX, Mexico",
-          "url": "https://luma.com/claude-unicon-hack"
-        },
         {
           "title": "Byron Bay | Claude Meetup - Touch Grass + Coffee @ The Farm",
           "start": "2026-11-28T23:00:00Z",
@@ -582,7 +534,7 @@
         },
         {
           "title": "Osaka | Claude Code Meetup",
-          "start": "2026-12-11T10:00:00Z",
+          "start": "2026-12-11T09:45:00Z",
           "allDay": false,
           "city": "Osaka",
           "address": "North Gate Building, 3-chōme-1-3 Umeda, Kita Ward, Osaka, 530-0001, Japan",
@@ -643,6 +595,54 @@
           "city": "Austin",
           "address": null,
           "url": "https://luma.com/claude-s10y"
+        },
+        {
+          "title": "Detroit | Claude Community x Tavily Build Day",
+          "start": "2026-12-12T17:00:00Z",
+          "allDay": false,
+          "city": "Detroit",
+          "address": null,
+          "url": "https://luma.com/claude-detroit-tavily"
+        },
+        {
+          "title": "New York | Claude community x Tavily",
+          "start": "2026-12-12T18:00:00Z",
+          "allDay": false,
+          "city": "New York",
+          "address": null,
+          "url": "https://luma.com/claude-uryj"
+        },
+        {
+          "title": "San Diego | Claude Community Meetup: AI × Biology",
+          "start": "2026-12-15T01:30:00Z",
+          "allDay": false,
+          "city": "San Diego",
+          "address": null,
+          "url": "https://luma.com/claude-cima"
+        },
+        {
+          "title": "Stuttgart | Claude Workshop",
+          "start": "2026-12-15T16:30:00Z",
+          "allDay": false,
+          "city": "Stuttgart",
+          "address": null,
+          "url": "https://luma.com/claude-es9s"
+        },
+        {
+          "title": "London | Claude After Hours: Cybersecurity Edition",
+          "start": "2026-12-16T18:00:00Z",
+          "allDay": false,
+          "city": "London",
+          "address": null,
+          "url": "https://luma.com/claude-yo9o"
+        },
+        {
+          "title": "Boulder | Claude Meetup",
+          "start": "2026-12-17T00:45:00Z",
+          "allDay": false,
+          "city": "Boulder",
+          "address": null,
+          "url": "https://luma.com/claude-rw7u"
         }
       ],
       "error": null

@@ -1,57 +1,9 @@
 {
-  "updatedAt": "2026-11-28T18:36:26.771Z",
+  "updatedAt": "2026-11-29T18:57:35.707Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Byron Bay | Claude Meetup - Touch Grass + Coffee @ The Farm",
-          "start": "2026-11-28T23:00:00Z",
-          "allDay": false,
-          "city": "Byron Bay",
-          "address": "The Farm Byron Bay, 11 Ewingsdale Rd, Ewingsdale NSW 2481, Australia",
-          "url": "https://luma.com/claude-e5e8"
-        },
-        {
-          "title": "Durham | Claude Meetup - Job Edition",
-          "start": "2026-11-28T23:00:00Z",
-          "allDay": false,
-          "city": "Durham",
-          "address": "324 Blackwell St ste 900, Durham, NC 27701, USA",
-          "url": "https://luma.com/claude-f2wa"
-        },
-        {
-          "title": "Sapporo | Claude Meetup",
-          "start": "2026-11-29T04:00:00Z",
-          "allDay": false,
-          "city": "Sapporo",
-          "address": "TKP Sapporo Conference Centre, Japan, 〒060-0003 Hokkaido, Sapporo, Chuo Ward, Kita 3 Jōnishi, 3-chōme−1−６ 札幌小暮ビル 6~7階（事務所：7階",
-          "url": "https://luma.com/claude-ne4b"
-        },
-        {
-          "title": "Aridagawa | Claude Code Meetup",
-          "start": "2026-11-29T04:30:00Z",
-          "allDay": false,
-          "city": "Aridagawa",
-          "address": "有田川町地域交流センター ALEC, 和歌山県有田郡有田川町下津野704",
-          "url": "https://luma.com/claude-whye"
-        },
-        {
-          "title": "Fukuoka | Claude Meetup",
-          "start": "2026-11-29T07:00:00Z",
-          "allDay": false,
-          "city": "Fukuoka",
-          "address": "Fukuoka Growth Next, 2-chōme-6-11 Daimyō, Chuo Ward, Fukuoka, 810-0041, Japan",
-          "url": "https://luma.com/claude-ah22"
-        },
-        {
-          "title": "Bhopal | Claude Code Workshop for Government Officials",
-          "start": "2026-11-29T11:30:00Z",
-          "allDay": false,
-          "city": "Bhopal",
-          "address": null,
-          "url": "https://luma.com/claude-4xxl"
-        },
         {
           "title": "Sydney | Claude Artifacts Workshop",
           "start": "2026-11-30T05:30:00Z",
@@ -643,6 +595,54 @@
           "city": "Boulder",
           "address": null,
           "url": "https://luma.com/claude-rw7u"
+        },
+        {
+          "title": "Sydney | Claude for Developers Meetup",
+          "start": "2026-12-17T06:30:00Z",
+          "allDay": false,
+          "city": "Sydney",
+          "address": null,
+          "url": "https://luma.com/claude-2scy"
+        },
+        {
+          "title": "Anchorage | Claude Code Workshop",
+          "start": "2026-12-19T01:00:00Z",
+          "allDay": false,
+          "city": "Anchorage",
+          "address": "UAA Consortium Library, LIB 307, Anchorage, Alaska",
+          "url": "https://luma.com/claude-fxc8"
+        },
+        {
+          "title": "Kagoshima | Claude Meetup",
+          "start": "2026-12-19T04:00:00Z",
+          "allDay": false,
+          "city": "Kagoshima",
+          "address": "Mark Maizan, 9-15 Meizanchō, Kagoshima, 892-0821, Japan",
+          "url": "https://luma.com/claude-mwg1"
+        },
+        {
+          "title": "Sendai | Claude Meetup",
+          "start": "2026-12-19T06:00:00Z",
+          "allDay": false,
+          "city": "Sendai",
+          "address": "enspace, 1-chōme-4-9 Kokubunchō, Aoba Ward, Sendai, Miyagi 980-0803, Japan",
+          "url": "https://luma.com/claude-69y4"
+        },
+        {
+          "title": "Barcelona | Claude & Coffee (Women in Tech) / Holiday Edition",
+          "start": "2026-12-19T09:00:00Z",
+          "allDay": false,
+          "city": "Barcelona",
+          "address": null,
+          "url": "https://luma.com/claude-ip78"
+        },
+        {
+          "title": "Fukuoka | Claude Demo Night",
+          "start": "2026-12-19T09:30:00Z",
+          "allDay": false,
+          "city": "Fukuoka",
+          "address": "G's ACADEMY, Japan, 〒810-0041 Fukuoka, Chuo Ward, Daimyō, 1-chōme−3−４１ Prio.Daimyo.Bld, 1F",
+          "url": "https://luma.com/claude-zi15"
         }
       ],
       "error": null

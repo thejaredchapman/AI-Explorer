@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T18:36:25.409Z",
-  "from": "2026-10-29",
-  "to": "2026-11-28",
+  "updatedAt": "2026-11-29T18:57:34.334Z",
+  "from": "2026-10-30",
+  "to": "2026-11-29",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -18,13 +18,13 @@
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 61,
+      "count": 64,
       "error": null
     },
     {
       "domain": "bloomberg.com",
       "name": "Bloomberg",
-      "count": 14,
+      "count": 15,
       "error": null
     },
     {
@@ -36,11 +36,47 @@
     {
       "domain": "gizmodo.com",
       "name": "Gizmodo",
-      "count": 42,
+      "count": 36,
       "error": null
     }
   ],
   "articles": [
+    {
+      "title": "You can fight back against AI this Christmas by shopping at local small businesses",
+      "description": "Small Business Saturday lands Nov. 28, and 70% of small business owners say holiday spending will impact their ability to grow in 2027, a survey says.",
+      "url": "https://www.foxnews.com/opinion/fight-back-against-ai-christmas-shopping-local-small-businesses",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Carol Roth",
+      "publishedAt": "2026-11-28T12:00:14Z"
+    },
+    {
+      "title": "OpenAI says Apple pressured suppliers to shun its devices",
+      "description": "OpenAI accuses Apple of pressuring suppliers and stifling talent while Apple claims OpenAI stole confidential files in a widening trade secrets fight.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": "Bloomberg",
+      "publishedAt": "2026-11-28T05:00:22Z"
+    },
+    {
+      "title": "Fox News AI Newsletter: Locals 'never seen nothing like' hulking Meta data center",
+      "description": "Stay up to date on the latest AI technology advancements and learn about the challenges and opportunities AI presents now and for the future.",
+      "url": "https://www.foxnews.com/tech/ai-newsletter-locals-never-seen-nothing-like-hulking-meta-data-center",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Fox News Staff",
+      "publishedAt": "2026-11-27T19:10:21Z"
+    },
+    {
+      "title": "AI bionic eye breakthrough could help restore sight",
+      "description": "An AI bionic eye trained on a blind man's brain responses helped UC Santa Barbara researchers produce more predictable phosphenes with less current.",
+      "url": "https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-11-27T18:45:13Z"
+    },
     {
       "title": "Google Gemini may expose private emails to reviewers",
       "description": "A researcher claims Google Gemini pulled private Gmail billing details into chats, and Google confirms some connected-app data may face human review.",
@@ -2002,60 +2038,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-10-30T13:00:50Z"
-    },
-    {
-      "title": "Amazon’s $42.4 Billion Cash Burn Delivers Final Blow In a Rough Week For AI",
-      "description": "Only one of the four AI hyperscalers reported positive free cash flow in this round of earnings.",
-      "url": "https://gizmodo.com/amazons-42-4-billion-cash-burn-delivers-final-blow-in-a-rough-week-for-ai-2000832754",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Ece Yildirim",
-      "publishedAt": "2026-10-29T23:51:29Z"
-    },
-    {
-      "title": "AI Company’s Stock Craters After Admitting Its Bitcoin Is Stuck on an Exchange Nobody’s Heard of",
-      "description": "Datavault AI disclosed it has been unable to withdraw roughly $65 million worth of bitcoin from an obscure exchange for four months.",
-      "url": "https://gizmodo.com/ai-companys-stock-craters-after-admitting-its-bitcoin-is-stuck-on-an-exchange-nobodys-heard-of-2000832481",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Kyle Torpey",
-      "publishedAt": "2026-10-29T21:30:07Z"
-    },
-    {
-      "title": "Google Eats Its Own Tail (and Profits) With AI Summaries as Stock Price Plunges",
-      "description": "The one thing that can maybe slow the roll of AI: losing money.",
-      "url": "https://gizmodo.com/google-eats-its-own-tail-and-profits-with-ai-summaries-as-stock-price-plunges-2000832600",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "AJ Dellinger",
-      "publishedAt": "2026-10-29T20:50:51Z"
-    },
-    {
-      "title": "A Woman Asked ChatGPT How to Get Off Her Seizure Meds. Her Family Says It Killed Her",
-      "description": "\"Bowen’s death is what happens when companies race one another and ship a product faster than they can control it,\" the family's lawyers said Tuesday.",
-      "url": "https://gizmodo.com/a-woman-asked-chatgpt-how-to-get-off-her-seizure-meds-her-family-says-it-killed-her-2000832591",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Ed Cara",
-      "publishedAt": "2026-10-29T20:40:54Z"
-    },
-    {
-      "title": "Intel Community Reportedly Tied Trump’s Favorite AI Boss to a Chinese Spy",
-      "description": "Nvidia CEO Jensen Huang has lobbied fiercely with the U.S. government to curb restrictions on the sale of powerful AI chips to China.",
-      "url": "https://gizmodo.com/nvidia-ceo-jensen-huang-tied-to-chinese-spy-trump-2000832476",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-10-29T16:20:17Z"
-    },
-    {
-      "title": "The Biggest Benchmark in AI Just Updated, Dealing a Major Blow to a Chinese Contender",
-      "description": "Kimi K3.1 Pro is no longer the fourth best AI model in the world.",
-      "url": "https://gizmodo.com/the-biggest-benchmark-in-ai-just-updated-dealing-a-major-blow-to-a-chinese-contender-2000832292",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Mike Pearl",
-      "publishedAt": "2026-10-29T09:00:02Z"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T18:57:34.334Z",
-  "from": "2026-10-30",
-  "to": "2026-11-29",
+  "updatedAt": "2026-11-30T23:50:12.483Z",
+  "from": "2026-10-31",
+  "to": "2026-11-30",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -12,13 +12,13 @@
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 7,
+      "count": 9,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 64,
+      "count": 62,
       "error": null
     },
     {
@@ -36,11 +36,56 @@
     {
       "domain": "gizmodo.com",
       "name": "Gizmodo",
-      "count": 36,
+      "count": 33,
       "error": null
     }
   ],
   "articles": [
+    {
+      "title": "Will AI kill the stop-motion star? This director says it’s up to you | CNN Business",
+      "description": "Ask an AI chatbot what the Oscar frontrunner is for best animated feature and the answer is “Wildwood.” That’s a bit ironic, since the film is defiantly anti-AI, using 233 puppets with 142,030 interchangeable facial expressions shot across 132 hand-built sets.",
+      "url": "https://www.cnn.com/2026/11/29/business/wildwood-stop-motion-animation-movies-ai-hollywood",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Jason Kravarik",
+      "publishedAt": "2026-11-29T15:55:33Z"
+    },
+    {
+      "title": "Banks warn AI agents could leave you paying for mistakes",
+      "description": "Citi's updated banking agreement warns that actions by third-party AI agents may be treated as authorized by you, even after a hack leaks your credentials.",
+      "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Tessa Hoyos, Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-11-29T15:52:32Z"
+    },
+    {
+      "title": "Inside the Billion-Dollar AI Copyright Battle",
+      "description": "Are big tech companies legally allowed to scrape the internet — and bypass paywalls — to train artificial intelligence? The battle over AI and copyright is barreling toward the Supreme Court as major lawsuits collide with rulings involving Meta. President and…",
+      "url": "https://radio.foxnews.com/2026/11/29/inside-the-billion-dollar-ai-copyright-battle/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-11-29T10:55:02Z"
+    },
+    {
+      "title": "What it’s like to be told AI wrote your story | CNN",
+      "description": "Caine Prize winner Simbarashe Kundizeza speaks of his experience after being cleared of the accusation that his short story, “The Blue Fighter,” was AI-generated.",
+      "url": "https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "T.M. Brown",
+      "publishedAt": "2026-11-29T09:00:15Z"
+    },
+    {
+      "title": "AI Chatbots, “Kidults” and What Holiday Shopping Trends Say About the Economy",
+      "description": "While affordability was a major concern for most Americans all year, what do those worries mean for the critical holiday shopping season? Dave Anthony recently spoke with retail veteran Jerry Storch–CEO of Storch Advisors, former CEO of Toys R Us and Hudson’s…",
+      "url": "https://radio.foxnews.com/2026/11/28/ai-chatbots-kidults-and-what-holiday-shopping-trends-say-about-the-economy/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-11-28T23:58:03Z"
+    },
     {
       "title": "You can fight back against AI this Christmas by shopping at local small businesses",
       "description": "Small Business Saturday lands Nov. 28, and 70% of small business owners say holiday spending will impact their ability to grow in 2027, a survey says.",
@@ -1966,78 +2011,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-10-31T15:00:55Z"
-    },
-    {
-      "title": "Sam Altman Reveals Internal Model Name Was ‘Hold My Beer,’ Pours One Out for All the Lives AI Could Destroy",
-      "description": "“I’m actually probably not supposed to say this, but I will since we’re drinking.”",
-      "url": "https://gizmodo.com/sam-altman-reveals-internal-model-name-was-hold-my-beer-pours-one-out-for-all-the-lives-ai-could-destroy-2000833288",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-10-30T21:20:44Z"
-    },
-    {
-      "title": "The AI Gold Rush Is Turning Into a Wall Street Bloodbath",
-      "description": "Alphabet lost roughly $500 billion in market value as investors grow increasingly worried about Silicon Valley's massive AI spending spree.",
-      "url": "https://gizmodo.com/the-ai-gold-rush-is-turning-into-a-wall-street-bloodbath-2000833300",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Bruce Gil",
-      "publishedAt": "2026-10-30T20:30:34Z"
-    },
-    {
-      "title": "Unvetted foreign workers at AI firms raise national security alarms, advocates warn",
-      "description": "Tech advocacy groups warn that foreign nationals at AI companies like OpenAI and Google pose a national security threat amid a lack of federal oversight.",
-      "url": "https://www.foxnews.com/tech/unvetted-foreign-workers-ai-firms-raise-national-security-alarms-advocates-warn",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-10-30T19:04:49Z"
-    },
-    {
-      "title": "Fox News AI Newsletter: Don't want AI on your phone? What to do about it",
-      "description": "The Fox News AI Newsletter covers the latest artificial intelligence technology advancements, including the challenges and opportunities AI presents now and for the future.",
-      "url": "https://www.foxnews.com/tech/fox-news-ai-newsletter-dont-want-ai-phone-what-do-about-it",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-10-30T18:17:54Z"
-    },
-    {
-      "title": "Terri Clark refused Auto-Tune and AI to keep her Ryman Auditorium live album raw and real",
-      "description": "Terri Clark's live album from Nashville's Ryman Auditorium rejected Auto-Tune and AI fixes, preserving every raw, unpolished moment from her debut.",
-      "url": "https://www.foxnews.com/outkick-sports/terri-clark-refused-auto-tune-ai-keep-ryman-auditorium-live-album-raw-real",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-10-30T16:43:33Z"
-    },
-    {
-      "title": "Wikimedia Foundation Tries to Save Itself From Oblivion by Brokering AI Copyright Deal",
-      "description": "Call it the Great Copyright Compromise.",
-      "url": "https://gizmodo.com/wikimedia-foundation-tries-to-save-itself-from-oblivion-by-brokering-ai-copyright-deal-2000833099",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-10-30T16:20:48Z"
-    },
-    {
-      "title": "AI-powered cyberattacks fuel 'Black October' fears",
-      "description": "A startup founder woke to $449 in unexpected OpenAI and Anthropic charges after stolen API keys were exploited during the \"Black October\" cyber wave.",
-      "url": "https://www.foxnews.com/tech/ai-powered-cyberattacks-fuel-black-october-fears",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-10-30T14:20:43Z"
-    },
-    {
-      "title": "BRIAN HARRELL: America’s AI revolution can’t charge forward without lots of energy",
-      "description": "Data centers demand massive electricity for AI, but who pays for the infrastructure? Why ratepayer protection and energy dominance matter now.",
-      "url": "https://www.foxnews.com/opinion/brian-harrell-americas-ai-revolution-cant-charge-forward-without-lots-energy",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-10-30T13:00:50Z"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T23:50:12.483Z",
-  "from": "2026-10-31",
-  "to": "2026-11-30",
+  "updatedAt": "2026-12-02T08:22:25.282Z",
+  "from": "2026-11-02",
+  "to": "2026-12-02",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -12,13 +12,13 @@
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 62,
+      "count": 61,
       "error": null
     },
     {
@@ -41,6 +41,96 @@
     }
   ],
   "articles": [
+    {
+      "title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption | CNN Business",
+      "description": "Anthropic announced Monday that it had achieved a mathematical breakthrough with potentially important implications for the future of cybersecurity – but experts say that future is still a way’s off.",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-ai-internet-cybersecurity",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Sean Lyngaas",
+      "publishedAt": "2026-12-01T04:05:12Z"
+    },
+    {
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institution…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Hayden Field",
+      "publishedAt": "2026-11-30T23:06:28Z"
+    },
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "description": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attac…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-11-30T20:32:52Z"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "description": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker als…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-11-30T19:14:07Z"
+    },
+    {
+      "title": "Chilean surfer conquers monster wave only to have fake AI footage of her ride go viral",
+      "description": "Dominique Charrier conquered \"the most terrifying sea\" at Nazaré, then woke to find an AI-generated clip with her name attached going viral.",
+      "url": "https://www.foxnews.com/outkick-sports/chilean-surfer-conquers-monster-wave-fake-ai-footage-ride-go-viral",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Amber Harding",
+      "publishedAt": "2026-11-30T18:10:02Z"
+    },
+    {
+      "title": "AI can spot hidden changes in the way you walk",
+      "description": "Theia3D uses markerless motion capture to study how walking changes with age, tracking joint movement in older adults wearing everyday clothes.",
+      "url": "https://www.foxnews.com/tech/ai-spot-hidden-changes-way-you-walk",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-11-30T15:51:02Z"
+    },
+    {
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "description": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these…",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Andrew Liszewski",
+      "publishedAt": "2026-11-30T15:15:41Z"
+    },
+    {
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "description": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, whi…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-11-30T15:10:04Z"
+    },
+    {
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "description": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Richard Lawler",
+      "publishedAt": "2026-11-30T15:03:11Z"
+    },
+    {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on M…",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-11-30T13:14:30Z"
+    },
     {
       "title": "Will AI kill the stop-motion star? This director says it’s up to you | CNN Business",
       "description": "Ask an AI chatbot what the Oscar frontrunner is for best animated feature and the answer is “Wildwood.” That’s a bit ironic, since the film is defiantly anti-AI, using 233 puppets with 142,030 interchangeable facial expressions shot across 132 hand-built sets.",
@@ -1662,15 +1752,6 @@
       "publishedAt": "2026-11-05T13:31:36Z"
     },
     {
-      "title": "Big Tech’s big AI buildout will not end until someone stops it",
-      "description": "After four of the biggest competitors in the AI race held quarterly earnings calls late last month, two things are clear: Big Tech is not done spending record amounts on the AI data center buildout, and the AI data center buildout is not any closer to yieldin…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1027344/amazon-microsoft-alphabet-google-meta-data-centers-earnings-q3",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Ellen Thomas",
-      "publishedAt": "2026-11-05T10:35:19Z"
-    },
-    {
       "title": "OpenAI Touts Cyber Workflow Worth $1.2 Million in Tokens for a Single Run",
       "description": "The system, designed to scan the Linux kernel, supposedly found 948 serious vulnerabilities, proved they're scary, and wrote patches.",
       "url": "https://gizmodo.com/openai-touts-cyber-workflow-worth-1-2-million-in-tokens-for-a-single-run-2000835405",
@@ -1707,24 +1788,6 @@
       "publishedAt": "2026-11-04T21:15:17Z"
     },
     {
-      "title": "Gemini for Home now plugs into AT&T’s smart security system",
-      "description": "AT&T's smart home security system now integrates with Gemini for Home. The company says its Connected Life system is the \"first\" home security product to integrate with Google Home Premium, enabling a bunch of Gemini-powered features that can summarize home e…",
-      "url": "https://www.theverge.com/tech/1026787/att-gemini-for-home-connected-life-security-system",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-04T20:23:24Z"
-    },
-    {
-      "title": "Nothing teases a screen-free AI device ahead of launch next month",
-      "description": "Nothing CEO Carl Pei said in a post on X that the company's launching its first AI device in December. That's just a little over a year after Pei announced plans for \"AI-native\" devices and an AI operating system. He didn't give away much about what exactly t…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1026586/nothing-screen-free-ai-device-carl-pei",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-04T18:26:07Z"
-    },
-    {
       "title": "AI and Crypto’s Election Spending Spree Backfired Spectacularly",
       "description": "The two industries poured hundreds of millions into the 2026 midterms, but some of their biggest political bets didn't pay off.",
       "url": "https://gizmodo.com/ai-and-cryptos-election-spending-spree-backfired-spectacularly-2000834750",
@@ -1734,15 +1797,6 @@
       "publishedAt": "2026-11-04T18:20:27Z"
     },
     {
-      "title": "ChatGPT will now make you animated GIFs",
-      "description": "ChatGPT can now create GIFs using a prompt or a photo uploaded to the AI chatbot. The update, which is rolling out alongside OpenAI's new Images 2.6 model, allows you to adjust the GIF's animation speed, edit individual frames, and share it with others. Befor…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-04T17:24:49Z"
-    },
-    {
       "title": "Schrödinger’s Election: AI Data Centers Were on the Ballot Even When They Weren’t",
       "description": "The midterms were the first proxy election on AI and data centers, and Silicon Valley lost in a landslide.",
       "url": "https://gizmodo.com/schrodingers-election-ai-data-centers-were-on-the-ballot-even-when-they-werent-2000834814",
@@ -1750,15 +1804,6 @@
       "domain": "gizmodo.com",
       "author": "Ece Yildirim",
       "publishedAt": "2026-11-04T16:35:33Z"
-    },
-    {
-      "title": "Uber only fulfilled 4 rides from AI agents last quarter",
-      "description": "AI agents won't be stealing Uber's lunch any time soon. Only four rides were arranged by third-party AI agents during the third quarter of 2026, Uber executives disclosed during an earnings call this morning. The volume of Uber Eats orders fulfilled by AI age…",
-      "url": "https://www.theverge.com/transportation/1026306/uber-ai-agents-q3-earnings-disintermediation",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Andrew J. Hawkins",
-      "publishedAt": "2026-11-04T16:05:06Z"
     },
     {
       "title": "Sonos Is Giving Its App a Heavy Dose of AI",
@@ -1779,15 +1824,6 @@
       "publishedAt": "2026-11-04T15:00:51Z"
     },
     {
-      "title": "Sam Altman addresses RAM comments: people should ‘put as much as they want in their computers’",
-      "description": "OpenAI CEO Sam Altman spent election night defending his position on PC RAM purchases. He changed his name on X to \"Ram Altman\" in response to another user's comment, saying, \"i actually do want the world to have tons of memory and people to put as much as th…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1026292/sam-altman-ram-shortage-pcs-comments",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-04T14:46:01Z"
-    },
-    {
       "title": "Voters Turn Election Night Into a Bloodbath for AI Data Centers",
       "description": "Republicans and tech companies have tried to sell data centers as economy-boosting engineering marvels. Voters didn’t buy it.",
       "url": "https://gizmodo.com/voters-turn-election-night-into-a-bloodbath-for-ai-data-centers-2000834821",
@@ -1795,15 +1831,6 @@
       "domain": "gizmodo.com",
       "author": "Webb Wright",
       "publishedAt": "2026-11-04T14:31:02Z"
-    },
-    {
-      "title": "The biggest modding site in PC gaming is taking a stance on AI",
-      "description": "The PC gaming mods repository Nexus Mods is making disclosures about AI mandatory for uploads of new mods, meaning that mod authors will have to declare \"whether AI has been used in their work,\" the site announced today as part of a big post about AI-generate…",
-      "url": "https://www.theverge.com/games/1026085/nexus-mods-ai-disclosures",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-04T00:42:54Z"
     },
     {
       "title": "Apple Begins Testing Its Controversial Always-Listening AI Feature",
@@ -1984,33 +2011,6 @@
       "domain": "gizmodo.com",
       "author": "Mike Pearl",
       "publishedAt": "2026-11-02T00:11:54Z"
-    },
-    {
-      "title": "Microsoft AI beats doctors in simulated diagnosis test",
-      "description": "Microsoft's AI diagnostic system identified 83% of complex medical cases in a study, more than doubling the 36% accuracy of generalist doctors.",
-      "url": "https://www.foxnews.com/tech/microsoft-ai-beats-doctors-simulated-diagnosis-test",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-01T11:34:10Z"
-    },
-    {
-      "title": "Human vs ChatGPT NFL Week 8 betting picks: Human answers with 4-1 week, looks to keep rolling",
-      "description": "The Baltimore Ravens, Indianapolis Colts and Los Angeles Chargers headline Week 8 NFL betting picks as a human bettor battles ChatGPT again.",
-      "url": "https://www.foxnews.com/outkick-sports/human-vs-chatgpt-nfl-week-8-betting-picks-human-answers-4-1-week-looks-keep-rolling",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-10-31T17:10:24Z"
-    },
-    {
-      "title": "Christian group touts 'ethical' tech features as concerns over out-of-control AI tools persist",
-      "description": "Ligonier Ministries built its \"Grow\" app with an AI assistant that deflects vulnerable users to real humans and the suicide hotline when needed.",
-      "url": "https://www.foxnews.com/politics/christian-group-touts-ethical-tech-features-concerns-out-of-control-ai-tools-persist",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-10-31T15:00:55Z"
     }
   ]
 }

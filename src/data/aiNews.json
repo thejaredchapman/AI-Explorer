@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T08:22:25.282Z",
-  "from": "2026-11-02",
-  "to": "2026-12-02",
+  "updatedAt": "2026-12-03T13:02:03.142Z",
+  "from": "2026-11-03",
+  "to": "2026-12-03",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -12,13 +12,13 @@
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 10,
+      "count": 11,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 61,
+      "count": 62,
       "error": null
     },
     {
@@ -36,11 +36,92 @@
     {
       "domain": "gizmodo.com",
       "name": "Gizmodo",
-      "count": 33,
+      "count": 25,
       "error": null
     }
   ],
   "articles": [
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "description": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from …",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-02T12:27:57Z"
+    },
+    {
+      "title": "Tony Robbins: How AI, Gratitude, And Giving Back Are Changing the World",
+      "description": "Bestselling Author, Life and Business Strategist details his mission to wipe out medical debt for injured U.S. veterans and childhood hunger on Giving Tuesday. He sat down with Bret to give an inside look at his Operation Debt of Gratitude and the 100 Billion…",
+      "url": "https://radio.foxnews.com/2026/12/01/tony-robbins-how-ai-gratitude-and-giving-back-are-changing-the-world/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-01T23:52:02Z"
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "description": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to s…",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-01T22:16:34Z"
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "description": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encr…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Hayden Field",
+      "publishedAt": "2026-12-01T21:07:43Z"
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "description": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid re…",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-01T20:46:41Z"
+    },
+    {
+      "title": "Wish nonalcoholic beer was better? AI is here to help | CNN",
+      "description": "As alcohol sales decline, nonalcoholic beers are gaining popularity with drinkers and nondrinkers alike. A lot of them don’t taste very good.",
+      "url": "https://www.cnn.com/2026/12/01/health/ai-nonalcoholic-beer-wine-wellness",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Amanda Schupak",
+      "publishedAt": "2026-12-01T19:53:09Z"
+    },
+    {
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "description": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-thi…",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-01T14:55:32Z"
+    },
+    {
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "description": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a s…",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-01T11:48:41Z"
+    },
+    {
+      "title": "Nvidia’s AI Chip Dominance & The Dangers Of China Getting Access",
+      "description": "Nvidia CEO Jensen Huang is heading to Capitol Hill this week to answer tough questions from lawmakers regarding the mass smuggling of Nvidia AI chips into China and their potential diversion for Chinese military purposes. Christina Skinner,former Treasury off…",
+      "url": "https://radio.foxnews.com/2026/12/01/nvidias-ai-chip-dominance-the-dangers-of-china-getting-access/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-01T10:57:03Z"
+    },
     {
       "title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption | CNN Business",
       "description": "Anthropic announced Monday that it had achieved a mathematical breakthrough with potentially important implications for the future of cybersecurity – but experts say that future is still a way’s off.",
@@ -1680,24 +1761,6 @@
       "publishedAt": "2026-11-05T17:51:52Z"
     },
     {
-      "title": "Claude AI can plug directly into your bank account",
-      "description": "Anthropic has a new pitch for managing your personal finances: let Claude do it instead, with a new Personal Finance feature that connects it to your bank and card accounts via the Plaid bank bridging platform. You can ask the chatbot \"where did my money go t…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-05T17:49:25Z"
-    },
-    {
-      "title": "OpenAI says its new cybersecurity model is better at not hacking other companies",
-      "description": "OpenAI is launching GPT-6 Cyber, the latest version of its cybersecurity AI model, which it says is better at finding vulnerabilities and less likely to go rogue and hack other platforms in the process. OpenAI says that during testing, GPT-6 Cyber went out of…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-05T16:59:29Z"
-    },
-    {
       "title": "OpenAI Is Changing Its Tune on Data Centers Following Electoral Wipeout",
       "description": "The company announced new commitments to local communities just two days after voters backed efforts to restrict data center development.",
       "url": "https://gizmodo.com/openai-is-changing-its-tune-on-data-centers-following-electoral-wipeout-2000835718",
@@ -1714,42 +1777,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-11-05T16:50:35Z"
-    },
-    {
-      "title": "You can post AI music straight to SoundCloud from ElevenLabs",
-      "description": "After partnering with Moises earlier this year, SoundCloud is now adding integration with another AI music platform, ElevenLabs. Now, rather than having to export and download your outputs from ElevenLabs and then upload them to SoundCloud, you can publish th…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1027427/ai-music-soundcloud-elevenlabs",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Terrence O’Brien",
-      "publishedAt": "2026-11-05T14:47:10Z"
-    },
-    {
-      "title": "You can edit your videos with AI on Instagram’s new desktop Edits app",
-      "description": "Instagram's standalone video editing app is now available on macOS, where you can plug in your AI agent of choice to assemble your videos. Instagram's Matthew Simari, head of product management for Edits, said in an interview with The Verge, \"One of the thing…",
-      "url": "https://www.theverge.com/tech/1027444/instagram-edits-desktop-ai-agents-muse-mcp",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-05T14:46:06Z"
-    },
-    {
-      "title": "The hidden supply chain costs of the AI boom",
-      "description": "Today, I’m talking with Willy Shih, an economist, a professor of management practice at Harvard Business School, and the author of the upcoming book, Where Does My Stuff Come From? The Powerful Economics Behind Global Supply Chains. Willy is one of my all-tim…",
-      "url": "https://www.theverge.com/podcast/1024438/willy-shih-supply-chain-ai-chips-ram-where-does-my-stuff-come-from-book",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Nilay Patel",
-      "publishedAt": "2026-11-05T14:03:27Z"
-    },
-    {
-      "title": "Grimes is going to star in an AI movie that’s coming to theaters",
-      "description": "The AI-generated sci-fi film Gods Don't Give Gifts has added a bit of star power: Pop star Grimes is going to appear in the movie. Billed as \"the first AI film to come to theatres,\" Gods Don't Give Gifts is a notable test case for the commercial potential of …",
-      "url": "https://www.theverge.com/entertainment/1026282/grimes-ai-movie",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Andrew Webster",
-      "publishedAt": "2026-11-05T13:31:36Z"
     },
     {
       "title": "OpenAI Touts Cyber Workflow Worth $1.2 Million in Tokens for a Single Run",
@@ -1930,87 +1957,6 @@
       "domain": "gizmodo.com",
       "author": "Mike Pearl",
       "publishedAt": "2026-11-03T02:37:42Z"
-    },
-    {
-      "title": "America’s AI Backlash Is Coming to the Ballot Box",
-      "description": "Some proposals would make it easier for developers to build facilities powering the AI boom. Others would make it impossible.",
-      "url": "https://gizmodo.com/americas-ai-backlash-is-coming-to-the-ballot-box-2000833999",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-11-02T22:30:33Z"
-    },
-    {
-      "title": "Anthropic Is Betting Nearly $900 Billion That the AI Boom Won’t Bust",
-      "description": "Spend it while you got it (and are unaccountable for it).",
-      "url": "https://gizmodo.com/anthropic-is-betting-nearly-900-billion-that-the-ai-boom-wont-bust-2000833885",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "AJ Dellinger",
-      "publishedAt": "2026-11-02T20:20:47Z"
-    },
-    {
-      "title": "Software Is Dead—Unless Anthropic Says Otherwise",
-      "description": "If you ask very nicely, Anthropic might tell Claude to stop cloning your software.",
-      "url": "https://gizmodo.com/software-is-dead-unless-anthropic-says-otherwise-2000833871",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Tom Hawking",
-      "publishedAt": "2026-11-02T19:25:12Z"
-    },
-    {
-      "title": "Elon Musk Needs to Save Money on Grok, Days After Saying AI Makes Saving Money Pointless",
-      "description": "The billionaire told a disgruntled customer that Grok Bot costs have become unsustainable.",
-      "url": "https://gizmodo.com/elon-musk-needs-to-save-money-on-grok-days-after-saying-ai-makes-saving-money-pointless-2000833812",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-11-02T16:40:14Z"
-    },
-    {
-      "title": "HP EliteBook X Flip G2i 14 AI Review: Great for the Office, if Not Your Wallet",
-      "description": "A stunning business laptop with just a few caveats.",
-      "url": "https://gizmodo.com/hp-elitebook-x-flip-g2i-14-ai-review-2000820688",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Rami Tabari",
-      "publishedAt": "2026-11-02T13:00:15Z"
-    },
-    {
-      "title": "ChatGPT now lets you lock private chats with a PIN",
-      "description": "OpenAI's new locked chats feature lets you protect ChatGPT conversations with a PIN, Face ID or Touch ID, but there are key privacy limitations.",
-      "url": "https://www.foxnews.com/tech/chatgpt-lets-lock-private-chats-pin",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-02T12:26:43Z"
-    },
-    {
-      "title": "AI Chatbots Won’t Tell You How to Vote, But They Could Shape How You Think",
-      "description": "Just 8% of Americans say they're using AI to learn about the midterm elections.",
-      "url": "https://gizmodo.com/ai-chatbots-wont-tell-you-how-to-vote-but-they-could-shape-how-you-think-2000832111",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Matt Novak",
-      "publishedAt": "2026-11-02T12:00:47Z"
-    },
-    {
-      "title": "More Evidence Emerges That Dating Is Becoming a Bleak, AI-Powered Office Job",
-      "description": "Two \"Claudes were probably just chatting away behind the scenes,” one man told the Guardian.",
-      "url": "https://gizmodo.com/more-evidence-emerges-that-dating-is-becoming-a-bleak-ai-powered-office-job-2000833565",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Mike Pearl",
-      "publishedAt": "2026-11-02T10:00:43Z"
-    },
-    {
-      "title": "OpenAI Would Reportedly Like You to Use Its Pleasant New Term for Data Centers",
-      "description": "Trump isn’t the only one who wants to rebrand stuff.",
-      "url": "https://gizmodo.com/openai-would-reportedly-like-you-to-use-its-pleasant-new-term-for-data-centers-2000833570",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Mike Pearl",
-      "publishedAt": "2026-11-02T00:11:54Z"
     }
   ]
 }

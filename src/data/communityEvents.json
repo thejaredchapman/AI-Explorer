@@ -1,73 +1,9 @@
 {
-  "updatedAt": "2026-12-02T08:22:26.281Z",
+  "updatedAt": "2026-12-03T13:02:04.303Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Jamaica | Claude Community Caribbean Impact Lab",
-          "start": "2026-12-02T14:00:00Z",
-          "allDay": false,
-          "city": "Jamaica",
-          "address": null,
-          "url": "https://luma.com/5lik1s2e"
-        },
-        {
-          "title": "Copenhagen | Claude for Digital Teams: Christmas Edition",
-          "start": "2026-12-02T15:00:00Z",
-          "allDay": false,
-          "city": "Copenhagen",
-          "address": null,
-          "url": "https://luma.com/claude-xmas-cph"
-        },
-        {
-          "title": "Manchester Claude Meetup | Build, Secure and Control Agent at Enterprise Scale",
-          "start": "2026-12-02T17:30:00Z",
-          "allDay": false,
-          "city": "Manchester Claude Meetup",
-          "address": null,
-          "url": "https://luma.com/claude-lt8p"
-        },
-        {
-          "title": "Budapest | Claude Workshop For University Students",
-          "start": "2026-12-02T18:00:00Z",
-          "allDay": false,
-          "city": "Budapest",
-          "address": "Corvinus University of Budapest, Budapest, Fővám tér 8, 1093 Hungary",
-          "url": "https://luma.com/claude-sokv"
-        },
-        {
-          "title": "Claude Code Curious: 1 year anniversary 🎉",
-          "start": "2026-12-02T18:00:00Z",
-          "allDay": false,
-          "city": null,
-          "address": null,
-          "url": "https://luma.com/ccc-1year"
-        },
-        {
-          "title": "Medellín | Claude Code Build Day",
-          "start": "2026-12-02T23:00:00Z",
-          "allDay": false,
-          "city": "Medellín",
-          "address": null,
-          "url": "https://luma.com/claude-80am"
-        },
-        {
-          "title": "Chicago | Fable 5.2 Build Day",
-          "start": "2026-12-03T00:00:00Z",
-          "allDay": false,
-          "city": "Chicago",
-          "address": null,
-          "url": "https://luma.com/chi-5"
-        },
-        {
-          "title": "Tokyo | Claude Code Conversation",
-          "start": "2026-12-03T08:00:00Z",
-          "allDay": false,
-          "city": "Tokyo",
-          "address": "CIC Tokyo",
-          "url": "https://luma.com/claude-uyt7"
-        },
         {
           "title": "Tuebingen | Claude Meetup",
           "start": "2026-12-03T17:00:00Z",
@@ -157,14 +93,6 @@
           "url": "https://luma.com/claude-jviq"
         },
         {
-          "title": "有田川町 | Claude Meetup",
-          "start": "2026-12-05T05:30:00Z",
-          "allDay": false,
-          "city": "有田川町",
-          "address": "有田川町地域交流センター ALEC, 有田川町, 和歌山県",
-          "url": "https://luma.com/claude-lto0"
-        },
-        {
           "title": "Cape Town | Claude & Coffee Meetup",
           "start": "2026-12-05T07:00:00Z",
           "allDay": false,
@@ -179,6 +107,14 @@
           "city": "São Paulo",
           "address": "InovaHC, R. Dr. Ovídio Pires de Campos - Cerqueira César, São Paulo - SP, 05401-000, Brazil",
           "url": "https://luma.com/claude-jpm5"
+        },
+        {
+          "title": "Medellin | Claude Code Build Day",
+          "start": "2026-12-05T14:00:00Z",
+          "allDay": false,
+          "city": "Medellin",
+          "address": null,
+          "url": "https://luma.com/claude-5prr"
         },
         {
           "title": "San Francisco | Claude Community x Release Before Ready",
@@ -509,6 +445,14 @@
           "url": "https://luma.com/claude-hmwu"
         },
         {
+          "title": "San Francisco | Claude & Coffee at Antler",
+          "start": "2026-12-11T17:00:00Z",
+          "allDay": false,
+          "city": "San Francisco",
+          "address": null,
+          "url": "https://luma.com/claude-sf-coffee"
+        },
+        {
           "title": "Anchorage | Creating Videos with Claude Code Workshop",
           "start": "2026-12-12T01:00:00Z",
           "allDay": false,
@@ -643,6 +587,62 @@
           "city": "Stuttgart",
           "address": null,
           "url": "https://luma.com/claude-es9s"
+        },
+        {
+          "title": "Claude Meetup Barcelona | End of Year Review",
+          "start": "2026-12-16T17:00:00Z",
+          "allDay": false,
+          "city": "Claude Meetup Barcelona",
+          "address": "Factorial, Carrer de la Llacuna, 56, Building C, Sant Martí, 08005 Barcelona, Spain",
+          "url": "https://luma.com/claude-4qpg"
+        },
+        {
+          "title": "London | Claude After Hours: Cybersecurity Edition",
+          "start": "2026-12-16T18:00:00Z",
+          "allDay": false,
+          "city": "London",
+          "address": null,
+          "url": "https://luma.com/claude-yo9o"
+        },
+        {
+          "title": "Boulder | Claude Meetup",
+          "start": "2026-12-17T00:45:00Z",
+          "allDay": false,
+          "city": "Boulder",
+          "address": null,
+          "url": "https://luma.com/claude-rw7u"
+        },
+        {
+          "title": "Sydney | Claude for Developers Meetup",
+          "start": "2026-12-17T06:30:00Z",
+          "allDay": false,
+          "city": "Sydney",
+          "address": null,
+          "url": "https://luma.com/claude-2scy"
+        },
+        {
+          "title": "Barcelona | Claude Workshop with Metabase",
+          "start": "2026-12-17T16:30:00Z",
+          "allDay": false,
+          "city": "Barcelona",
+          "address": null,
+          "url": "https://luma.com/claude-mlsk"
+        },
+        {
+          "title": "Anchorage | Agents on the Team: A Claude Workshop",
+          "start": "2026-12-19T01:00:00Z",
+          "allDay": false,
+          "city": "Anchorage",
+          "address": "UAA Consortium Library, LIB 307, Anchorage, Alaska",
+          "url": "https://luma.com/claude-fxc8"
+        },
+        {
+          "title": "Kagoshima | Claude Meetup",
+          "start": "2026-12-19T04:00:00Z",
+          "allDay": false,
+          "city": "Kagoshima",
+          "address": "Mark Maizan, 9-15 Meizanchō, Kagoshima, 892-0821, Japan",
+          "url": "https://luma.com/claude-mwg1"
         }
       ],
       "error": null
@@ -685,7 +685,16 @@
       "error": null
     },
     "ollama": {
-      "events": [],
+      "events": [
+        {
+          "title": "Open-Source AI Meetup with Ollama",
+          "start": "2026-12-10T02:00:00Z",
+          "allDay": false,
+          "city": null,
+          "address": null,
+          "url": "https://luma.com/yc-meetup-8140-42898817"
+        }
+      ],
       "error": null
     }
   }

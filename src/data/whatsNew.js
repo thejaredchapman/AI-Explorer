@@ -1,15 +1,14 @@
 // "What's new" panel in the Hero. Newest first. The weekly refresh (refresh-content skill)
 // rolls `whatsNewSince` forward and adds entries; manual edits are fine too.
 // `area` is one of: 'Models', 'News & events', 'Guides & tools', 'Site'.
-export const whatsNewSince = '2026-11-12';
+export const whatsNewSince = '2026-11-27';
 
 export const whatsNew = [
-  { date: '2026-11-19', area: 'Models', text: 'GPT-6.2 Astra ($8 / $40 per 1M tokens) and GPT-6.2 Sol ($2 / $10) added.' },
-  { date: '2026-11-19', area: 'Models', text: 'Gemini 4 Neon ($3 / $15 per 1M tokens) and Gemini 4 Hydrogen ($1.50 / $7.50) added.' },
-  { date: '2026-11-19', area: 'Models', text: 'Gemini 4 Argon is now listed as generally available.' },
-  { date: '2026-11-19', area: 'Models', text: 'GPT-5, GPT-5 mini, GPT-5 nano, o3 and o3-pro now point to GPT-6.1 Sol, GPT-6.1 Terra or GPT-6 Luna as replacements.' },
-  { date: '2026-11-18', area: 'Site', text: 'New "What\'s new" panel at the top of the page.' },
-  { date: '2026-11-18', area: 'Site', text: 'The "updated" date now changes every time the daily update runs.' },
-  { date: '2026-11-18', area: 'Site', text: 'The footer notes that the site is updated with the Claude Agent SDK.' },
-  { date: '2026-11-18', area: 'News & events', text: 'Headlines and community events refreshed every day.' },
+  { date: '2026-12-04', area: 'Models', text: 'GPT-5.6 Sol pricing raised to $5 / $30 per 1M tokens.' },
+  { date: '2026-12-04', area: 'Models', text: 'Gemini 4 Carbon introductory pricing ended; it now costs $4 / $20 per 1M tokens.' },
+  { date: '2026-12-04', area: 'Models', text: 'Gemini 4 Argon marked deprecated (retires December 15, 2026), replaced by Gemini 4 Carbon; its price is now $4 / $20 per 1M tokens.' },
+  { date: '2026-12-04', area: 'Models', text: 'Claude Opus 4.5 marked deprecated (retires January 22, 2027), replaced by Claude Opus 5.5.' },
+  { date: '2026-12-04', area: 'Models', text: 'Claude Sonnet 4.5, Gemini 2.5 Pro and Gemini 2.5 Flash are now retired.' },
+  { date: '2026-12-04', area: 'Models', text: 'GPT-5, GPT-5.1, GPT-5.3 Codex, o3 and o3-pro now point to GPT-6.2 Sol as their replacement.' },
+  { date: '2026-12-03', area: 'News & events', text: 'Headlines and community events refreshed every day.' },
 ];

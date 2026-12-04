@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T13:02:03.142Z",
-  "from": "2026-11-03",
-  "to": "2026-12-03",
+  "updatedAt": "2026-12-04T19:30:54.265Z",
+  "from": "2026-11-04",
+  "to": "2026-12-04",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -12,13 +12,13 @@
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 11,
+      "count": 12,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 62,
+      "count": 67,
       "error": null
     },
     {
@@ -30,17 +30,143 @@
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 97,
+      "count": 96,
       "error": null
     },
     {
       "domain": "gizmodo.com",
       "name": "Gizmodo",
-      "count": 25,
+      "count": 15,
       "error": null
     }
   ],
   "articles": [
+    {
+      "title": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto | CNN Business",
+      "description": "Bitcoin dropped sharply on Thursday and hit its lowest level in more than two years after warnings about artificial intelligence’s advances in cryptography rattled confidence in the security of digital assets.",
+      "url": "https://www.cnn.com/2026/12/03/investing/bitcoin-crypto-ai-cryptography",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "John Towfighi, Matt Egan",
+      "publishedAt": "2026-12-03T18:43:23Z"
+    },
+    {
+      "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+      "description": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's …",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jay Peters",
+      "publishedAt": "2026-12-03T17:50:17Z"
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "description": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkou…",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Mia Sato",
+      "publishedAt": "2026-12-03T17:50:09Z"
+    },
+    {
+      "title": "LinkedIn still has a ton of AI posts",
+      "description": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Stevie Bonifield",
+      "publishedAt": "2026-12-03T17:30:05Z"
+    },
+    {
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "description": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its appr…",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-03T16:24:27Z"
+    },
+    {
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "description": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, B…",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-03T15:17:40Z"
+    },
+    {
+      "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
+      "description": "Nvidia CEO Jensen Huang faces a Senate Banking Committee hearing as Sen. Elizabeth Warren says he has \"a whole lot of explaining to do\" over China ties.",
+      "url": "https://www.foxnews.com/politics/sex-spies-ai-supremacy-senate-grill-nvidia-jensen-huang-first-public-testimony",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Alex Miller",
+      "publishedAt": "2026-12-03T11:00:59Z"
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "description": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - is…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-03T10:28:30Z"
+    },
+    {
+      "title": "Theo Wold: “The Use Of AI By Bad Guys Is Outpacing The Use By Good Guys”",
+      "description": "Full Interview: Full Transcript: Guy Benson: Theo Wold was the Acting Assistant Attorney General in the Office of Legal Policy at the DOJ under the first Trump administration, and Deputy Assistant to the President for Domestic Policy as well. He previously se…",
+      "url": "https://radio.foxnews.com/2026/12/02/theo-wold-the-use-of-ai-by-bad-guys-is-outpacing-the-use-by-good-guys/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Owen Kelty",
+      "publishedAt": "2026-12-02T23:00:02Z"
+    },
+    {
+      "title": "Bernie Sanders Urges Pause On AI Development",
+      "description": "Bernie Sanders called for a pause on advanced AI development, warning it could wipe out humanity. “Hawaii Five-0” actor Chi McBride died unexpectedly at 65. Tony Khan announced AEW Revolution will take over SoFi Stadium on April 10, 2027. Learn more about you…",
+      "url": "https://radio.foxnews.com/2026/12/02/bernie-sanders-urges-pause-on-ai-development/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-02T22:49:05Z"
+    },
+    {
+      "title": "Bernie Sanders calls AI a 'national emergency,' warns of grim outcomes",
+      "description": "Sen. Bernie Sanders called AI a \"national emergency\" on the Senate floor, warning it could escape human control and urging Congress and Trump to act.",
+      "url": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Louis Casiano",
+      "publishedAt": "2026-12-02T20:37:06Z"
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "description": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongs…",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-02T15:55:09Z"
+    },
+    {
+      "title": "Anthropic architect admits 'unfair' guiding principle as comments resurface on heels of IPO, model delay",
+      "description": "Anthropic's Amanda Askell, who shapes Claude's ethics, has long argued \"positive discrimination\" can be justified despite being procedurally \"unfair.\"",
+      "url": "https://www.foxnews.com/politics/anthropic-architect-admits-unfair-guiding-principle-comments-resurface-heels-ipo-model-delay",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Leo Briceno",
+      "publishedAt": "2026-12-02T14:40:25Z"
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "description": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Bus…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jay Peters",
+      "publishedAt": "2026-12-02T14:21:16Z"
+    },
     {
       "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
       "description": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from …",
@@ -1626,51 +1752,6 @@
       "publishedAt": "2026-11-07T05:43:11Z"
     },
     {
-      "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-      "description": "OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billion, according to Bloomberg. That would make it one of the world's most valuable companies, not long after raising $122 billion from investors in March at a valua…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-06T23:46:18Z"
-    },
-    {
-      "title": "China reportedly recruited AI exec to spy on Jensen Huang",
-      "description": "China's intelligence agency recruited Megaspeed executive Alice Huang to spy on Nvidia CEO Jensen Huang, according to The New York Times. The Ministry of State Security (MSS) enlisted her to glean information about American AI chips and \"potentially influence…",
-      "url": "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-06T23:00:44Z"
-    },
-    {
-      "title": "Why a new report on Anthropic automating AI development is alarming researchers",
-      "description": "Anthropic is using AI to build more powerful AI. And it appears to be working remarkably well, with the company's models improving roughly twice as quickly as a year ago, with little indication of slowing down. That's according to a new report published Thurs…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Robert Hart",
-      "publishedAt": "2026-11-06T21:48:06Z"
-    },
-    {
-      "title": "Meta’s Muse AI can create custom ‘spaces’ for the version of the app you need right now",
-      "description": "Meta will now allow you to build customized, app-like experiences within its Muse AI assistant. The new feature, called \"spaces,\" allows Muse to build things like a shopping hub, school dashboard, music tracker, trivia game, and more, which you can interact w…",
-      "url": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-06T18:10:10Z"
-    },
-    {
-      "title": "AI is the new dating dealbreaker",
-      "description": "When Irene moved to San Francisco last year, she started using dating apps as a way to meet new people, get to know her new city, and connect with others who care about the things she does. After the 25-year-old analyst downloaded Hinge and started swiping, s…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1028609/ai-dating-feelings-doomers-singularity",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Helen Li",
-      "publishedAt": "2026-11-06T17:03:13Z"
-    },
-    {
       "title": "Fox News AI Newsletter: Voters' unmistakable message",
       "description": "The Fox News AI Newsletter covers the latest artificial intelligence technology advancements, including the challenges and opportunities AI presents now and for the future.",
       "url": "https://www.foxnews.com/tech/fox-news-ai-newsletter-voters-unmistakable-message",
@@ -1687,24 +1768,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-11-06T09:00:17Z"
-    },
-    {
-      "title": "OpenAI is stepping back from NDAs for data center projects",
-      "description": "Following this week's midterms where voters resoundingly voiced their opposition to data center expansion, OpenAI today announced new commitments to communities where it is working on data center projects, including that it won't use non-disclosure agreements…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-06T00:37:56Z"
-    },
-    {
-      "title": "Airbnb is working on an AI travel agent",
-      "description": "Airbnb plans to roll out an AI agent in the first half of 2027 that will help users plan and book travel, the company said in its Q3 2026 earnings shareholder letter released today. \"Today's AI agents are good at simple, routine tasks, like making a restauran…",
-      "url": "https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-06T00:06:12Z"
     },
     {
       "title": "Lawsuit Claims Student’s Google AI Use Turned Into ‘Life-Threatening Obsession’",
@@ -1725,15 +1788,6 @@
       "publishedAt": "2026-11-05T23:44:09Z"
     },
     {
-      "title": "Perplexity launches its own take on AI agents for work",
-      "description": "Perplexity is taking on OpenAI and Anthropic with its own work-focused AI agents. The startup's new always-on \"Teammates\" can take on multiple roles within a workspace, while pulling existing projects, skills, and memory from the Perplexity tools you already …",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-05T22:26:50Z"
-    },
-    {
       "title": "Grimes Shows Off Her Acting Chops in New AI Movie. Or Does She?",
       "description": "Who knows what's real, but a popular YouTuber is trying to make the whole AI movie thing happen.",
       "url": "https://gizmodo.com/grimes-shows-off-her-acting-chops-in-new-ai-movie-or-does-she-2000835869",
@@ -1750,15 +1804,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-11-05T21:05:08Z"
-    },
-    {
-      "title": "‘Total repudiation’: The blue wave is about to hit AI",
-      "description": "On Tuesday night, Democrats made history as they took control of the House and the Senate, and a blue wave swept through traditionally red and swing states - with the nation's first Black woman governor elected in Georgia, the country's first Native American …",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1026927/total-repudiation-the-blue-wave-is-about-to-hit-ai",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Hayden Field",
-      "publishedAt": "2026-11-05T17:51:52Z"
     },
     {
       "title": "OpenAI Is Changing Its Tune on Data Centers Following Electoral Wipeout",
@@ -1867,96 +1912,6 @@
       "domain": "gizmodo.com",
       "author": "Ece Yildirim",
       "publishedAt": "2026-11-04T00:12:34Z"
-    },
-    {
-      "title": "Website Selling ‘AI Slop Audiobooks’ Shuts Down Following Fierce Backlash From Authors",
-      "description": "As one Redditor put it: “i will never understand what part of this seemed like a good idea.”",
-      "url": "https://gizmodo.com/website-selling-ai-slop-audiobooks-shuts-down-following-fierce-backlash-from-authors-2000834607",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-11-03T21:30:26Z"
-    },
-    {
-      "title": "Apple to Place Stricter Age Restrictions on Dating Apps and Some AI Chatbots",
-      "description": "Most AI companion chatbots can get an automatic minimum age rating of 18+.",
-      "url": "https://gizmodo.com/apple-to-place-stricter-age-restrictions-on-dating-apps-and-some-ai-chatbots-2000834362",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Ece Yildirim",
-      "publishedAt": "2026-11-03T21:00:01Z"
-    },
-    {
-      "title": "ChatGPT Claims to Have Achieved 20% of Google’s Search Volume",
-      "description": "Now, how are they gonna profit off that?",
-      "url": "https://gizmodo.com/chatgpt-claims-to-have-achieved-20-of-googles-search-volume-2000834464",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "AJ Dellinger",
-      "publishedAt": "2026-11-03T20:30:14Z"
-    },
-    {
-      "title": "Google Is Holding Its Search Engine Hostage From Schools That Don’t Want AI",
-      "description": "Google says it's giving schools more control over AI, but those that opt out will also lose access to its search engine.",
-      "url": "https://gizmodo.com/google-is-holding-its-search-engine-hostage-from-schools-that-dont-want-ai-2000834544",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Bruce Gil",
-      "publishedAt": "2026-11-03T19:45:15Z"
-    },
-    {
-      "title": "OpenAI Hires DOGE Alumni Who Hacked Into Anthropic to Strengthen Security",
-      "description": "The company also said it was also “more than quadrupling our rewards for critical findings” through its bug bounty program.",
-      "url": "https://gizmodo.com/openai-hires-doge-alumni-who-hacked-into-anthropic-to-strengthen-security-2000834432",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-11-03T18:15:34Z"
-    },
-    {
-      "title": "Meta Removed Disturbing AI Videos After Initially Saying They Didn’t Violate Its Rules",
-      "description": "Meta recently removed several accounts sharing AI-generated videos of coaches inappropriately touching and kissing young athletes.",
-      "url": "https://gizmodo.com/meta-removed-disturbing-ai-videos-after-initially-saying-they-didnt-violate-its-rules-2000834430",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Bruce Gil",
-      "publishedAt": "2026-11-03T17:45:06Z"
-    },
-    {
-      "title": "AI Users Are Working Up to 90 Minutes Longer Every Day, Study Finds",
-      "description": "A new analysis found that people who use AI at work have longer workdays than those who don't.",
-      "url": "https://gizmodo.com/ai-users-are-working-up-to-90-minutes-longer-every-day-study-finds-2000833982",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Bruce Gil",
-      "publishedAt": "2026-11-03T13:45:35Z"
-    },
-    {
-      "title": "Anthropic Claims to Be Closing in on Recursive Self-Improvement",
-      "description": "In the latest filing related to Anthropic's IPO, the company says RSI could be arriving \"imminently,\" which would mean self-improving AI.",
-      "url": "https://gizmodo.com/anthropic-claims-to-be-closing-in-on-recursive-self-improvement-2000834175",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Mike Pearl",
-      "publishedAt": "2026-11-03T04:03:24Z"
-    },
-    {
-      "title": "Apple Says Even Higher Memory Prices and Siri AI Push Will Weigh On Profits",
-      "description": "In his first earnings call as CEO, John Ternus warned of worsening memory prices.",
-      "url": "https://gizmodo.com/apple-says-even-higher-memory-prices-and-siri-ai-push-will-weigh-on-profits-2000834048",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Ece Yildirim",
-      "publishedAt": "2026-11-03T03:25:14Z"
-    },
-    {
-      "title": "OpenAI Hires Former Trump Admin. Army Secretary for New National Security Role",
-      "description": "OpenAI created a new role called \"Senior Counselor for National Security Modernization\" for the former Army Secretary.",
-      "url": "https://gizmodo.com/openai-hires-former-trump-admin-army-secretary-for-new-national-security-role-2000834160",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Mike Pearl",
-      "publishedAt": "2026-11-03T02:37:42Z"
     }
   ]
 }

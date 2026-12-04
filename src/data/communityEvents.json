@@ -1,73 +1,9 @@
 {
-  "updatedAt": "2026-12-03T13:02:04.303Z",
+  "updatedAt": "2026-12-04T19:30:55.433Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Tuebingen | Claude Meetup",
-          "start": "2026-12-03T17:00:00Z",
-          "allDay": false,
-          "city": "Tuebingen",
-          "address": null,
-          "url": "https://luma.com/claude-3nq4"
-        },
-        {
-          "title": "London | Claude x Okta Developer: Build Enterprise-Ready MCP for AI Agents",
-          "start": "2026-12-03T17:00:00Z",
-          "allDay": false,
-          "city": "London",
-          "address": null,
-          "url": "https://luma.com/claude-d7ud"
-        },
-        {
-          "title": "Miami | Claude Mix Lab",
-          "start": "2026-12-03T17:00:00Z",
-          "allDay": false,
-          "city": "Miami",
-          "address": "The LAB Miami, 2750 NW 3rd Ave #24, Miami, FL 33127, USA",
-          "url": "https://luma.com/claude-4vj1"
-        },
-        {
-          "title": "Valdivia | Claude Meetup",
-          "start": "2026-12-03T20:00:00Z",
-          "allDay": false,
-          "city": "Valdivia",
-          "address": "FACEA Auditorium, Facultad de Ciencias EconÃ³micas y Administrativas, Universidad Austral de Chile, Valdivia, Chile",
-          "url": "https://luma.com/claude-bendita-valdivia"
-        },
-        {
-          "title": "Miami | Claude Culture ArtBasel Edition",
-          "start": "2026-12-04T15:00:00Z",
-          "allDay": false,
-          "city": "Miami",
-          "address": null,
-          "url": "https://luma.com/claude-artbasel"
-        },
-        {
-          "title": "Berlin | Claude Workshop: Make a Product Better, Together",
-          "start": "2026-12-04T17:00:00Z",
-          "allDay": false,
-          "city": "Berlin",
-          "address": "The Delta, Donaustraße 44, 12043 Berlin, Germany",
-          "url": "https://luma.com/claude-berlin-ws"
-        },
-        {
-          "title": "Mexico City | Claude Workshop",
-          "start": "2026-12-04T17:00:00Z",
-          "allDay": false,
-          "city": "Mexico City",
-          "address": "FES Acatlán, Mexico City, Mexico",
-          "url": "https://luma.com/claude-7z3y"
-        },
-        {
-          "title": "London | Claude x RepresentAI x BCS Pride | Festive meet-up",
-          "start": "2026-12-04T18:30:00Z",
-          "allDay": false,
-          "city": "London",
-          "address": "BCS, The Chartered Institute for IT, 25 Copthall Ave, London EC2R 7BP, UK",
-          "url": "https://luma.com/claude-tb3g"
-        },
         {
           "title": "Nagasaki | Claude Code Workshop / 長崎AIスポーツチャレンジ2026 〜長崎はAIでどう面白くなるのか〜",
           "start": "2026-12-05T01:00:00Z",
@@ -285,6 +221,14 @@
           "url": "https://luma.com/claude-d1r0"
         },
         {
+          "title": "Miami | Claude Community x doxx.net: Secure your devices and agents",
+          "start": "2026-12-08T23:00:00Z",
+          "allDay": false,
+          "city": "Miami",
+          "address": "The DOCK, 400 NW 26th St, Miami, FL 33127, USA",
+          "url": "https://luma.com/claude-qps7"
+        },
+        {
           "title": "Austin | Claude for Revenue & GTM | December 8",
           "start": "2026-12-09T00:00:00Z",
           "allDay": false,
@@ -317,7 +261,7 @@
           "url": "https://luma.com/claude-sl4m"
         },
         {
-          "title": "Munich | Claude for Business Owners and CEOs",
+          "title": "Munich | Claude for Business Owners and CEOs - Workshop",
           "start": "2026-12-09T08:00:00Z",
           "allDay": false,
           "city": "Munich",
@@ -329,7 +273,7 @@
           "start": "2026-12-09T09:00:00Z",
           "allDay": false,
           "city": "Munich",
-          "address": "KI-Campus Tucherpark, Munich, Germany",
+          "address": "Sederanger 5, 80538 München, Germany",
           "url": "https://luma.com/claude-rel9"
         },
         {
@@ -353,7 +297,7 @@
           "start": "2026-12-09T15:00:00Z",
           "allDay": false,
           "city": null,
-          "address": "Am Tucherpark, 80538 München-Schwabing-Freimann, Germany",
+          "address": "Sederanger 5, 80538 München, Germany",
           "url": "https://luma.com/claude-xyn4"
         },
         {
@@ -403,6 +347,14 @@
           "city": "Santiago",
           "address": "Callao 2911, 7550285 Las Condes, Región Metropolitana, Chile",
           "url": "https://luma.com/claude-BenditaIA"
+        },
+        {
+          "title": "Rio de Janeiro | Claude Code for Experienced Developers",
+          "start": "2026-12-10T21:00:00Z",
+          "allDay": false,
+          "city": "Rio de Janeiro",
+          "address": null,
+          "url": "https://luma.com/claude-opxy"
         },
         {
           "title": "Bogota | Fable 5.2 Build Day | Microsoft + BeeOne",
@@ -501,7 +453,7 @@
           "url": "https://luma.com/claude-0cet"
         },
         {
-          "title": "Chicago | Claude Community x Tavily Build Day.",
+          "title": "Chicago | Claude Community x Tavily Build Day",
           "start": "2026-12-12T17:00:00Z",
           "allDay": false,
           "city": "Chicago",
@@ -515,6 +467,14 @@
           "city": "Austin",
           "address": null,
           "url": "https://luma.com/claude-s10y"
+        },
+        {
+          "title": "New York | Claude Community x Tavily",
+          "start": "2026-12-12T17:00:00Z",
+          "allDay": false,
+          "city": "New York",
+          "address": null,
+          "url": "https://luma.com/claude-uryj"
         },
         {
           "title": "Detroit | Claude Community x Tavily Build Day",
@@ -537,16 +497,16 @@
           "start": "2026-12-12T17:00:00Z",
           "allDay": false,
           "city": "Durham",
-          "address": null,
+          "address": "5730 Dillard Dr, Cary, NC 27518, USA",
           "url": "https://luma.com/claude-3xkc"
         },
         {
-          "title": "New York | Claude Community x Tavily",
-          "start": "2026-12-12T18:00:00Z",
+          "title": "Bhopal | Claude for Founders Meetup and Workshop",
+          "start": "2026-12-13T12:00:00Z",
           "allDay": false,
-          "city": "New York",
+          "city": "Bhopal",
           "address": null,
-          "url": "https://luma.com/claude-uryj"
+          "url": "https://luma.com/claude-jb8y"
         },
         {
           "title": "Claude Community x JetBrains",
@@ -573,6 +533,14 @@
           "url": "https://luma.com/claude-cima"
         },
         {
+          "title": "Sydney | Claude Meetup",
+          "start": "2026-12-15T06:30:00Z",
+          "allDay": false,
+          "city": "Sydney",
+          "address": "Stone & Chalk Tech Central Sydney, Level 1/477 Pitt St, Haymarket NSW 2000, Australia",
+          "url": "https://luma.com/claude-8haf"
+        },
+        {
           "title": "Istanbul | Build Your Content Machine with Claude Code",
           "start": "2026-12-15T16:00:00Z",
           "allDay": false,
@@ -587,6 +555,22 @@
           "city": "Stuttgart",
           "address": null,
           "url": "https://luma.com/claude-es9s"
+        },
+        {
+          "title": "Detroit | Hands-On Claude Evals Workshop",
+          "start": "2026-12-15T23:00:00Z",
+          "allDay": false,
+          "city": "Detroit",
+          "address": "1080 W Entrance Dr, Auburn Hills, MI 48326, USA",
+          "url": "https://luma.com/claude-929u"
+        },
+        {
+          "title": "Bhopal | Claude Code Workshop",
+          "start": "2026-12-16T11:30:00Z",
+          "allDay": false,
+          "city": "Bhopal",
+          "address": null,
+          "url": "https://luma.com/claude-064n"
         },
         {
           "title": "Claude Meetup Barcelona | End of Year Review",
@@ -629,6 +613,14 @@
           "url": "https://luma.com/claude-mlsk"
         },
         {
+          "title": "Barcelona | Claude Coworking Day",
+          "start": "2026-12-18T09:00:00Z",
+          "allDay": false,
+          "city": "Barcelona",
+          "address": "OneCoWork Poblenou | Coworking Barcelona 22@, Carrer de la Llacuna, 15, Sant Martí, 08005 Barcelona, Spain",
+          "url": "https://luma.com/claude-e2jo"
+        },
+        {
           "title": "Anchorage | Agents on the Team: A Claude Workshop",
           "start": "2026-12-19T01:00:00Z",
           "allDay": false,
@@ -643,6 +635,14 @@
           "city": "Kagoshima",
           "address": "Mark Maizan, 9-15 Meizanchō, Kagoshima, 892-0821, Japan",
           "url": "https://luma.com/claude-mwg1"
+        },
+        {
+          "title": "Sendai | Claude Meetup",
+          "start": "2026-12-19T06:00:00Z",
+          "allDay": false,
+          "city": "Sendai",
+          "address": "enspace, 1-chōme-4-9 Kokubunchō, Aoba Ward, Sendai, Miyagi 980-0803, Japan",
+          "url": "https://luma.com/claude-69y4"
         }
       ],
       "error": null
@@ -662,7 +662,7 @@
           "start": "2026-12-09T01:30:00Z",
           "allDay": false,
           "city": null,
-          "address": "54 Mint Cucina Romana, 16 Mint Plaza, San Francisco, CA 94103, USA",
+          "address": null,
           "url": "https://luma.com/langchain-5v6c"
         },
         {

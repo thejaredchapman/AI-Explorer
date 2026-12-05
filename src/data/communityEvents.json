@@ -1,73 +1,9 @@
 {
-  "updatedAt": "2026-12-04T19:30:55.433Z",
+  "updatedAt": "2026-12-05T19:00:13.410Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Nagasaki | Claude Code Workshop / 長崎AIスポーツチャレンジ2026 〜長崎はAIでどう面白くなるのか〜",
-          "start": "2026-12-05T01:00:00Z",
-          "allDay": false,
-          "city": "Nagasaki",
-          "address": "WORK@NAGASAKI （ワークアットナガサキ）コワーキング, Japan, 〒850-0046 Nagasaki, Saiwaimachi, 6−７−１ 10F NAGASAKI STADIUM CITY NORTH",
-          "url": "https://luma.com/claude-718x"
-        },
-        {
-          "title": "Aomori | Claude Code Meetup",
-          "start": "2026-12-05T05:00:00Z",
-          "allDay": false,
-          "city": "Aomori",
-          "address": "AOMORI STARTUP CENTER, Aomori City, Aomori, Japan",
-          "url": "https://luma.com/claude-yzwa"
-        },
-        {
-          "title": "Bangkok | Claude Code Build Day",
-          "start": "2026-12-05T05:00:00Z",
-          "allDay": false,
-          "city": "Bangkok",
-          "address": null,
-          "url": "https://luma.com/claude-jviq"
-        },
-        {
-          "title": "Cape Town | Claude & Coffee Meetup",
-          "start": "2026-12-05T07:00:00Z",
-          "allDay": false,
-          "city": "Cape Town",
-          "address": "Roamwork Harrington, 50 Harrington St, District Six, Cape Town, 7925, South Africa",
-          "url": "https://luma.com/claude-i36b"
-        },
-        {
-          "title": "São Paulo | Claude for Healthcare",
-          "start": "2026-12-05T12:00:00Z",
-          "allDay": false,
-          "city": "São Paulo",
-          "address": "InovaHC, R. Dr. Ovídio Pires de Campos - Cerqueira César, São Paulo - SP, 05401-000, Brazil",
-          "url": "https://luma.com/claude-jpm5"
-        },
-        {
-          "title": "Medellin | Claude Code Build Day",
-          "start": "2026-12-05T14:00:00Z",
-          "allDay": false,
-          "city": "Medellin",
-          "address": null,
-          "url": "https://luma.com/claude-5prr"
-        },
-        {
-          "title": "San Francisco | Claude Community x Release Before Ready",
-          "start": "2026-12-05T17:00:00Z",
-          "allDay": false,
-          "city": "San Francisco",
-          "address": null,
-          "url": "https://luma.com/clauderbr"
-        },
-        {
-          "title": "Torino | Claude Conversation",
-          "start": "2026-12-05T17:30:00Z",
-          "allDay": false,
-          "city": "Torino",
-          "address": null,
-          "url": "https://luma.com/claude-community-torino-conversation"
-        },
         {
           "title": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
           "start": "2026-12-06T00:30:00Z",
@@ -89,7 +25,7 @@
           "start": "2026-12-06T09:00:00Z",
           "allDay": false,
           "city": "Tokyo",
-          "address": "高輪ゲートウェイ駅付近 / near Takanawa Gateway Station, Tokyo",
+          "address": null,
           "url": "https://luma.com/claude-j4r4"
         },
         {
@@ -133,20 +69,20 @@
           "url": "https://luma.com/cccl"
         },
         {
-          "title": "Munich | Claude and Coffee",
-          "start": "2026-12-08T08:00:00Z",
-          "allDay": false,
-          "city": "Munich",
-          "address": null,
-          "url": "https://luma.com/claude-qn3x"
-        },
-        {
           "title": "Okayama | Claude Workshop for Business",
           "start": "2026-12-08T09:00:00Z",
           "allDay": false,
           "city": "Okayama",
           "address": "コワーキングスペース Wonderwall, Japan, 〒700-0023 Okayama, Kita Ward, Ekimaechō, 1-chōme−8−１８ ２F",
           "url": "https://luma.com/claude-b7iu"
+        },
+        {
+          "title": "Munich | Claude and Coffee",
+          "start": "2026-12-08T09:00:00Z",
+          "allDay": false,
+          "city": "Munich",
+          "address": null,
+          "url": "https://luma.com/claude-qn3x"
         },
         {
           "title": "Munich | Claude Conversation: Building again: starting from scratch in the AI-native era",
@@ -277,6 +213,14 @@
           "url": "https://luma.com/claude-rel9"
         },
         {
+          "title": "Dakar | Claude Build Day SALTIS",
+          "start": "2026-12-09T09:00:00Z",
+          "allDay": false,
+          "city": "Dakar",
+          "address": "Grand Théâtre National de Dakar, Dakar, Senegal",
+          "url": "https://luma.com/claude-7rqd"
+        },
+        {
           "title": "Matsue | Claude Fable 5.2 Build Day",
           "start": "2026-12-09T10:00:00Z",
           "allDay": false,
@@ -341,7 +285,7 @@
           "url": "https://luma.com/claude-xe1s"
         },
         {
-          "title": "Santiago | FOUNDER & DEVPS Claude Meetup",
+          "title": "Santiago | FOUNDER & DEVS Claude Meetup",
           "start": "2026-12-10T20:30:00Z",
           "allDay": false,
           "city": "Santiago",
@@ -557,7 +501,7 @@
           "url": "https://luma.com/claude-es9s"
         },
         {
-          "title": "Detroit | Hands-On Claude Evals Workshop",
+          "title": "Detroit | Hands-On Claude PM Evals Workshop",
           "start": "2026-12-15T23:00:00Z",
           "allDay": false,
           "city": "Detroit",
@@ -643,20 +587,68 @@
           "city": "Sendai",
           "address": "enspace, 1-chōme-4-9 Kokubunchō, Aoba Ward, Sendai, Miyagi 980-0803, Japan",
           "url": "https://luma.com/claude-69y4"
+        },
+        {
+          "title": "Barcelona | Claude & Coffee (Women in Tech) / Holiday Edition",
+          "start": "2026-12-19T09:00:00Z",
+          "allDay": false,
+          "city": "Barcelona",
+          "address": null,
+          "url": "https://luma.com/claude-ip78"
+        },
+        {
+          "title": "Fukuoka | Claude Demo Night",
+          "start": "2026-12-19T09:30:00Z",
+          "allDay": false,
+          "city": "Fukuoka",
+          "address": "G's ACADEMY, Japan, 〒810-0041 Fukuoka, Chuo Ward, Daimyō, 1-chōme−3−４１ Prio.Daimyo.Bld, 1F",
+          "url": "https://luma.com/claude-zi15"
+        },
+        {
+          "title": "Bangalore | Claude for Everyone",
+          "start": "2026-12-19T10:30:00Z",
+          "allDay": false,
+          "city": "Bangalore",
+          "address": null,
+          "url": "https://luma.com/claude-Bangalore"
+        },
+        {
+          "title": "Claude AI for Creators and Filmmakers Bhopal | Claude Workshop",
+          "start": "2026-12-19T12:00:00Z",
+          "allDay": false,
+          "city": null,
+          "address": "Ravindra Bhawan and Minto Hall, Bhopal",
+          "url": "https://luma.com/claude-dw2f"
+        },
+        {
+          "title": "Miami | Claude Build Day For Kids",
+          "start": "2026-12-19T15:00:00Z",
+          "allDay": false,
+          "city": "Miami",
+          "address": null,
+          "url": "https://luma.com/claude-v667"
+        },
+        {
+          "title": "Glendale | Claude Workshop",
+          "start": "2026-12-19T19:00:00Z",
+          "allDay": false,
+          "city": "Glendale",
+          "address": null,
+          "url": "https://luma.com/claude-v44z"
+        },
+        {
+          "title": "Mumbai | Claude Game House: Meetup",
+          "start": "2026-12-20T03:30:00Z",
+          "allDay": false,
+          "city": "Mumbai",
+          "address": null,
+          "url": "https://luma.com/claude-gamemeetup"
         }
       ],
       "error": null
     },
     "langchain": {
       "events": [
-        {
-          "title": "LangChain x hackers&wizards Hackathon: Building with Agent Harnesses (Hamburg)",
-          "start": "2026-12-04T16:00:00Z",
-          "allDay": false,
-          "city": null,
-          "address": null,
-          "url": "https://luma.com/s77skh49"
-        },
         {
           "title": "LangChain Dinner Series: The New Playbook for Sales in the Age of AI",
           "start": "2026-12-09T01:30:00Z",

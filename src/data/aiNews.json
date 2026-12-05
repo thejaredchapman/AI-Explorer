@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T19:30:54.265Z",
-  "from": "2026-11-04",
-  "to": "2026-12-04",
+  "updatedAt": "2026-12-05T19:00:12.422Z",
+  "from": "2026-11-05",
+  "to": "2026-12-05",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -12,19 +12,19 @@
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 12,
+      "count": 14,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 67,
+      "count": 69,
       "error": null
     },
     {
       "domain": "bloomberg.com",
       "name": "Bloomberg",
-      "count": 15,
+      "count": 17,
       "error": null
     },
     {
@@ -36,11 +36,92 @@
     {
       "domain": "gizmodo.com",
       "name": "Gizmodo",
-      "count": 15,
+      "count": 6,
       "error": null
     }
   ],
   "articles": [
+    {
+      "title": "SOUND OFF: Bill Gates' AI warnings spark big reaction",
+      "description": "Microsoft co-founder Bill Gates wrote an open letter to Congress on AI, giving lawmakers a seven-step proposal on what to do next. What do you think? Comment here!",
+      "url": "https://www.foxnews.com/tech/sound-off-bill-gates-ai-warnings-spark-big-reaction",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-04T14:19:10Z"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who …",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-04T13:57:34Z"
+    },
+    {
+      "title": "Bill Gates urges Congress to make AI its chief priority",
+      "description": "Bill Gates authored an open letter calling for Congress to make tackling the issue of artificial intelligence the top priority.",
+      "url": "https://www.foxnews.com/politics/bill-gates-urges-congress-make-ai-its-chief-priority",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Alex Nitzberg",
+      "publishedAt": "2026-12-04T12:43:30Z"
+    },
+    {
+      "title": "DoorDash says customer data exposed in AI-assisted breach | CNN Business",
+      "description": "DoorDash revealed Thursday apparent hackers recently used “AI tools” to access customer data, including home addresses and contact details, of its users across the US, Canada, Australia and New Zealand.",
+      "url": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Laura Sharman",
+      "publishedAt": "2026-12-04T06:00:43Z"
+    },
+    {
+      "title": "Gold holds gains as AI-driven crypto rout revives haven demand",
+      "description": "While gold has often moved in line with risk assets like equities and cryptocurrencies this year, Thursday’s jump suggests some investors see it as a hedge",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": "Bloomberg",
+      "publishedAt": "2026-12-04T04:39:13Z"
+    },
+    {
+      "title": "Anthropic to join Nasdaq 100, paving way for passive fund buying",
+      "description": "Anthropic’s inclusion would generate more than $12 billion in demand for its shares, according to an estimate by Min Moon, an analyst at JPMorgan Chase & Co",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": "Bloomberg",
+      "publishedAt": "2026-12-04T04:23:36Z"
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "description": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" d…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Yael Grauer",
+      "publishedAt": "2026-12-03T22:59:14Z"
+    },
+    {
+      "title": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security | CNN Business",
+      "description": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security | CNN Businesscnn.com",
+      "url": "https://www.cnn.com/2026/12/03/business/quantum-ai-security",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "David Goldman",
+      "publishedAt": "2026-12-03T21:29:59Z"
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "description": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Justine Calma",
+      "publishedAt": "2026-12-03T20:22:46Z"
+    },
     {
       "title": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto | CNN Business",
       "description": "Bitcoin dropped sharply on Thursday and hit its lowest level in more than two years after warnings about artificial intelligence’s advances in cryptography rattled confidence in the security of digital assets.",
@@ -1725,33 +1806,6 @@
       "publishedAt": "2026-11-08T17:23:19Z"
     },
     {
-      "title": "Chatbots might be coming to Apple’s HomeView",
-      "description": "Code in the iOS 27.3 beta suggests that Apple could add support for chatbots to its smart home hub. There's a flag listed for a \"Conversational Apps\" category. While there are no details about what apps would fall under that heading, it seems reasonable that …",
-      "url": "https://www.theverge.com/tech/1029526/chatbots-might-be-coming-to-apples-homeview",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Terrence O’Brien",
-      "publishedAt": "2026-11-08T15:00:30Z"
-    },
-    {
-      "title": "NYT Cooking’s AI assistant saved my weeknight chicken, but almost ruined my cake",
-      "description": "Around 7PM each weeknight, I find myself standing in front of the fridge, trying to decide on something for dinner that won't make my husband complain, \"Chicken again?\" Yes, I should meal plan more, but I don't, so this is where I'm at. A nightly battle in wh…",
-      "url": "https://www.theverge.com/tech/1029489/nyt-cooking-ai-assistant-review",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jennifer Pattison Tuohy",
-      "publishedAt": "2026-11-07T15:47:15Z"
-    },
-    {
-      "title": "AI broke the cybersecurity world. What’s next?",
-      "description": "Today, I’m talking with Alex Stamos, chief security officer at Cognition and longtime cybersecurity expert, about what a mess cybersecurity is right now. This episode is part one of a special series looking at AI in real life. I’ve always enjoyed talking to A…",
-      "url": "https://www.theverge.com/podcast/1029038/ai-cybersecurity-hackers-data-breach-dark-age-alex-stamos",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Nilay Patel",
-      "publishedAt": "2026-11-07T05:43:11Z"
-    },
-    {
       "title": "Fox News AI Newsletter: Voters' unmistakable message",
       "description": "The Fox News AI Newsletter covers the latest artificial intelligence technology advancements, including the challenges and opportunities AI presents now and for the future.",
       "url": "https://www.foxnews.com/tech/fox-news-ai-newsletter-voters-unmistakable-message",
@@ -1831,87 +1885,6 @@
       "domain": "gizmodo.com",
       "author": "Mike Pearl",
       "publishedAt": "2026-11-05T10:00:39Z"
-    },
-    {
-      "title": "The First AI Slop Election Is Over. The Slop Isn’t Going Anywhere.",
-      "description": "Republicans and their allies spent $169 million in AI-generated ads this election season, according to one research group.",
-      "url": "https://gizmodo.com/the-first-ai-slop-election-is-over-the-slop-isnt-going-anywhere-2000835215",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-11-04T23:10:07Z"
-    },
-    {
-      "title": "Sam Altman: You’re Completely Right About RAM. I’m Sorry for the Confusion. Here’s What Happened",
-      "description": "The OpenAI CEO is backpedaling after suggesting worldwide RAM supplies should be further diverted to data centers.",
-      "url": "https://gizmodo.com/sam-altman-youre-completely-right-about-ram-im-sorry-for-the-confusion-heres-what-happened-2000835208",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Tom McKay",
-      "publishedAt": "2026-11-04T21:45:49Z"
-    },
-    {
-      "title": "Google Tries to Walk Back Controversial School AI Policy Following Political Backlash",
-      "description": "Google backtracks on executive's threat that if AI goes, so does Search.",
-      "url": "https://gizmodo.com/google-tries-to-walk-back-controversial-school-ai-policy-following-political-backlash-2000834986",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Ece Yildirim",
-      "publishedAt": "2026-11-04T21:15:17Z"
-    },
-    {
-      "title": "AI and Crypto’s Election Spending Spree Backfired Spectacularly",
-      "description": "The two industries poured hundreds of millions into the 2026 midterms, but some of their biggest political bets didn't pay off.",
-      "url": "https://gizmodo.com/ai-and-cryptos-election-spending-spree-backfired-spectacularly-2000834750",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Bruce Gil",
-      "publishedAt": "2026-11-04T18:20:27Z"
-    },
-    {
-      "title": "Schrödinger’s Election: AI Data Centers Were on the Ballot Even When They Weren’t",
-      "description": "The midterms were the first proxy election on AI and data centers, and Silicon Valley lost in a landslide.",
-      "url": "https://gizmodo.com/schrodingers-election-ai-data-centers-were-on-the-ballot-even-when-they-werent-2000834814",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Ece Yildirim",
-      "publishedAt": "2026-11-04T16:35:33Z"
-    },
-    {
-      "title": "Sonos Is Giving Its App a Heavy Dose of AI",
-      "description": "Sonos27voice is arriving soon to give users a more natural voice assistant.",
-      "url": "https://gizmodo.com/sonos-ai-app-update-sonos27voice-2000834827",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "James Pero",
-      "publishedAt": "2026-11-04T16:00:37Z"
-    },
-    {
-      "title": "‘The Institute’ Season 2 Adds AI to Its List of Dystopian Horrors",
-      "description": "The Stephen King adaptation from director Jack Bender and writer Benjamin Cavell starring Joe Freeman, Ben Barnes, and Mary-Louise Parker returns to MGM+ on November 8.",
-      "url": "https://gizmodo.com/the-institute-season-2-adds-ai-to-its-list-of-dystopian-horrors-2000833327",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Cheryl Eddy",
-      "publishedAt": "2026-11-04T15:00:51Z"
-    },
-    {
-      "title": "Voters Turn Election Night Into a Bloodbath for AI Data Centers",
-      "description": "Republicans and tech companies have tried to sell data centers as economy-boosting engineering marvels. Voters didn’t buy it.",
-      "url": "https://gizmodo.com/voters-turn-election-night-into-a-bloodbath-for-ai-data-centers-2000834821",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Webb Wright",
-      "publishedAt": "2026-11-04T14:31:02Z"
-    },
-    {
-      "title": "Apple Begins Testing Its Controversial Always-Listening AI Feature",
-      "description": "Here's your warning!",
-      "url": "https://gizmodo.com/apple-begins-testing-its-controversial-always-listening-ai-feature-2000834615",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": "Ece Yildirim",
-      "publishedAt": "2026-11-04T00:12:34Z"
     }
   ]
 }

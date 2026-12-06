@@ -1,49 +1,9 @@
 {
-  "updatedAt": "2026-12-05T19:00:13.410Z",
+  "updatedAt": "2026-12-06T18:58:34.114Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
-          "start": "2026-12-06T00:30:00Z",
-          "allDay": false,
-          "city": "San Francisco Claude Meetup",
-          "address": null,
-          "url": "https://luma.com/claude-9us2"
-        },
-        {
-          "title": "SHIGA | Claude Meetup 滋賀キックオフ",
-          "start": "2026-12-06T04:30:00Z",
-          "allDay": false,
-          "city": "SHIGA",
-          "address": null,
-          "url": "https://luma.com/shiga20261206"
-        },
-        {
-          "title": "Tokyo | Claude Meetup x Healthcare",
-          "start": "2026-12-06T09:00:00Z",
-          "allDay": false,
-          "city": "Tokyo",
-          "address": null,
-          "url": "https://luma.com/claude-j4r4"
-        },
-        {
-          "title": "Gift-city Gandhinagar | Claude Code Build Day",
-          "start": "2026-12-06T09:30:00Z",
-          "allDay": false,
-          "city": "Gift-city Gandhinagar",
-          "address": null,
-          "url": "https://luma.com/claude-2oo6"
-        },
-        {
-          "title": "Bhopal | Claude for Chartered Accountants Meetup",
-          "start": "2026-12-06T12:00:00Z",
-          "allDay": false,
-          "city": "Bhopal",
-          "address": null,
-          "url": "https://luma.com/claude-m3ex"
-        },
         {
           "title": "AI in Production: 2026 in Review, 2027 Ahead",
           "start": "2026-12-07T17:30:00Z",
@@ -89,7 +49,7 @@
           "start": "2026-12-08T10:00:00Z",
           "allDay": false,
           "city": "Munich",
-          "address": "KI-Campus Tucherpark, Sederanger 5, 80538 München, Germany",
+          "address": "Sederanger 5, 80538 München, Germany",
           "url": "https://luma.com/claude-13j5"
         },
         {
@@ -113,7 +73,7 @@
           "start": "2026-12-08T13:00:00Z",
           "allDay": false,
           "city": "Munich",
-          "address": "KI-Campus Tucherpark, Munich, Germany",
+          "address": "Sederanger 5, 80538 München, Germany",
           "url": "https://luma.com/claude-p24i"
         },
         {
@@ -121,7 +81,7 @@
           "start": "2026-12-08T14:00:00Z",
           "allDay": false,
           "city": "Munich",
-          "address": "KI-Campus Tucherpark",
+          "address": "Sederanger 5, 80538 München, Germany",
           "url": "https://luma.com/claude-ry6s"
         },
         {
@@ -201,7 +161,7 @@
           "start": "2026-12-09T08:00:00Z",
           "allDay": false,
           "city": "Munich",
-          "address": "KI-Campus Tucherpark, Munich (Corner room)",
+          "address": "Sederanger 5, 80538 München, Germany",
           "url": "https://luma.com/claude-iwyo"
         },
         {
@@ -339,6 +299,14 @@
           "city": "Osaka",
           "address": "North Gate Building, 3-chōme-1-3 Umeda, Kita Ward, Osaka, 530-0001, Japan",
           "url": "https://luma.com/claude-hmwu"
+        },
+        {
+          "title": "Madrid | Claude Meetup | Aniversario MCP",
+          "start": "2026-12-11T17:00:00Z",
+          "allDay": false,
+          "city": "Madrid",
+          "address": "Igeneris, Calle de Larra, 12, 1D, Centro, 28004 Madrid, Spain",
+          "url": "https://luma.com/claude-dxqk"
         },
         {
           "title": "San Francisco | Claude & Coffee at Antler",
@@ -501,6 +469,14 @@
           "url": "https://luma.com/claude-es9s"
         },
         {
+          "title": "Prague | Claude Meetup",
+          "start": "2026-12-15T16:30:00Z",
+          "allDay": false,
+          "city": "Prague",
+          "address": "Etnetera, 49, Jankovcova 1037, 170 00 Praha 7-Holešovice, Czechia",
+          "url": "https://luma.com/claude-1nki"
+        },
+        {
           "title": "Detroit | Hands-On Claude PM Evals Workshop",
           "start": "2026-12-15T23:00:00Z",
           "allDay": false,
@@ -643,6 +619,30 @@
           "city": "Mumbai",
           "address": null,
           "url": "https://luma.com/claude-gamemeetup"
+        },
+        {
+          "title": "Kurume | Claude Code Workshop",
+          "start": "2026-12-20T04:30:00Z",
+          "allDay": false,
+          "city": "Kurume",
+          "address": "Kurume City Plaza, Small Meeting Rooms 1+2, 8-1 Mutsumon-machi, Kurume, Fukuoka 830-0031, Japan",
+          "url": "https://luma.com/claude-eb5q"
+        },
+        {
+          "title": "Yamaguchi | Claude × 医療・ヘルスケア 入門Workshop",
+          "start": "2026-12-20T05:00:00Z",
+          "allDay": false,
+          "city": "Yamaguchi",
+          "address": "YIC Studio, 2-24 Ogōrikoganemachi, Yamaguchi, 754-0021, Japan",
+          "url": "https://luma.com/claude-68j2"
+        },
+        {
+          "title": "Mumbai | Claude Game House: Build Day",
+          "start": "2026-12-20T07:30:00Z",
+          "allDay": false,
+          "city": "Mumbai",
+          "address": "Mumbai, India",
+          "url": "https://luma.com/claude-gaming"
         }
       ],
       "error": null

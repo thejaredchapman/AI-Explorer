@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T18:58:32.594Z",
-  "from": "2026-11-06",
-  "to": "2026-12-06",
+  "updatedAt": "2026-12-08T00:12:40.636Z",
+  "from": "2026-11-08",
+  "to": "2026-12-08",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -18,7 +18,7 @@
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 69,
+      "count": 71,
       "error": null
     },
     {
@@ -41,6 +41,69 @@
     }
   ],
   "articles": [
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloom…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Terrence O’Brien",
+      "publishedAt": "2026-12-06T19:11:59Z"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "description": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness de…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Terrence O’Brien",
+      "publishedAt": "2026-12-06T16:21:15Z"
+    },
+    {
+      "title": "DoorDash data breach exposes personal info in AI attack",
+      "description": "DoorDash says hackers used AI tools to access customer contact info, and experts warn the data breach could fuel convincing phishing scams targeting users.",
+      "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Tessa Hoyos",
+      "publishedAt": "2026-12-06T15:09:38Z"
+    },
+    {
+      "title": "Human vs ChatGPT NFL Week 13 betting picks: The only team both sides can agree on is the 1-10 Dolphins",
+      "description": "The week a struggling handicapper finally told readers to bet against him, he went 4-1, and now he and the robot have settled on the same 1-10 underdog.",
+      "url": "https://www.foxnews.com/outkick-sports/human-vs-chatgpt-nfl-week-13-betting-picks-only-team-both-sides-agree-1-10-dolphins",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Dan Zaksheske",
+      "publishedAt": "2026-12-06T12:55:22Z"
+    },
+    {
+      "title": "Parents Sue Google Over Classroom AI",
+      "description": "Parents across eight states are suing Google to remove its Gemini AI from K-12 Chromebooks and Classroom apps, claiming the technology harms students' critical thinking and brain development. Learn more about your ad choices. Visit podcastchoices.com/adchoi…",
+      "url": "https://radio.foxnews.com/2026/12/06/parents-sue-google-over-classroom-ai/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-06T09:32:02Z"
+    },
+    {
+      "title": "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China",
+      "description": "The United Kingdom's MI6 chief Blaise Metreweli warned AI \"might accelerate access to the development of chemical, biological, or autonomous weapons.\"",
+      "url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Greg Norman-Diamond",
+      "publishedAt": "2026-12-05T19:53:09Z"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they imme…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Terrence O’Brien",
+      "publishedAt": "2026-12-05T19:52:40Z"
+    },
     {
       "title": "Inside the ‘horrible game of telephone’ that set off panic on AI encryption | CNN Business",
       "description": "Last month, as 20 or so of the world’s leading cryptography experts prepared to gather at MIT for a two-day workshop, a bombshell landed in the group’s Slack channel.",
@@ -85,6 +148,15 @@
       "domain": "theverge.com",
       "author": "Sean Hollister",
       "publishedAt": "2026-12-04T23:33:18Z"
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "description": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaquen…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Charles Pulliam-Moore",
+      "publishedAt": "2026-12-04T21:47:34Z"
     },
     {
       "title": "Amazon may have cracked down on some AI toys — but it’s still selling the one from our exposé.",
@@ -1806,42 +1878,6 @@
       "publishedAt": "2026-11-09T17:33:07Z"
     },
     {
-      "title": "Trump’s 60 Minutes interview touched on AI safety, threat to arrest an AI exec",
-      "description": "Asked about AI executives' warnings about their models' safety on 60 Minutes, Trump said, \"I think that the risk is not nearly as real as it- as they talk, and I think the risk can be managed, and it's managed.\" He claimed the DOJ is managing that risk, and s…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029802/trump-60-minutes-ai",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-09T15:50:38Z"
-    },
-    {
-      "title": "Disney and Adobe are building generative AI tools together",
-      "description": "The Walt Disney Company has teamed up with Adobe to develop proprietary \"artist-led\" generative AI models to support Disney's production pipeline. The multi-year partnership was announced today at Adobe's MAX conference, and will see Adobe providing Disney wi…",
-      "url": "https://www.theverge.com/tech/1029773/disney-adobe-generative-ai-partnership",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-09T15:38:56Z"
-    },
-    {
-      "title": "Jonathan Kanter is using AI to take on Big Tech",
-      "description": "When Jonathan Kanter stepped down as head of the Justice Department's Antitrust Division in 2024, he set out to keep fighting to dismantle illegal monopolies. But this time, he's continuing the fight in the private sector, and with a perhaps unexpected tool: …",
-      "url": "https://www.theverge.com/policy/1029652/kanter-doj-biden-legal-tech",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Lauren Feiner",
-      "publishedAt": "2026-11-09T14:10:44Z"
-    },
-    {
-      "title": "Instagram’s AI age detection is expanding globally",
-      "description": "Meta is globally expanding the age estimation technology it uses to find teenagers on Instagram who haven't correctly disclosed their age. The rollout will automatically place \"millions more teens on Instagram into Teen Account protections,\" according to Meta…",
-      "url": "https://www.theverge.com/tech/1029627/meta-instagram-ai-age-assurance-global-expansion",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-09T10:39:49Z"
-    },
-    {
       "title": "EXCLUSIVE: Trump's FAA touts new AI-powered tool helping thousands of passengers avoid flight delays",
       "description": "The Trump administration's SMART system rerouted nearly 180 flights carrying 24,000 passengers, cutting flight times by over 10 minutes on average.",
       "url": "https://www.foxnews.com/politics/exclusive-trumps-faa-touts-new-ai-powered-tool-helping-thousands-passengers-avoid-flight-delays",
@@ -1849,24 +1885,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-11-09T10:00:38Z"
-    },
-    {
-      "title": "Fox News AI Newsletter: Voters' unmistakable message",
-      "description": "The Fox News AI Newsletter covers the latest artificial intelligence technology advancements, including the challenges and opportunities AI presents now and for the future.",
-      "url": "https://www.foxnews.com/tech/fox-news-ai-newsletter-voters-unmistakable-message",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-06T15:12:01Z"
-    },
-    {
-      "title": "Oil-rich UAE makes massive AI bet as Sam Altman unveils ambitious plan to transform energy industry",
-      "description": "OpenAI's Sam Altman named energy as his biggest challenge at ADIPEC 2026, where Abu Dhabi unveiled ambitious AI partnerships with ADNOC and G42.",
-      "url": "https://www.foxnews.com/world/oil-rich-uae-makes-massive-ai-bet-sam-altman-unveils-ambitious-plan-transform-energy-industry",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-06T09:00:17Z"
     }
   ]
 }

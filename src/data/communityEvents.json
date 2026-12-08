@@ -1,33 +1,9 @@
 {
-  "updatedAt": "2026-12-06T18:58:34.114Z",
+  "updatedAt": "2026-12-08T00:12:42.214Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "AI in Production: 2026 in Review, 2027 Ahead",
-          "start": "2026-12-07T17:30:00Z",
-          "allDay": false,
-          "city": null,
-          "address": "12 Rue Martel, 75010 Paris, France",
-          "url": "https://luma.com/claude-f7bl"
-        },
-        {
-          "title": "Belgrade | Claude for Product and Engineering",
-          "start": "2026-12-07T17:30:00Z",
-          "allDay": false,
-          "city": "Belgrade",
-          "address": null,
-          "url": "https://luma.com/claude-tlkx"
-        },
-        {
-          "title": "Central London | LON10: CCCL Turns 1",
-          "start": "2026-12-07T18:30:00Z",
-          "allDay": false,
-          "city": "Central London",
-          "address": "The Winters of the World, Finsbury Square, London EC2A 1RR, UK",
-          "url": "https://luma.com/cccl"
-        },
         {
           "title": "Okayama | Claude Workshop for Business",
           "start": "2026-12-08T09:00:00Z",
@@ -245,6 +221,14 @@
           "url": "https://luma.com/claude-xe1s"
         },
         {
+          "title": "Paris | Claude for Real Estate",
+          "start": "2026-12-10T17:00:00Z",
+          "allDay": false,
+          "city": "Paris",
+          "address": null,
+          "url": "https://luma.com/claude-ki8z"
+        },
+        {
           "title": "Santiago | FOUNDER & DEVS Claude Meetup",
           "start": "2026-12-10T20:30:00Z",
           "allDay": false,
@@ -325,6 +309,14 @@
           "url": "https://luma.com/claude-1j33"
         },
         {
+          "title": "Bhopal | Claude Workshop",
+          "start": "2026-12-12T10:30:00Z",
+          "allDay": false,
+          "city": "Bhopal",
+          "address": null,
+          "url": "https://luma.com/claude-4582"
+        },
+        {
           "title": "Houston | Claude Code Impact Lab",
           "start": "2026-12-12T15:00:00Z",
           "allDay": false,
@@ -381,7 +373,7 @@
           "url": "https://luma.com/claude-s10y"
         },
         {
-          "title": "New York | Claude Community x Tavily",
+          "title": "New York | Claude Community x Tavily Build Day",
           "start": "2026-12-12T17:00:00Z",
           "allDay": false,
           "city": "New York",
@@ -429,6 +421,14 @@
           "url": "https://luma.com/claude-za69"
         },
         {
+          "title": "Amsterdam | Claude Meetup for Startups",
+          "start": "2026-12-14T17:00:00Z",
+          "allDay": false,
+          "city": "Amsterdam",
+          "address": "TAG Amsterdam, Jacob Bontiusplaats 9, 1018 LL Amsterdam, Netherlands",
+          "url": "https://luma.com/claude-ytee"
+        },
+        {
           "title": "Austin | Claude Code Impact Lab",
           "start": "2026-12-14T23:00:00Z",
           "allDay": false,
@@ -443,6 +443,14 @@
           "city": "San Diego",
           "address": null,
           "url": "https://luma.com/claude-cima"
+        },
+        {
+          "title": "New Delhi | Claude Code Build Day",
+          "start": "2026-12-15T04:30:00Z",
+          "allDay": false,
+          "city": "New Delhi",
+          "address": null,
+          "url": "https://luma.com/claude-xspn"
         },
         {
           "title": "Sydney | Claude Meetup",
@@ -635,14 +643,6 @@
           "city": "Yamaguchi",
           "address": "YIC Studio, 2-24 Ogōrikoganemachi, Yamaguchi, 754-0021, Japan",
           "url": "https://luma.com/claude-68j2"
-        },
-        {
-          "title": "Mumbai | Claude Game House: Build Day",
-          "start": "2026-12-20T07:30:00Z",
-          "allDay": false,
-          "city": "Mumbai",
-          "address": "Mumbai, India",
-          "url": "https://luma.com/claude-gaming"
         }
       ],
       "error": null

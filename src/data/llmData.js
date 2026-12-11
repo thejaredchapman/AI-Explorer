@@ -299,7 +299,7 @@ export const llmModels = [
     strengths: ['Best-in-class reasoning', 'PhD-level science', 'Competition-grade math', 'Extended thinking', '100K output'],
     limitations: ['Slow response times', 'Overkill for simple tasks', 'Less creative'],
     lifecycle: {
-      status: 'deprecated',
+      status: 'retired',
       retiresOn: '2026-12-11',
       replacement: 'gpt-6-2-sol',
       source: 'https://developers.openai.com/api/docs/deprecations',
@@ -337,7 +337,7 @@ export const llmModels = [
     strengths: ['Maximum accuracy reasoning', 'Extended thinking with high compute', 'Concise outputs', 'Best for critical tasks'],
     limitations: ['Very expensive', 'Very slow (minutes per response)', 'Overkill for most tasks', 'Closed source'],
     lifecycle: {
-      status: 'deprecated',
+      status: 'retired',
       retiresOn: '2026-12-11',
       replacement: 'gpt-6-2-sol',
       source: 'https://developers.openai.com/api/docs/deprecations',
@@ -451,7 +451,7 @@ export const llmModels = [
     strengths: ['Extended thinking', '400K context', 'Multimodal', 'Configurable effort', 'First GPT-5 generation'],
     limitations: ['Verbose outputs', 'Closed source'],
     lifecycle: {
-      status: 'deprecated',
+      status: 'retired',
       retiresOn: '2026-12-11',
       replacement: 'gpt-6-2-sol',
       source: 'https://developers.openai.com/api/docs/deprecations',
@@ -489,7 +489,7 @@ export const llmModels = [
     strengths: ['Affordable reasoning', '400K context', 'Extended thinking', 'Configurable effort', 'Multimodal'],
     limitations: ['Below full GPT-5', 'Verbose outputs', 'Slower than non-reasoning models'],
     lifecycle: {
-      status: 'deprecated',
+      status: 'retired',
       retiresOn: '2026-12-11',
       replacement: 'gpt-6-1-terra',
       source: 'https://developers.openai.com/api/docs/deprecations',
@@ -527,7 +527,7 @@ export const llmModels = [
     strengths: ['Cheapest GPT-5 model', 'Extended thinking', '400K context', 'Fast (141 t/s)', 'Multimodal'],
     limitations: ['Weakest in GPT-5 family', 'Verbose', 'Below frontier reasoning'],
     lifecycle: {
-      status: 'deprecated',
+      status: 'retired',
       retiresOn: '2026-12-11',
       replacement: 'gpt-6-luna',
       source: 'https://developers.openai.com/api/docs/deprecations',

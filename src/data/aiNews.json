@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T01:12:30.593Z",
-  "from": "2026-11-10",
-  "to": "2026-12-10",
+  "updatedAt": "2026-12-11T03:59:59.223Z",
+  "from": "2026-11-11",
+  "to": "2026-12-11",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -18,19 +18,19 @@
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 71,
+      "count": 72,
       "error": null
     },
     {
       "domain": "bloomberg.com",
       "name": "Bloomberg",
-      "count": 20,
+      "count": 21,
       "error": null
     },
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 96,
+      "count": 93,
       "error": null
     },
     {
@@ -41,6 +41,87 @@
     }
   ],
   "articles": [
+    {
+      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says | CNN",
+      "description": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.",
+      "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Associated Press",
+      "publishedAt": "2026-12-10T03:33:00Z"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "description": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accou…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Stevie Bonifield",
+      "publishedAt": "2026-12-09T23:19:04Z"
+    },
+    {
+      "title": "AI toys face Christmas crackdown after safety failures",
+      "description": "Amazon and eBay are restricting AI toys for kids after all five failed Common Sense Media safety checks, with some encouraging secrecy from parents.",
+      "url": "https://www.foxnews.com/tech/ai-toys-face-christmas-crackdown-safety-failures",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-12-09T19:24:34Z"
+    },
+    {
+      "title": "Protesters attempt to block doors to AI summit in NYC",
+      "description": "Protesters chanting \"AI power is war\" failed to block the AI summit in New York City, urging Gov. Kathy Hochul to stop data centers at the Javits Center.",
+      "url": "https://www.foxnews.com/us/protesters-attempt-block-doors-ai-summit-nyc",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Anders Hagstrom",
+      "publishedAt": "2026-12-09T18:16:52Z"
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "description": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Robert Hart",
+      "publishedAt": "2026-12-09T11:21:14Z"
+    },
+    {
+      "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+      "description": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs' models - OpenAI's GPT-Live voice model and Anthropic's …",
+      "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Andrew J. Hawkins",
+      "publishedAt": "2026-12-09T04:50:16Z"
+    },
+    {
+      "title": "Google debuts updated AI model for generating, editing images",
+      "description": "Nano Banana 3, the latest iteration of the model that Alphabet Inc.’s Google first debuted last year, includes new tools to make it easier to generate and edit photos",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": "Bloomberg",
+      "publishedAt": "2026-12-09T04:02:54Z"
+    },
+    {
+      "title": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
+      "description": "The CIA is reportedly sharing top-secret intelligence on China's AI advances and espionage threats with OpenAI, Anthropic, Google, Meta and xAI.",
+      "url": "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Bonny Chu",
+      "publishedAt": "2026-12-09T02:53:09Z"
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "description": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI a…",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jay Peters",
+      "publishedAt": "2026-12-09T02:28:57Z"
+    },
     {
       "title": "CIA Director John Ratcliffe on Global Flashpoints & the AI Arms Race",
       "description": "CIA Director John Ratcliffe pulls back the curtain on the 24/7 demands of running the Central Intelligence Agency with multiple global conflicts underway. He sat down with Bret at the Reagan National Defense Forum to weigh in on the high-stakes race with Chin…",
@@ -1822,96 +1903,6 @@
       "domain": "theverge.com",
       "author": "Jess Weatherbed",
       "publishedAt": "2026-11-11T12:56:24Z"
-    },
-    {
-      "title": "Oura is acquiring medical AI chatbot startup Counsel Health",
-      "description": "Oura announced its quarterly earnings today and said it agreed to acquire Counsel Health for $625 million, after adding the company's AI chatbot to its app earlier this year. Counsel Health calls itself an \"AI-native primary care company,\" using the app to de…",
-      "url": "https://www.theverge.com/gadgets/1031284/oura-counsel-health-acquisition",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-10T21:40:31Z"
-    },
-    {
-      "title": "Is AI deciding who's dangerous in Michigan prisons?",
-      "description": "Michigan's new prison scoring system claims 30% better violence prediction, but Recidiviz says it doesn't actually use AI to classify inmates.",
-      "url": "https://www.foxnews.com/tech/ai-deciding-whos-dangerous-michigan-prisons",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-10T19:30:01Z"
-    },
-    {
-      "title": "The US is winning the AI race. Jensen Huang could have blown it",
-      "description": "As espionage targets go, Jensen Huang is perhaps one of the least surprising on Earth. The Nvidia CEO runs one of the world's most valuable companies, controls the in-demand technology fueling the AI boom, and is cozy with presidents, CEOs, and all manner of …",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Robert Hart",
-      "publishedAt": "2026-11-10T19:04:05Z"
-    },
-    {
-      "title": "The indie game community is in disarray over AI and Big Walk",
-      "description": "Some Independent Games Festival (IGF) jurors published a statement yesterday saying they would not vote for games that use generative AI in \"any capacity.\" Soon after, the developer of indie hit Big Walk has published a statement saying it \"sparingly\" used AI…",
-      "url": "https://www.theverge.com/games/1030994/big-walk-independent-games-festival-igf-ai",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-10T17:32:47Z"
-    },
-    {
-      "title": "ChatGPT is getting verified AI ‘Business Agents’",
-      "description": "ChatGPT is going to let you chat with verified \"Business Agents\" that represent a brand to help you with things like comparison shopping. The feature, available first to \"eligible\" e-commerce and online service businesses in the US, is launching as part of a …",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-10T16:34:41Z"
-    },
-    {
-      "title": "eBay appears to have shut the door on third-party AI agents",
-      "description": "eBay appears to have blocked AI agents, including Meta's Muse, from browsing on the platform - the latest speed bump in the AI agent race. A reader tells The Verge that for several weeks he's had his Muse agent browse and curate a daily digest of watches for …",
-      "url": "https://www.theverge.com/tech/1030838/ebay-ai-agents-meta-muse-agentic-shopping",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Mia Sato",
-      "publishedAt": "2026-11-10T16:20:30Z"
-    },
-    {
-      "title": "Anthropic has its own AI-powered office suite now",
-      "description": "For years, Anthropic has been known for its focus on enterprise and coding tools that attract high-flying corporate clients, inspiring competing frontier labs - like OpenAI, SpaceXSI, and Meta - to copy its strategies. Earlier this year, Claude Code went thro…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Hayden Field",
-      "publishedAt": "2026-11-10T15:13:38Z"
-    },
-    {
-      "title": "Anthropic targets $1.4 trillion IPO",
-      "description": "Anthropic confirmed on Tuesday that its IPO could be one of the biggest ever, even while falling short of previous expectations. Its IPO price is expected to be between $70.00 and $78.00 per share and according to the Wall Street Journal's sources, Anthropic …",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030703/anthropic-ipo-1-4-trillion",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-10T14:06:54Z"
-    },
-    {
-      "title": "AI phishing scams turn your social posts against you",
-      "description": "University of Texas at Arlington researchers reveal how AI analyzes public Instagram posts to craft spear phishing emails that feel personal.",
-      "url": "https://www.foxnews.com/tech/ai-phishing-scams-turn-your-social-posts-against-you",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-10T12:33:37Z"
-    },
-    {
-      "title": "China set for record trade surplus as AI boom pushes it past $1 trillion in just 10 months",
-      "description": "China’s trade surplus surged past $1 trillion in the first 10 months as a global race to build AI infrastructure buoyed sales of high-tech products and helped offset weak domestic demand, a dynamic likely to sharpen tensions with major trading partners.",
-      "url": "https://www.cnn.com/2026/11/09/business/china-trade-surplus-1-trillion-intl-hnk",
-      "outlet": "CNN",
-      "domain": "cnn.com",
-      "author": null,
-      "publishedAt": "2026-11-10T04:10:24Z"
     }
   ]
 }

@@ -5,6 +5,7 @@ export const whatsNewSince = '2026-12-04';
 
 export const whatsNew = [
   { date: '2026-12-11', area: 'Models', text: 'GPT-6.3 Astra added ($8 / $40 per 1M tokens), OpenAI\'s new flagship.' },
+  { date: '2026-12-11', area: 'Models', text: 'Claude Opus 4.7 added ($5 / $25 per 1M tokens), listed as legacy with Claude Opus 5.5 as its replacement.' },
   { date: '2026-12-11', area: 'Models', text: 'GPT-5.6 Sol price corrected to $5 / $30 per 1M tokens.' },
   { date: '2026-12-11', area: 'Models', text: 'Gemini 4 Carbon and Gemini 4 Argon now show list price of $4 / $20 per 1M tokens after introductory pricing ended.' },
   { date: '2026-12-11', area: 'Models', text: 'Gemini 4 Argon marked deprecated; it retires December 15, 2026 and is replaced by Gemini 4 Carbon.' },

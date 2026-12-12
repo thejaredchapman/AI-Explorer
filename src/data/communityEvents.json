@@ -1,65 +1,9 @@
 {
-  "updatedAt": "2026-12-11T04:00:01.286Z",
+  "updatedAt": "2026-12-12T03:52:50.875Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Claude Community × Nova Hackathon — Reinventing Networking",
-          "start": "2026-12-11T00:00:00Z",
-          "allDay": true,
-          "city": null,
-          "address": "Nova Talent Madrid Office, Madrid, Spain",
-          "url": "https://luma.com/claude-xmxw"
-        },
-        {
-          "title": "Zürich | Claude Conversation | AI for Personal Productivity",
-          "start": "2026-12-11T07:30:00Z",
-          "allDay": false,
-          "city": "Zürich",
-          "address": "Bridge, Europaallee 22, 8004 Zürich",
-          "url": "https://luma.com/claude-zurich-ai-productivity"
-        },
-        {
-          "title": "Osaka | Claude Code Meetup",
-          "start": "2026-12-11T09:45:00Z",
-          "allDay": false,
-          "city": "Osaka",
-          "address": "North Gate Building, 3-chōme-1-3 Umeda, Kita Ward, Osaka, 530-0001, Japan",
-          "url": "https://luma.com/claude-hmwu"
-        },
-        {
-          "title": "Madrid | Claude Meetup | Aniversario MCP",
-          "start": "2026-12-11T17:00:00Z",
-          "allDay": false,
-          "city": "Madrid",
-          "address": "Igeneris, Calle de Larra, 12, 1D, Centro, 28004 Madrid, Spain",
-          "url": "https://luma.com/claude-dxqk"
-        },
-        {
-          "title": "San Francisco | Claude & Coffee at Antler",
-          "start": "2026-12-11T17:00:00Z",
-          "allDay": false,
-          "city": "San Francisco",
-          "address": null,
-          "url": "https://luma.com/claude-sf-coffee"
-        },
-        {
-          "title": "Anchorage | Creating Videos with Claude Code Workshop",
-          "start": "2026-12-12T01:00:00Z",
-          "allDay": false,
-          "city": "Anchorage",
-          "address": "UAA Consortium Library, LIB 307, Anchorage, Alaska",
-          "url": "https://luma.com/claude-1j33"
-        },
-        {
-          "title": "Nagoya | Claude Meetup※参加者グロービス生限定※",
-          "start": "2026-12-12T06:00:00Z",
-          "allDay": false,
-          "city": "Nagoya",
-          "address": null,
-          "url": "https://luma.com/claude-4rph"
-        },
         {
           "title": "Bhopal | ElevenCreative × Claude Build Workshop",
           "start": "2026-12-12T09:30:00Z",
@@ -67,6 +11,14 @@
           "city": "Bhopal",
           "address": null,
           "url": "https://luma.com/claude-4582"
+        },
+        {
+          "title": "Bogota | Claude Code Build Day | GovTech Edition",
+          "start": "2026-12-12T13:00:00Z",
+          "allDay": false,
+          "city": "Bogota",
+          "address": null,
+          "url": "https://luma.com/claude-t1s7"
         },
         {
           "title": "Houston | Claude Code Impact Lab",
@@ -293,6 +245,14 @@
           "url": "https://luma.com/claude-2scy"
         },
         {
+          "title": "Bhopal | Claude Code Build Day",
+          "start": "2026-12-17T12:00:00Z",
+          "allDay": false,
+          "city": "Bhopal",
+          "address": null,
+          "url": "https://luma.com/claude-kfru"
+        },
+        {
           "title": "Istanbul | Claude for Gaming",
           "start": "2026-12-17T15:30:00Z",
           "allDay": false,
@@ -349,6 +309,14 @@
           "url": "https://luma.com/claude-fxc8"
         },
         {
+          "title": "Seattle | AI Safety/Alignment Claude Meetup: Invited Research Talks",
+          "start": "2026-12-19T02:00:00Z",
+          "allDay": false,
+          "city": "Seattle",
+          "address": "Thinkspace Seattle, 1700 Westlake Ave N",
+          "url": "https://luma.com/claude-6tdu"
+        },
+        {
           "title": "Kagoshima | Claude Meetup",
           "start": "2026-12-19T04:00:00Z",
           "allDay": false,
@@ -397,7 +365,7 @@
           "url": "https://luma.com/claude-Bangalore"
         },
         {
-          "title": "Halifax Workshop | Using Claude to Make Time for What Matters",
+          "title": "Halifax Workshop | Make More Time To Be Human Using Claude",
           "start": "2026-12-19T13:30:00Z",
           "allDay": false,
           "city": "Halifax Workshop",
@@ -515,6 +483,14 @@
           "city": "Bhopal",
           "address": null,
           "url": "https://luma.com/claude-qi89"
+        },
+        {
+          "title": "Bhopal | Claude Code for Developers Workshop",
+          "start": "2026-12-25T12:00:00Z",
+          "allDay": false,
+          "city": "Bhopal",
+          "address": null,
+          "url": "https://luma.com/claude-ybzi"
         },
         {
           "title": "Cairo | Claude for Everyone",
@@ -643,6 +619,30 @@
           "city": "Newcastle",
           "address": "TusPark Grainger Hub Newcastle, Maybrook House, 27 Grainger St, Newcastle upon Tyne NE1 5JE, UK",
           "url": "https://luma.com/claude-brly"
+        },
+        {
+          "title": "Claude Code for Senior B2B Marketers: Claude Community x B2B Unplugged",
+          "start": "2027-01-28T14:00:00Z",
+          "allDay": false,
+          "city": null,
+          "address": null,
+          "url": "https://luma.com/claude-ox93"
+        },
+        {
+          "title": "Melbourne | Claude Impact Lab",
+          "start": "2027-02-06T21:00:00Z",
+          "allDay": false,
+          "city": "Melbourne",
+          "address": null,
+          "url": "https://luma.com/claude-ggvx"
+        },
+        {
+          "title": "Helsinki | Claude Code for Data & Analytics",
+          "start": "2027-02-11T15:15:00Z",
+          "allDay": false,
+          "city": "Helsinki",
+          "address": null,
+          "url": "https://luma.com/claude-code-for-data-analytics"
         }
       ],
       "error": null

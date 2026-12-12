@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T03:59:59.223Z",
-  "from": "2026-11-11",
-  "to": "2026-12-11",
+  "updatedAt": "2026-12-12T03:52:46.629Z",
+  "from": "2026-11-12",
+  "to": "2026-12-12",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -18,19 +18,19 @@
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 72,
+      "count": 74,
       "error": null
     },
     {
       "domain": "bloomberg.com",
       "name": "Bloomberg",
-      "count": 21,
+      "count": 22,
       "error": null
     },
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 93,
+      "count": 95,
       "error": null
     },
     {
@@ -41,6 +41,96 @@
     }
   ],
   "articles": [
+    {
+      "title": "OpenAI hires Uber’s Georgie Jeffreys as its marketing chief",
+      "description": "Jeffreys is poised to help OpenAI refine its public messaging as artificial intelligence firms confront heightened scrutiny over their technology’s safety risks and public impacts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": "Bloomberg",
+      "publishedAt": "2026-12-11T03:29:01Z"
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for AI industry",
+      "description": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountabili…",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Lauren Feiner",
+      "publishedAt": "2026-12-10T23:11:51Z"
+    },
+    {
+      "title": "Human vs ChatGPT NFL Week 14 betting picks: hot analyst bets the total on Thursday Night Football",
+      "description": "The human told readers to fade him, went 7-3 and now needs Kirk Cousins and Tommy DeVito to put up 41 points between them on Thursday Night Football.",
+      "url": "https://www.foxnews.com/outkick-sports/human-vs-chatgpt-nfl-week-14-betting-picks-hot-analyst-bets-total-thursday-night-football",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Dan Zaksheske",
+      "publishedAt": "2026-12-10T22:15:08Z"
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "description": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.…",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jay Peters",
+      "publishedAt": "2026-12-10T21:59:56Z"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "description": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of th…",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-10T21:28:16Z"
+    },
+    {
+      "title": "AI robot brain can handle more than 40 household tasks",
+      "description": "Embo's Cortex AI robot brain lets humanoids load dishwashers and dust shelves, recovering from mistakes mid-task, but some chores still fail often.",
+      "url": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-12-10T19:15:13Z"
+    },
+    {
+      "title": "Fox News AI Newsletter: Quantum threat rising",
+      "description": "The Fox News AI Newsletter covers the latest artificial intelligence technology advancements, including the challenges and opportunities AI presents now and for the future.",
+      "url": "https://www.foxnews.com/tech/ai-newsletter-quantum-threat-rising",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Fox News Staff",
+      "publishedAt": "2026-12-10T17:25:37Z"
+    },
+    {
+      "title": "Google’s AI glasses are here to challenge Meta. Are they worth it? | CNN Business",
+      "description": "It probably looked like I was talking to myself over the past few days. Or maybe just blankly staring into space.",
+      "url": "https://www.cnn.com/2026/12/10/tech/googles-ai-smart-glasses",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Lisa Eadicicco",
+      "publishedAt": "2026-12-10T15:02:46Z"
+    },
+    {
+      "title": "You can now ask Gemini for Home to remember things you might forget",
+      "description": "The next bi-weekly update for Google Home and Gemini for Home was announced yesterday. In addition to Google expanding early access for Gemini for Home to more countries including Brazil, India, and South Korea later this month, Google Home Premium subscriber…",
+      "url": "https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Andrew Liszewski",
+      "publishedAt": "2026-12-10T14:33:51Z"
+    },
+    {
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "description": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bit…",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Victoria Song",
+      "publishedAt": "2026-12-10T13:03:26Z"
+    },
     {
       "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says | CNN",
       "description": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.",
@@ -1858,51 +1948,6 @@
       "domain": "theverge.com",
       "author": "Victoria Song",
       "publishedAt": "2026-11-12T14:05:52Z"
-    },
-    {
-      "title": "United won’t let your AI agent book your flight",
-      "description": "United says it won't let personal AI assistants book tickets on the airline, citing both privacy and regulatory concerns. The company says it hasn't yet seen many people try to use AI agents to book their flights, The Wall Street Journal reports, in line with…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Lauren Feiner",
-      "publishedAt": "2026-11-11T21:54:21Z"
-    },
-    {
-      "title": "AI data center opponents are cheering midterm results, but they say the fight isn’t over | CNN Business",
-      "description": "Texas resident Maggie Elizabeth Hill stayed up late on election night to watch the midterm results trickle in. But she was up early again the next morning, already thinking about how she could work with the state’s newly elected Democratic leaders to slow the…",
-      "url": "https://www.cnn.com/2026/11/11/tech/ai-data-center-opponents-midterm-fight",
-      "outlet": "CNN",
-      "domain": "cnn.com",
-      "author": "Clare Duffy",
-      "publishedAt": "2026-11-11T15:30:42Z"
-    },
-    {
-      "title": "Instagram's AI may catch teens lying about their age",
-      "description": "Meta's AI age-estimation technology now scans Instagram accounts worldwide, placing millions of teens into stricter safety settings automatically.",
-      "url": "https://www.foxnews.com/tech/instagrams-ai-may-catch-teens-lying-about-age",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-11T14:20:08Z"
-    },
-    {
-      "title": "Google’s Tabletop AI experiment lets you build custom collaboration apps",
-      "description": "Google has cooked up a new experimental AI tool called Tabletop that generates customized collaborative hubs to help you coordinate with family, and friends. The Tabletop platform shares some visual similarities with workplace management apps like Asana and M…",
-      "url": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-11T14:15:27Z"
-    },
-    {
-      "title": "Adobe’s AI experiments let you walk around in photos and interview your characters",
-      "description": "Some of the most impressive tech that Adobe showcases at its annual Max conference each year is the experimental features it's developing, and the latest of those tools are being announced today: they can transform images into explorable 3D scenes, design AI …",
-      "url": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-11T12:56:24Z"
     }
   ]
 }

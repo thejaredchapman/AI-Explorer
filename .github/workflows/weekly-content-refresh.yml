@@ -32,56 +32,37 @@ jobs:
 
       - run: npm ci
 
-      - name: Configure git identity
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Run the refresh agent
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          REFRESH_OUT_DIR: ${{ runner.temp }}
+        run: npm run refresh
 
-      - name: Run refresh-content skill
-        uses: anthropics/claude-code-action@v1
+      - name: Check the site still builds and the data lints
+        run: |
+          npm run build
+          npx eslint src/data/llmData.js src/data/whatsNew.js
+
+      # The agent has no shell or git access; only the two data files are committed.
+      - name: Open the pull request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-          # Use the workflow token instead of the Claude GitHub App OIDC exchange.
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          prompt: |
-            Run the weekly content refresh by following the `refresh-content` skill in
-            .claude/skills/refresh-content/SKILL.md exactly. You are running unattended in
-            GitHub Actions on a checkout of `main`. Create the `content-refresh-YYYY-MM-DD`
-            branch, push it, and open the PR with `gh pr create --base main`. Never push to
-            or merge into `main`. Always set `dataAsOf` to today's run date
-            (`date -u +%F`). This overrides the skill's "stop without opening a PR" rule:
-            if nothing but `dataAsOf` would change, still commit that one-line change and
-            open the PR, titled "weekly refresh: no model changes (YYYY-MM-DD)". Always
-            update the What's new list in src/data/whatsNew.js as the skill describes, and
-            include it in the same PR.
-          claude_args: |
-            --max-turns 200
-            --allowedTools "Read,Edit,Write,Glob,Grep,WebFetch,Skill,Bash(date:*),Bash(grep:*),Bash(npm run build),Bash(npx eslint:*),Bash(node --check:*),Bash(git status:*),Bash(git log:*),Bash(git diff:*),Bash(git checkout:*),Bash(git switch:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(gh pr create:*),Bash(gh pr list:*)"
-
-      # Claude's output is hidden in the public log, so summarise the outcome and any
-      # blocked tool calls on the run page and keep the full transcript as an artifact.
-      - name: Summarise Claude's run
-        if: always()
         run: |
-          f="$RUNNER_TEMP/claude-execution-output.json"
-          if [ ! -f "$f" ]; then echo "No Claude transcript found." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
-          {
-            echo "## Claude result"
-            jq -r '[.[] | select(.type=="result")] | last | .result // "(no result text)"' "$f"
-            echo
-            echo "## Permission denials"
-            echo '```json'
-            jq '[.[] | select(.type=="result")] | last | .permission_denials // []' "$f"
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Upload Claude transcript
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: claude-transcript
-          path: ${{ runner.temp }}/claude-execution-output.json
-          retention-days: 14
-          if-no-files-found: warn
+          FILES="src/data/llmData.js src/data/whatsNew.js"
+          if git diff --quiet -- $FILES; then
+            echo "No changes." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          TITLE=$(cat "$RUNNER_TEMP/pr-title.txt")
+          BRANCH="content-refresh-$(date -u +%F)"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            BRANCH="$BRANCH-$GITHUB_RUN_ID"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add $FILES
+          git commit -m "$TITLE"
+          git push origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "$TITLE" --body-file "$RUNNER_TEMP/pr-body.md"
+          cat "$RUNNER_TEMP/pr-body.md" >> "$GITHUB_STEP_SUMMARY"

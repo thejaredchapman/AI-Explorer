@@ -12,6 +12,7 @@
     "refresh": "node scripts/refresh-agent.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "framer-motion": "^12.34.3",
     "react": "^19.2.0",
     "react-confetti-explosion": "^3.0.3",

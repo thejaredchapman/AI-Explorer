@@ -18,7 +18,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-const MODEL = process.env.REFRESH_MODEL || 'claude-opus-5-5';
+const MODEL = process.env.REFRESH_MODEL || 'claude-sonnet-5-5';
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const DATA = 'src/data/llmData.js';
 const NEWS = 'src/data/whatsNew.js';

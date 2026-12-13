@@ -5,6 +5,7 @@ export const whatsNewSince = '2026-12-06';
 
 export const whatsNew = [
   { date: '2026-12-13', area: 'News & events', text: 'Headlines and community events refreshed every day.' },
+  { date: '2026-12-13', area: 'Models', text: 'Gemini 2.5 Flash-Lite marked legacy; API access is now limited to projects that already used Gemini 2.5 models.' },
   { date: '2026-12-13', area: 'Models', text: 'GPT-5.5 ($5 / $30 per 1M tokens) and GPT-5.5 Pro ($30 / $180 per 1M tokens) added.' },
   { date: '2026-12-13', area: 'Models', text: 'GPT-5.4 ($2.50 / $15), GPT-5.4 Pro ($30 / $180) and GPT-5.4 mini ($0.75 / $4.50 per 1M tokens) added.' },
   { date: '2026-12-13', area: 'Models', text: 'GPT-5.2 Pro added ($21 / $168 per 1M tokens), listed as legacy with GPT-5.5 Pro as its replacement.' },

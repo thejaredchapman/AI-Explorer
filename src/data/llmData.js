@@ -1981,7 +1981,11 @@ export const llmModels = [
       instruction: 7,
     },
     strengths: ['Extremely affordable', '1M token context', 'Fastest in family', 'Multimodal', 'High throughput'],
-    limitations: ['Limited reasoning depth', 'Less creative than Pro/Flash'],
+    limitations: ['Limited reasoning depth', 'Less creative than Pro/Flash', 'API access limited to projects that already used Gemini 2.5 models'],
+    lifecycle: {
+      status: 'legacy',
+      source: 'https://aistudio.google.com/docs/models',
+    },
     category: 'Efficient',
   },
   {

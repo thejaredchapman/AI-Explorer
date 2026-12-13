@@ -46,6 +46,15 @@ function sourceDomains(...texts) {
   return [...new Set(hosts.map((url) => new URL(url).hostname))];
 }
 
+// The runner starts every tool call in a reply at once, so edits must queue: two
+// overlapping read-then-writes of one file would silently drop each other's changes.
+let editQueue = Promise.resolve();
+function queued(task) {
+  const result = editQueue.then(task);
+  editQueue = result.catch(() => {});
+  return result;
+}
+
 // Each agent may edit one file and ends by submitting its notes.
 function toolsFor(path, onReport) {
   return [
@@ -57,7 +66,7 @@ function toolsFor(path, onReport) {
         properties: { old_string: { type: 'string' }, new_string: { type: 'string' } },
         required: ['old_string', 'new_string'],
       },
-      run: async ({ old_string, new_string }) => {
+      run: ({ old_string, new_string }) => queued(async () => {
         const text = await read(path);
         const parts = text.split(old_string);
         if (parts.length !== 2) return `Error: old_string occurs ${parts.length - 1} times; it must occur exactly once.`;
@@ -71,7 +80,7 @@ function toolsFor(path, onReport) {
         }
         console.log(`edited ${path}`);
         return 'OK';
-      },
+      }),
     }),
     betaTool({
       name: 'submit_report',

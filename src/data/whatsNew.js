@@ -4,6 +4,11 @@
 export const whatsNewSince = '2026-12-06';
 
 export const whatsNew = [
+  { date: '2026-12-13', area: 'Models', text: 'Grok 4.7 and Grok 4.6 added ($2 / $6 per 1M tokens, 500K context).' },
+  { date: '2026-12-13', area: 'Models', text: 'Grok 4.5 price cut to $2 / $6 per 1M tokens, and its context window raised to 500K.' },
+  { date: '2026-12-13', area: 'Models', text: 'DeepSeek-V4-Pro added ($1.32 / $3.96 per 1M tokens at peak rates, 1M context).' },
+  { date: '2026-12-13', area: 'Models', text: 'Mistral Small 4 updated to the 119B mixture-of-experts model with 256K context, now $0.15 / $0.60 per 1M tokens.' },
+  { date: '2026-12-13', area: 'Models', text: 'A retired Mistral coding model now points to Mistral Small 4 as its replacement.' },
   { date: '2026-12-13', area: 'News & events', text: 'Headlines and community events refreshed every day.' },
   { date: '2026-12-13', area: 'Models', text: 'GPT-5.5 ($5 / $30 per 1M tokens) and GPT-5.5 Pro ($30 / $180 per 1M tokens) added.' },
   { date: '2026-12-13', area: 'Models', text: 'GPT-5.4 ($2.50 / $15), GPT-5.4 Pro ($30 / $180) and GPT-5.4 mini ($0.75 / $4.50 per 1M tokens) added.' },

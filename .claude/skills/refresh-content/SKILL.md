@@ -13,7 +13,7 @@ Source of truth is each provider's official page. Never use third-party pricing 
 | --- | --- | --- |
 | Anthropic | https://platform.claude.com/docs/en/models/overview | https://platform.claude.com/docs/en/about-claude/model-deprecations |
 | OpenAI | https://developers.openai.com/api/docs/pricing and `https://developers.openai.com/api/docs/models/<model-id>` | https://developers.openai.com/api/docs/deprecations |
-| Google | https://aistudio.google.com/docs/models, `/models/<model-code>` and `/pricing` (`ai.google.dev/gemini-api/docs/...` redirects here) | https://aistudio.google.com/docs/deprecations |
+| Google | https://aistudio.google.com/docs/models, `https://aistudio.google.com/docs/models/<model-code>` and https://aistudio.google.com/docs/pricing (also try https://ai.google.dev/gemini-api/docs/pricing; it redirects there) | https://aistudio.google.com/docs/deprecations |
 
 For other providers in `llmModels`, use their official deprecation or model-lifecycle page if one exists. Otherwise leave their `lifecycle` unchanged.
 

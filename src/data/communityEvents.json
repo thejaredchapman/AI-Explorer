@@ -1,121 +1,9 @@
 {
-  "updatedAt": "2026-12-12T03:52:50.875Z",
+  "updatedAt": "2026-12-13T02:29:56.583Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Bhopal | ElevenCreative × Claude Build Workshop",
-          "start": "2026-12-12T09:30:00Z",
-          "allDay": false,
-          "city": "Bhopal",
-          "address": null,
-          "url": "https://luma.com/claude-4582"
-        },
-        {
-          "title": "Bogota | Claude Code Build Day | GovTech Edition",
-          "start": "2026-12-12T13:00:00Z",
-          "allDay": false,
-          "city": "Bogota",
-          "address": null,
-          "url": "https://luma.com/claude-t1s7"
-        },
-        {
-          "title": "Houston | Claude Code Impact Lab",
-          "start": "2026-12-12T15:00:00Z",
-          "allDay": false,
-          "city": "Houston",
-          "address": "University of Houston, Wolff Center for Entrepreneurship, Houston, TX",
-          "url": "https://luma.com/claude-anex"
-        },
-        {
-          "title": "Seattle | Claude Community x Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "Seattle",
-          "address": null,
-          "url": "https://luma.com/claude-74no"
-        },
-        {
-          "title": "San Francisco | Claude Community x Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "San Francisco",
-          "address": null,
-          "url": "https://luma.com/claude-exgt"
-        },
-        {
-          "title": "Orange County | Claude Community x Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "Orange County",
-          "address": null,
-          "url": "https://luma.com/claude-oc-tavily"
-        },
-        {
-          "title": "Miami | Claude Community × Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "Miami",
-          "address": null,
-          "url": "https://luma.com/claude-0cet"
-        },
-        {
-          "title": "Chicago | Claude Community x Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "Chicago",
-          "address": null,
-          "url": "https://luma.com/claude-zrbb"
-        },
-        {
-          "title": "Austin | Claude Community × Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "Austin",
-          "address": null,
-          "url": "https://luma.com/claude-s10y"
-        },
-        {
-          "title": "New York | Claude Community x Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "New York",
-          "address": null,
-          "url": "https://luma.com/claude-uryj"
-        },
-        {
-          "title": "Detroit | Claude Community x Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "Detroit",
-          "address": "Bamboo Midtown: Coworking & Events Center, 950 Selden St, Detroit, MI 48201, USA",
-          "url": "https://luma.com/claude-detroit-tavily"
-        },
-        {
-          "title": "Atlanta | Claude Community x Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "Atlanta",
-          "address": "Silicon South Group HQ & Tech Lounge, 90 Broad St SW Suite B, Atlanta, GA 30303, USA",
-          "url": "https://luma.com/claude-h4yu"
-        },
-        {
-          "title": "Durham | Claude Community x Tavily Build Day",
-          "start": "2026-12-12T17:00:00Z",
-          "allDay": false,
-          "city": "Durham",
-          "address": "5730 Dillard Dr, Cary, NC 27518, USA",
-          "url": "https://luma.com/claude-3xkc"
-        },
-        {
-          "title": "Jersey City | Claude Meetup: AI Stand-Up & 2026 Year-End Meetup 🎉",
-          "start": "2026-12-12T18:45:00Z",
-          "allDay": false,
-          "city": "Jersey City",
-          "address": null,
-          "url": "https://luma.com/claude-tjst"
-        },
         {
           "title": "Bhopal | Claude for Founders Meetup and Workshop",
           "start": "2026-12-13T12:00:00Z",
@@ -643,6 +531,30 @@
           "city": "Helsinki",
           "address": null,
           "url": "https://luma.com/claude-code-for-data-analytics"
+        },
+        {
+          "title": "Mexico City | Claude for Enterprise Governance",
+          "start": "2027-02-13T00:00:00Z",
+          "allDay": false,
+          "city": "Mexico City",
+          "address": "Mexico City, Mexico",
+          "url": "https://luma.com/claude-enterprise"
+        },
+        {
+          "title": "京都｜Claude Code Workshop vol.2",
+          "start": "2027-02-16T06:30:00Z",
+          "allDay": false,
+          "city": null,
+          "address": "Question, 390ｰ2 Shimomaruyachō, Nakagyo Ward, Kyoto, 604-8006, Japan",
+          "url": "https://luma.com/claude-zicr"
+        },
+        {
+          "title": "Bogota | Claude Code Impact Lab | Human & AI Flourishing Challenge By: Young AI Leaders Bogota",
+          "start": "2027-02-27T14:00:00Z",
+          "allDay": false,
+          "city": "Bogota",
+          "address": null,
+          "url": "https://luma.com/claude-zqrg"
         }
       ],
       "error": null

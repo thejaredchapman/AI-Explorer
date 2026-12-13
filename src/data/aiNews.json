@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T03:52:46.629Z",
-  "from": "2026-11-12",
-  "to": "2026-12-12",
+  "updatedAt": "2026-12-13T02:29:55.107Z",
+  "from": "2026-11-13",
+  "to": "2026-12-13",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -12,13 +12,13 @@
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 17,
+      "count": 19,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 74,
+      "count": 75,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 95,
+      "count": 93,
       "error": null
     },
     {
@@ -41,6 +41,69 @@
     }
   ],
   "articles": [
+    {
+      "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say | CNN Politics",
+      "description": "Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this week, according to new research, underscoring the frantic pace at which AI-assisted hacks are stretching government defenses.",
+      "url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Sean Lyngaas",
+      "publishedAt": "2026-12-11T22:31:20Z"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "description": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Charles Pulliam-Moore",
+      "publishedAt": "2026-12-11T22:14:33Z"
+    },
+    {
+      "title": "Former CIA executive details what top-secret Chinese intel AI firms like OpenAI, Anthropic may be receiving",
+      "description": "Top U.S. tech faces Chinese economic espionage costing up to $600 billion yearly, says ex-CIA official William Usher, as AI firms get briefings.",
+      "url": "https://www.foxnews.com/us/former-cia-executive-details-top-secret-chinese-intel-ai-firms-openai-anthropic-receiving",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Bonny Chu",
+      "publishedAt": "2026-12-11T20:09:38Z"
+    },
+    {
+      "title": "Trump’s AI-made Lincoln promenade images sends architects fleeing",
+      "description": "Two architectural firms have backed away from helping to design and build President Donald Trump’s latest construction project in the nation’s capital – a proposed promenade at the Lincoln Memorial that would give visitors a clear view of his desired triumpha…",
+      "url": "https://www.cnn.com/2026/12/11/politics/trump-lincoln-promenade-ai",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Sunlen Serfaty",
+      "publishedAt": "2026-12-11T19:46:53Z"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "description": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-11T19:02:42Z"
+    },
+    {
+      "title": "Google AI helps fight resistant cancer cells in lab",
+      "description": "Google DeepMind's CellGemma ran over 1 million simulations to find drugs that could make thyroid cancer cells more vulnerable to CAR T-cell therapy.",
+      "url": "https://www.foxnews.com/tech/google-ai-helps-fight-resistant-cancer-cells-lab",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-12-11T18:25:59Z"
+    },
+    {
+      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+      "description": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control s…",
+      "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-11T16:41:53Z"
+    },
     {
       "title": "OpenAI hires Uber’s Georgie Jeffreys as its marketing chief",
       "description": "Jeffreys is poised to help OpenAI refine its public messaging as artificial intelligence firms confront heightened scrutiny over their technology’s safety risks and public impacts",
@@ -1894,60 +1957,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-11-13T09:50:01Z"
-    },
-    {
-      "title": "Human vs. ChatGPT NFL Week 10 betting picks: Ice-cold human seeks a rebound as AI gains ground",
-      "description": "Week 10 NFL picks feature Pittsburgh Steelers at Cincinnati Bengals, Kansas City Chiefs at Atlanta Falcons, and a bold over on Dolphins-Colts.",
-      "url": "https://www.foxnews.com/outkick-sports/human-vs-chatgpt-nfl-week-10-betting-picks-ice-cold-human-seeks-rebound-ai-gains-ground",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-12T22:27:01Z"
-    },
-    {
-      "title": "Google’s new Gemini model is better at understanding complicated questions",
-      "description": "Google says its new Gemini 4 Hydrogen model can give more helpful answers to complex questions, including \"questions with multiple parts, hard-to-understand typos, or highly specific requests.\" The new model can break down your questions and address each part…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-12T21:55:32Z"
-    },
-    {
-      "title": "No, AI agents did not discover a previously unknown Maya site",
-      "description": "Armed with a team of AI agents, Google researcher Pietro Miotti claimed earlier this week to have discovered a potentially unmapped Maya site in Mexico. There was just one problem: The site had already been discovered and was published in an academic journal …",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Robert Hart",
-      "publishedAt": "2026-11-12T19:42:40Z"
-    },
-    {
-      "title": "AI chatbots are recommending fake retail websites, study finds",
-      "description": "Shoppers using AI chatbots to research products or find places to buy items could be directed to imposters and other risky websites, a new study found. The study conducted by IP protection firm Podqi and shared exclusively with The Verge prompted ChatGPT, Gem…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Mia Sato",
-      "publishedAt": "2026-11-12T16:57:11Z"
-    },
-    {
-      "title": "More game developers are using generative AI than they did last year",
-      "description": "More video game developers are using generative AI tools in their jobs compared to last year, according to the GDC Festival of Gaming's latest annual industry survey. 40 percent of developers surveyed say they use it \"as part of their job,\" an increase from 3…",
-      "url": "https://www.theverge.com/games/1032085/gdc-festival-of-gaming-annual-survey-ai-layoffs",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-12T16:55:21Z"
-    },
-    {
-      "title": "I tried Google’s AI glasses and Meta’s finally got real competition",
-      "description": "It's a weird time to launch a new pair of smart glasses. These last few years, Meta has been the dominant player in pushing a fragile smart glasses resurgence. Unfortunately, its privacy reputation led to the \"pervert glasses\" moniker. Smart glasses have neve…",
-      "url": "https://www.theverge.com/tech/1031647/google-android-xr-warby-parker-gentle-monster-hands-on",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Victoria Song",
-      "publishedAt": "2026-11-12T14:05:52Z"
     }
   ]
 }

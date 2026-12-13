@@ -148,8 +148,10 @@ const runner = client.beta.messages.toolRunner({
   max_iterations: 80,
   tools: [
     ...tools,
-    { type: 'web_search_20260209', name: 'web_search', allowed_domains: domains, max_uses: 20 },
-    { type: 'web_fetch_20260209', name: 'web_fetch', allowed_domains: domains, max_uses: 20, max_content_tokens: 30000 },
+    { type: 'web_search_20260318', name: 'web_search', allowed_domains: domains, max_uses: 30 },
+    // The caps are per request, and one request can cover most of the run.
+    // Skip the cache: it has served provider pages weeks out of date.
+    { type: 'web_fetch_20260318', name: 'web_fetch', allowed_domains: domains, max_uses: 80, max_content_tokens: 30000, use_cache: false },
   ],
   messages: [{ role: 'user', content: prompt }],
 });

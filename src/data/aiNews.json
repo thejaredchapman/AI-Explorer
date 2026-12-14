@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T02:29:55.107Z",
-  "from": "2026-11-13",
-  "to": "2026-12-13",
+  "updatedAt": "2026-12-14T02:16:53.402Z",
+  "from": "2026-11-14",
+  "to": "2026-12-14",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -12,13 +12,13 @@
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 19,
+      "count": 20,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 75,
+      "count": 72,
       "error": null
     },
     {
@@ -41,6 +41,33 @@
     }
   ],
   "articles": [
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. Bu…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Terrence O’Brien",
+      "publishedAt": "2026-12-12T19:13:34Z"
+    },
+    {
+      "title": "My kid wants an AI toy for the holidays. What should I do? | CNN",
+      "description": "Dolls, teddy bears and other toys with embedded chatbots have flooded the market this holiday season. Experts weigh in on whether these toys are a good idea.",
+      "url": "https://www.cnn.com/2026/12/12/health/buy-ai-powered-toys-wellness",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Kara Alaimo",
+      "publishedAt": "2026-12-12T17:00:22Z"
+    },
+    {
+      "title": "How AI could affect your holiday return refunds",
+      "description": "Happy Returns CEO David Sobie reveals how AI and robots inspect holiday returns, flagging fraud like empty boxes while humans make the final refund call.",
+      "url": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-12-12T12:39:16Z"
+    },
     {
       "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say | CNN Politics",
       "description": "Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this week, according to new research, underscoring the frantic pace at which AI-assisted hacks are stretching government defenses.",
@@ -1912,51 +1939,6 @@
       "domain": "theverge.com",
       "author": "Nilay Patel",
       "publishedAt": "2026-11-14T00:06:40Z"
-    },
-    {
-      "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-      "description": "After launching its Dots AI agents platform earlier this year, OpenAI is launching a wallet for the agents. ChatGPT Wallet is rolling out starting today for ChatGPT Pro subscribers in the US aged 18 and older using a US billing address and \"eligible US-issued…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-13T20:45:10Z"
-    },
-    {
-      "title": "China’s great AI chip loophole: How American espionage stopped China — this time",
-      "description": "How American intelligence uncovered a suspected Chinese spy operation targeting Nvidia's AI chips through Singapore and Malaysia data centers.",
-      "url": "https://www.foxnews.com/opinion/chinas-great-ai-chip-loophole-how-american-espionage-stopped-china-this-time",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-13T17:28:00Z"
-    },
-    {
-      "title": "Could AI reduce shipping costs and grocery bills?",
-      "description": "EAIGLE says its AI camera technology cuts truck check-ins from 10 minutes to under 30 seconds, potentially reducing fuel waste across supply chains.",
-      "url": "https://www.foxnews.com/tech/could-ai-reduce-shipping-costs-grocery-bills",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-13T16:08:51Z"
-    },
-    {
-      "title": "Fox News AI Newsletter: 'Godfather of AI' resigns, testing American juggernaut",
-      "description": "The Fox News AI Newsletter covers the latest artificial intelligence technology advancements, including the challenges and opportunities AI presents.",
-      "url": "https://www.foxnews.com/tech/fox-news-ai-newsletter-godfather-ai-resigns-testing-american-juggernaut",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-13T15:27:06Z"
-    },
-    {
-      "title": "A spy took out Nvidia’s CEO. Here’s how America still wins the AI race",
-      "description": "Nvidia CEO Jensen Huang's resignation throws the AI chip giant into turmoil. It matters greatly because the AI race is one the U.S. government cannot win by itself.",
-      "url": "https://www.foxnews.com/opinion/spy-took-out-nvidias-ceo-heres-how-america-still-wins-ai-race",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-13T09:50:01Z"
     }
   ]
 }

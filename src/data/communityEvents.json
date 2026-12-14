@@ -1,17 +1,9 @@
 {
-  "updatedAt": "2026-12-13T02:29:56.583Z",
+  "updatedAt": "2026-12-14T02:16:54.578Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Bhopal | Claude for Founders Meetup and Workshop",
-          "start": "2026-12-13T12:00:00Z",
-          "allDay": false,
-          "city": "Bhopal",
-          "address": null,
-          "url": "https://luma.com/claude-jb8y"
-        },
         {
           "title": "Claude Community x JetBrains",
           "start": "2026-12-14T17:00:00Z",

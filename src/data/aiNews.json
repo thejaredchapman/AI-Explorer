@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T02:16:53.402Z",
-  "from": "2026-11-14",
-  "to": "2026-12-14",
+  "updatedAt": "2026-12-15T08:08:22.253Z",
+  "from": "2026-11-15",
+  "to": "2026-12-15",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -18,7 +18,7 @@
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 72,
+      "count": 75,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 93,
+      "count": 92,
       "error": null
     },
     {
@@ -41,6 +41,33 @@
     }
   ],
   "articles": [
+    {
+      "title": "Mom who lost son to AI sextortion calls out Congress as child safety bill stalls",
+      "description": "Shannon Heacock, whose son Elijah died by suicide after AI sextortion, pushes the Kids Online Safety Act.",
+      "url": "https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Jasmine Baehr",
+      "publishedAt": "2026-12-14T02:18:10Z"
+    },
+    {
+      "title": "Are AI Toys Safe for Kids? Why Some Are Raising Red Flags",
+      "description": "Are there potential threats under your Christmas tree this year? Lawmakers and consumer advocate groups are raising red flags about the potential harm AI-powered toys could pose to your children. That is just one of the concerns parents have regarding the rap…",
+      "url": "https://radio.foxnews.com/2026/12/13/are-ai-toys-safe-for-kids-why-some-are-raising-red-flags/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-14T00:13:02Z"
+    },
+    {
+      "title": "AI photo matching reunites lost cat after 8 days",
+      "description": "After Atlas vanished for eight days in LA, Aimee's reunion came through Petco Love Lost's AI photo matching, which scans 3,300-plus shelter partners.",
+      "url": "https://www.foxnews.com/tech/ai-photo-matching-reunites-lost-cat-8-days",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-12-13T14:24:41Z"
+    },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
       "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. Bu…",
@@ -1930,15 +1957,6 @@
       "domain": "foxnews.com",
       "author": "FOX News Radio",
       "publishedAt": "2026-11-15T10:41:07Z"
-    },
-    {
-      "title": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs",
-      "description": "Today, I’m talking with Helen Toner, the executive director of the Center for Security and Emerging Technology at Georgetown University. This episode is part two of our series on AI in real life. Helen is a well-known figure in the AI safety and policy commun…",
-      "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Nilay Patel",
-      "publishedAt": "2026-11-14T00:06:40Z"
     }
   ]
 }

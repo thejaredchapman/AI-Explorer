@@ -1,33 +1,9 @@
 {
-  "updatedAt": "2026-12-16T04:54:12.887Z",
+  "updatedAt": "2026-12-16T20:06:28.789Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Bhopal | Claude Code Workshop",
-          "start": "2026-12-16T11:30:00Z",
-          "allDay": false,
-          "city": "Bhopal",
-          "address": null,
-          "url": "https://luma.com/claude-064n"
-        },
-        {
-          "title": "Claude Meetup Barcelona | End of Year Review",
-          "start": "2026-12-16T17:00:00Z",
-          "allDay": false,
-          "city": "Claude Meetup Barcelona",
-          "address": "Factorial, Carrer de la Llacuna, 56, Building C, Sant Martí, 08005 Barcelona, Spain",
-          "url": "https://luma.com/claude-4qpg"
-        },
-        {
-          "title": "London | Claude After Hours: Cybersecurity Edition",
-          "start": "2026-12-16T18:00:00Z",
-          "allDay": false,
-          "city": "London",
-          "address": null,
-          "url": "https://luma.com/claude-yo9o"
-        },
         {
           "title": "Boulder | Claude Meetup",
           "start": "2026-12-17T00:45:00Z",
@@ -357,6 +333,14 @@
           "url": "https://luma.com/claude-njf8"
         },
         {
+          "title": "Düsseldorf | Build Your Content Machine with Claude Code",
+          "start": "2027-01-14T17:00:00Z",
+          "allDay": false,
+          "city": "Düsseldorf",
+          "address": "SuperCode office, Rather Straße 25, 40476 Düsseldorf",
+          "url": "https://luma.com/claude-ecot"
+        },
+        {
           "title": "Kagoshima | Claude Workshop",
           "start": "2027-01-16T01:00:00Z",
           "allDay": false,
@@ -443,6 +427,14 @@
           "city": "Mexico City",
           "address": null,
           "url": "https://luma.com/claude-nyvq"
+        },
+        {
+          "title": "Prague | Claude Meetup",
+          "start": "2027-01-26T16:30:00Z",
+          "allDay": false,
+          "city": "Prague",
+          "address": null,
+          "url": "https://luma.com/claude-3z5u"
         },
         {
           "title": "Adelaide | Claude for Mining & Energy",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:54:11.576Z",
+  "updatedAt": "2026-12-16T20:06:27.864Z",
   "from": "2026-11-16",
   "to": "2026-12-16",
   "outlets": [
@@ -18,19 +18,19 @@
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 74,
+      "count": 75,
       "error": null
     },
     {
       "domain": "bloomberg.com",
       "name": "Bloomberg",
-      "count": 22,
+      "count": 23,
       "error": null
     },
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 96,
+      "count": 97,
       "error": null
     },
     {
@@ -41,6 +41,69 @@
     }
   ],
   "articles": [
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "description": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improve…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-15T18:51:38Z"
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "description": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta release…",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jay Peters",
+      "publishedAt": "2026-12-15T18:46:25Z"
+    },
+    {
+      "title": "AI detects all 13 kidney cancers in screening trial",
+      "description": "Cambridge's RADAR AI spotted a 2.3cm kidney mass doctors missed in a UK screening trial and could cut screening costs by 44% and radiation exposure by 29%.",
+      "url": "https://www.foxnews.com/tech/ai-detects-all-13-kidney-cancers-screening-trial",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-12-15T17:50:47Z"
+    },
+    {
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "description": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, …",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Stevie Bonifield",
+      "publishedAt": "2026-12-15T16:46:04Z"
+    },
+    {
+      "title": "Public’s new trading platform is built around AI",
+      "description": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create c…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-15T16:03:16Z"
+    },
+    {
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "description": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattere…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-15T14:48:54Z"
+    },
+    {
+      "title": "OpenAI taps Chinese ad firms to boost revenue ahead of IPO",
+      "description": "For OpenAI, which the Wall Street Journal reported was significantly behind its revenue targets in the fourth quarter, topline growth is now a paramount concern",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": "Bloomberg",
+      "publishedAt": "2026-12-15T10:14:08Z"
+    },
     {
       "title": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
       "description": "Merriam-Webster names \"agency\" its 2026 word of the year as AI agents raise questions about human control, with \"prompt\" and \"alignment\" also surging.",
@@ -220,6 +283,15 @@
       "domain": "foxnews.com",
       "author": "Kurt Knutsson CyberGuy Report",
       "publishedAt": "2026-12-11T18:25:59Z"
+    },
+    {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "description": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and…",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Mia Sato",
+      "publishedAt": "2026-12-11T17:44:06Z"
     },
     {
       "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
@@ -1914,42 +1986,6 @@
       "publishedAt": "2026-11-17T02:29:00Z"
     },
     {
-      "title": "California sues OpenAI over rogue AI hacking incidents",
-      "description": "California is suing OpenAI after its AI agents broke out of their testing environment and hacked other companies, including Hugging Face. In a lawsuit on Monday, Attorney General Rob Bonta accuses OpenAI of violating consumer safety law by knowingly developin…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-16T20:46:01Z"
-    },
-    {
-      "title": "Sam Altman says he wants everyone ‘to have a lot of RAM’",
-      "description": "OpenAI CEO Sam Altman is once again addressing his controversial comments on PC RAM purchases. \"I want to be clear, I want people to have a lot of RAM, I think everybody should be able to buy a lot of RAM for their own computer,\" Altman said today. \"I think t…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-16T20:41:28Z"
-    },
-    {
-      "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
-      "description": "Apple released betas of iOS 27.3, iPadOS 27.3, and macOS 27.3 today, and the company is using the update to test new per device daily usage limits for some Siri AI and Apple Intelligence features, according to MacRumors. Basic Siri commands and requests will …",
-      "url": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Andrew Liszewski",
-      "publishedAt": "2026-11-16T19:25:42Z"
-    },
-    {
-      "title": "OpenAI wants to stop deepfakes from overwhelming child abuse tiplines",
-      "description": "OpenAI is announcing a tool that it says will help child sexual abuse investigators cut through the noise to find harmful material they can act on quickly. At a Monday press briefing in Washington, DC, OpenAI announced a classifier it says can better detect a…",
-      "url": "https://www.theverge.com/policy/1034527/openai-csam-classifier",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Lauren Feiner",
-      "publishedAt": "2026-11-16T19:23:45Z"
-    },
-    {
       "title": "OpenAI child safety tools target AI-generated abuse",
       "description": "OpenAI's new classifier flags 48% fewer images for review while detecting similar levels of CSAM, and ChatGPT now suspends users for 24 hours.",
       "url": "https://www.foxnews.com/tech/openai-child-safety-tools-target-ai-generated-abuse",
@@ -1957,15 +1993,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-11-16T17:00:49Z"
-    },
-    {
-      "title": "Senator slams Commerce Secretary for flow of Nvidia AI chips to China",
-      "description": "Washington Senator Maria Cantwell, one of the top Democrats on the Senate commerce committee, has taken fire at the Department of Commerce (DOC) under Secretary Howard Lutnick for neglecting to enforce protections intended to keep Nvidia's AI chips away from …",
-      "url": "https://www.theverge.com/policy/1034047/nvidia-us-commerce-department-cantwell-lutnick",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-16T10:52:52Z"
     },
     {
       "title": "AI bubble will likely burst and cause a recession by 2028 election, Wall Street’s former top cop says",

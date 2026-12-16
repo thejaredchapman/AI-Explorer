@@ -4,7 +4,7 @@ import { useGame } from '../context/GameContext';
 import { scenarios } from '../data/gameData';
 import { showToast } from './Toast';
 
-function shuffle(arr) {
+function shuffle<T>(arr: readonly T[]): T[] {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -17,14 +17,14 @@ export default function Level4() {
   const { addXP, wrongAnswer, completeLevel, dispatch } = useGame();
   const shuffled = useMemo(() => shuffle(scenarios), []);
   const [currentIdx, setCurrentIdx] = useState(0);
-  const [answered, setAnswered] = useState({});
+  const [answered, setAnswered] = useState<Record<string, string>>({});
   const [showExplanation, setShowExplanation] = useState(false);
   const [correct, setCorrect] = useState(0);
 
   const current = shuffled[currentIdx];
   const done = Object.keys(answered).length === shuffled.length;
 
-  const answer = (choice) => {
+  const answer = (choice: string) => {
     if (answered[current.id]) return;
     const isCorrect = choice === current.answer;
     setAnswered(prev => ({ ...prev, [current.id]: choice }));

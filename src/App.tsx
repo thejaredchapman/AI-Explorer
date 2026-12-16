@@ -20,7 +20,7 @@ import './App.css';
 const SECTION_IDS = ['hero', 'ai-examples', 'concepts', 'llm-rubric', 'model-training', 'prompt-engineering', 'products', 'ai-tools', 'code-assistants', 'skills', 'learning-games', 'resources', 'guides'];
 
 function App() {
-  const [activeConceptId, setActiveConceptId] = useState(null);
+  const [activeConceptId, setActiveConceptId] = useState<string | null>(null);
   const [currentSection, setCurrentSection] = useState('hero');
   const isScrollingTo = useRef(false);
 
@@ -71,7 +71,7 @@ function App() {
     };
   }, [activeConceptId]);
 
-  const navigateTo = useCallback((sectionId) => {
+  const navigateTo = useCallback((sectionId: string) => {
     setCurrentSection(sectionId);
     isScrollingTo.current = true;
     const el = document.getElementById(sectionId);
@@ -82,7 +82,7 @@ function App() {
     setTimeout(() => { isScrollingTo.current = false; }, 1000);
   }, []);
 
-  const openConceptDetail = useCallback((conceptId) => {
+  const openConceptDetail = useCallback((conceptId: string) => {
     setActiveConceptId(conceptId);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);

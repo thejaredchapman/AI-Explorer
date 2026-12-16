@@ -7,7 +7,7 @@ import { showToast } from './Toast';
 export default function Level7() {
   const { addXP, wrongAnswer, completeLevel, dispatch } = useGame();
   const [currentQ, setCurrentQ] = useState(0);
-  const [answers, setAnswers] = useState({});
+  const [answers, setAnswers] = useState<Record<number, number>>({});
   const [showExp, setShowExp] = useState(false);
   const [correctCount, setCorrectCount] = useState(0);
 
@@ -15,7 +15,7 @@ export default function Level7() {
   const totalQ = quizQuestions.length;
   const done = Object.keys(answers).length === totalQ;
 
-  const answer = (optIdx) => {
+  const answer = (optIdx: number) => {
     if (answers[currentQ] !== undefined) return;
     const isCorrect = optIdx === q.correct;
     setAnswers(prev => ({ ...prev, [currentQ]: optIdx }));

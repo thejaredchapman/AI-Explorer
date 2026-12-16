@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 
-export default function McpVsApiSection({ onStartGame }) {
+export default function McpVsApiSection({ onStartGame }: { onStartGame: () => void }) {
   return (
     <section className="section" id="mcp-vs-api">
       <motion.div

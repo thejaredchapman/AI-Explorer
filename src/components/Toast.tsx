@@ -1,14 +1,22 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-let toastListener = null;
+type ToastType = 'xp' | 'correct' | 'wrong';
 
-export function showToast(msg, type = 'xp') {
+interface ToastMessage {
+  msg: string;
+  type: ToastType;
+  id: number;
+}
+
+let toastListener: ((toast: ToastMessage) => void) | null = null;
+
+export function showToast(msg: string, type: ToastType = 'xp') {
   if (toastListener) toastListener({ msg, type, id: Date.now() });
 }
 
 export default function Toast() {
-  const [toasts, setToasts] = useState([]);
+  const [toasts, setToasts] = useState<ToastMessage[]>([]);
 
   useEffect(() => {
     toastListener = (t) => {

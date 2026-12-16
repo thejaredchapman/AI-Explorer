@@ -2,7 +2,20 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { aiConcepts } from '../data/aiData';
 
-function SectionBlock({ section, index, accent }) {
+type Detail = NonNullable<(typeof aiConcepts)[number]['detail']>;
+
+interface SectionBlockProps {
+  section: Detail['sections'][number];
+  index: number;
+  accent: string;
+}
+
+interface ConceptDetailProps {
+  conceptId: string;
+  onBack: () => void;
+}
+
+function SectionBlock({ section, index, accent }: SectionBlockProps) {
   const [open, setOpen] = useState(index === 0);
   return (
     <motion.div
@@ -35,7 +48,7 @@ function SectionBlock({ section, index, accent }) {
   );
 }
 
-export default function ConceptDetail({ conceptId, onBack }) {
+export default function ConceptDetail({ conceptId, onBack }: ConceptDetailProps) {
   const concept = aiConcepts.find(c => c.id === conceptId);
   const [activeAppIdx, setActiveAppIdx] = useState(0);
 
@@ -177,7 +190,7 @@ export default function ConceptDetail({ conceptId, onBack }) {
           return (
             <button
               className="btn btn-dark"
-              onClick={() => { onBack(); setTimeout(() => document.querySelector(`[data-concept="${next.id}"]`)?.click(), 100); }}
+              onClick={() => { onBack(); setTimeout(() => document.querySelector<HTMLElement>(`[data-concept="${next.id}"]`)?.click(), 100); }}
               style={{ background: next.color }}
             >
               Next: {next.abbr} →

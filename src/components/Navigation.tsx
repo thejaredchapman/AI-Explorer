@@ -1,7 +1,14 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-export default function Navigation({ currentSection, onNavigate, theme, onToggleTheme }) {
+interface NavigationProps {
+  currentSection: string;
+  onNavigate: (sectionId: string) => void;
+  theme: string;
+  onToggleTheme: () => void;
+}
+
+export default function Navigation({ currentSection, onNavigate, theme, onToggleTheme }: NavigationProps) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const sections = [
@@ -20,7 +27,7 @@ export default function Navigation({ currentSection, onNavigate, theme, onToggle
     { id: 'guides', label: 'Guides' },
   ];
 
-  const handleNav = (id) => {
+  const handleNav = (id: string) => {
     onNavigate(id);
     setMenuOpen(false);
   };

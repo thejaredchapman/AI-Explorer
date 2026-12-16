@@ -4,7 +4,9 @@ import { useGame } from '../context/GameContext';
 import { protocolSteps } from '../data/gameData';
 import { showToast } from './Toast';
 
-function CodeBlock({ code }) {
+type ProtocolStep = (typeof protocolSteps.api)[number];
+
+function CodeBlock({ code }: { code: string }) {
   return (
     <motion.pre
       className="code-block"
@@ -17,7 +19,15 @@ function CodeBlock({ code }) {
   );
 }
 
-function StepCard({ step, index, active, completed, onClick }) {
+interface StepCardProps {
+  step: ProtocolStep;
+  index: number;
+  active: boolean;
+  completed: boolean;
+  onClick: () => void;
+}
+
+function StepCard({ step, index, active, completed, onClick }: StepCardProps) {
   return (
     <motion.div
       className={`sim-step ${active ? 'active' : ''} ${completed ? 'completed' : ''}`}
@@ -52,13 +62,19 @@ function StepCard({ step, index, active, completed, onClick }) {
   );
 }
 
-function ProtocolSim({ type, steps, onComplete }) {
+interface ProtocolSimProps {
+  type: 'api' | 'mcp';
+  steps: ProtocolStep[];
+  onComplete: () => void;
+}
+
+function ProtocolSim({ type, steps, onComplete }: ProtocolSimProps) {
   const { addXP } = useGame();
   const [currentStep, setCurrentStep] = useState(-1);
-  const [completedSteps, setCompletedSteps] = useState({});
+  const [completedSteps, setCompletedSteps] = useState<Record<number, boolean>>({});
   const done = Object.keys(completedSteps).length === steps.length;
 
-  const advanceStep = (idx) => {
+  const advanceStep = (idx: number) => {
     if (done) {
       setCurrentStep(currentStep === idx ? -1 : idx);
       return;

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type MouseEvent } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useGame } from '../context/GameContext';
 import { conceptCards } from '../data/gameData';
@@ -6,12 +6,12 @@ import { showToast } from './Toast';
 
 export default function Level1() {
   const { addXP, completeLevel, dispatch } = useGame();
-  const [flipped, setFlipped] = useState({});
-  const [showAnalogy, setShowAnalogy] = useState({});
+  const [flipped, setFlipped] = useState<Record<number, boolean>>({});
+  const [showAnalogy, setShowAnalogy] = useState<Record<number, boolean>>({});
   const count = Object.keys(flipped).length;
   const done = count === conceptCards.length;
 
-  const flip = (id) => {
+  const flip = (id: number) => {
     if (flipped[id]) return;
     setFlipped(prev => ({ ...prev, [id]: true }));
     addXP(15, 1);
@@ -22,7 +22,7 @@ export default function Level1() {
     }
   };
 
-  const toggleAnalogy = (id, e) => {
+  const toggleAnalogy = (id: number, e: MouseEvent) => {
     e.stopPropagation();
     setShowAnalogy(prev => ({ ...prev, [id]: !prev[id] }));
   };

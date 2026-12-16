@@ -2,9 +2,14 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { codeAssistants, assistantCategories } from '../data/codeAssistantsData';
 
-function AssistantCard({ assistant, isExpanded, onToggle, index }) {
-  const cat = assistantCategories.find(c => c.id === assistant.category);
+interface AssistantCardProps {
+  assistant: (typeof codeAssistants)[number];
+  isExpanded: boolean;
+  onToggle: () => void;
+  index: number;
+}
 
+function AssistantCard({ assistant, isExpanded, onToggle, index }: AssistantCardProps) {
   return (
     <motion.div
       className="assistant-card"
@@ -101,10 +106,10 @@ function AssistantCard({ assistant, isExpanded, onToggle, index }) {
 }
 
 export default function CodeAssistants() {
-  const [expanded, setExpanded] = useState({});
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({});
   const [activeFilter, setActiveFilter] = useState('all');
 
-  const toggle = (id) => {
+  const toggle = (id: string) => {
     setExpanded(prev => ({ ...prev, [id]: !prev[id] }));
   };
 

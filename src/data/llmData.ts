@@ -2221,7 +2221,7 @@ export const pricingOptions = [
   'All', 'Free (self-hosted)', 'Budget', 'Mid-Range', 'Premium',
 ];
 
-export const capabilityLabels = {
+export const capabilityLabels: Record<string, string> = {
   reasoning: 'Reasoning',
   coding: 'Coding',
   creativeWriting: 'Creative Writing',

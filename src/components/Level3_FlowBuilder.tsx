@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useGame } from '../context/GameContext';
 import { apiFlowSteps, mcpFlowSteps } from '../data/gameData';
 import { showToast } from './Toast';
 
-function shuffle(arr) {
+function shuffle<T>(arr: readonly T[]): T[] {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -13,14 +13,22 @@ function shuffle(arr) {
   return a;
 }
 
-function FlowChallenge({ type, steps, color, onComplete }) {
+type FlowStep = (typeof apiFlowSteps)[number];
+
+interface FlowChallengeProps {
+  type: 'api' | 'mcp';
+  steps: FlowStep[];
+  onComplete: () => void;
+}
+
+function FlowChallenge({ type, steps, onComplete }: FlowChallengeProps) {
   const { addXP, wrongAnswer } = useGame();
-  const [placed, setPlaced] = useState([]);
+  const [placed, setPlaced] = useState<FlowStep[]>([]);
   const [options] = useState(() => shuffle(steps));
-  const [wrongPick, setWrongPick] = useState(null);
+  const [wrongPick, setWrongPick] = useState<string | null>(null);
   const done = placed.length === steps.length;
 
-  const pick = (step) => {
+  const pick = (step: FlowStep) => {
     if (done) return;
     const nextIdx = placed.length;
     if (step.label === steps[nextIdx].label) {
@@ -47,7 +55,7 @@ function FlowChallenge({ type, steps, color, onComplete }) {
 
       {/* Slots */}
       <div className="flow-slots">
-        {steps.map((step, i) => (
+        {steps.map((_, i) => (
           <div key={i} className="flow-slot-group">
             <div className="flow-slot-row">
               {i > 0 && <div className="flow-arrow">→</div>}

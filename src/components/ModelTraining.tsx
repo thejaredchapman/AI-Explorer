@@ -10,9 +10,9 @@ import {
 } from '../data/modelTrainingData';
 
 function TimelinePanel() {
-  const trackRef = useRef(null);
+  const trackRef = useRef<HTMLDivElement>(null);
 
-  const scrollTimeline = (dir) => {
+  const scrollTimeline = (dir: number) => {
     if (trackRef.current) {
       trackRef.current.scrollBy({ left: dir * 260, behavior: 'smooth' });
     }
@@ -107,7 +107,15 @@ function ProsConsPanel() {
   );
 }
 
-function TrainingTechCard({ tech, isExpanded, onToggle, activeProvider, index }) {
+interface TrainingTechCardProps {
+  tech: (typeof trainingTechnologies)[number];
+  isExpanded: boolean;
+  onToggle: () => void;
+  activeProvider: string;
+  index: number;
+}
+
+function TrainingTechCard({ tech, isExpanded, onToggle, activeProvider, index }: TrainingTechCardProps) {
   const prov = providers.find(p => p.id === tech.provider);
   const dimmed = activeProvider !== 'all' && tech.provider !== activeProvider;
 
@@ -190,7 +198,14 @@ function TrainingTechCard({ tech, isExpanded, onToggle, activeProvider, index })
   );
 }
 
-function IndividualCard({ step, isExpanded, onToggle, index }) {
+interface IndividualCardProps {
+  step: (typeof individualTraining)[number];
+  isExpanded: boolean;
+  onToggle: () => void;
+  index: number;
+}
+
+function IndividualCard({ step, isExpanded, onToggle, index }: IndividualCardProps) {
   return (
     <motion.div
       className="mt-card mt-individual-card"
@@ -260,7 +275,7 @@ function IndividualCard({ step, isExpanded, onToggle, index }) {
                   </div>
                   {step.approaches.map((row, i) => (
                     <div key={i} className="mt-approaches-row">
-                      {Object.values(row).map((val, j) => (
+                      {Object.values<string>(row).map((val, j) => (
                         <span key={j}>{val}</span>
                       ))}
                     </div>
@@ -278,9 +293,9 @@ function IndividualCard({ step, isExpanded, onToggle, index }) {
 export default function ModelTraining() {
   const [activeContent, setActiveContent] = useState('all');
   const [activeProvider, setActiveProvider] = useState('all');
-  const [expanded, setExpanded] = useState({});
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({});
 
-  const toggle = useCallback((id) => {
+  const toggle = useCallback((id: string) => {
     setExpanded(prev => ({ ...prev, [id]: !prev[id] }));
   }, []);
 

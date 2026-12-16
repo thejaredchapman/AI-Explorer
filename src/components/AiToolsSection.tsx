@@ -2,7 +2,14 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { toolTopics, connectionMap, quickReference } from '../data/aiToolsData';
 
-function ToolCard({ topic, isExpanded, onToggle, index }) {
+interface ToolCardProps {
+  topic: (typeof toolTopics)[number];
+  isExpanded: boolean;
+  onToggle: () => void;
+  index: number;
+}
+
+function ToolCard({ topic, isExpanded, onToggle, index }: ToolCardProps) {
   return (
     <motion.div
       className="tool-card"
@@ -114,6 +121,7 @@ function ConnectionDiagram() {
         {connectionMap.map((conn, i) => {
           const from = toolTopics.find(t => t.id === conn.from);
           const to = toolTopics.find(t => t.id === conn.to);
+          if (!from || !to) return null;
           return (
             <motion.div
               key={i}
@@ -140,10 +148,10 @@ function ConnectionDiagram() {
 }
 
 export default function AiToolsSection() {
-  const [expanded, setExpanded] = useState({});
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({});
   const [activeFilter, setActiveFilter] = useState('all');
 
-  const toggle = (id) => {
+  const toggle = (id: string) => {
     setExpanded(prev => ({ ...prev, [id]: !prev[id] }));
   };
 

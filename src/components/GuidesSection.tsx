@@ -34,7 +34,14 @@ function QuickStartPanel() {
   );
 }
 
-function GuideCard({ guide, isExpanded, onToggle, index }) {
+interface GuideCardProps {
+  guide: (typeof guidesData.guides)[number];
+  isExpanded: boolean;
+  onToggle: () => void;
+  index: number;
+}
+
+function GuideCard({ guide, isExpanded, onToggle, index }: GuideCardProps) {
   const categoryObj = categories.find(c => c.id === guide.category);
   const providerObj = providers.find(p => p.id === guide.provider);
   const pColor = providerColors[guide.provider] || '#818cf8';
@@ -123,7 +130,7 @@ function GuideCard({ guide, isExpanded, onToggle, index }) {
   );
 }
 
-function ProviderCards({ activeProvider, onSelect }) {
+function ProviderCards({ activeProvider, onSelect }: { activeProvider: string; onSelect: (id: string) => void }) {
   return (
     <div className="provider-cards-grid">
       {providers.filter(p => p.id !== 'all').map((provider, i) => (
@@ -154,11 +161,11 @@ function ProviderCards({ activeProvider, onSelect }) {
 }
 
 export default function GuidesSection() {
-  const [expanded, setExpanded] = useState({});
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({});
   const [activeProvider, setActiveProvider] = useState('all');
   const [activeCategory, setActiveCategory] = useState('all');
 
-  const toggle = (id) => {
+  const toggle = (id: string) => {
     setExpanded(prev => ({ ...prev, [id]: !prev[id] }));
   };
 

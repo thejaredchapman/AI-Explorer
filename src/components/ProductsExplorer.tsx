@@ -2,7 +2,13 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { aiProducts, userTypes } from '../data/aiData';
 
-function ProductCard({ product, activeUserType, index }) {
+interface ProductCardProps {
+  product: (typeof aiProducts)[number];
+  activeUserType: string;
+  index: number;
+}
+
+function ProductCard({ product, activeUserType, index }: ProductCardProps) {
   const [expanded, setExpanded] = useState(false);
   const matchesFilter = activeUserType === 'all' || product.userTypes.includes(activeUserType);
 
@@ -55,7 +61,7 @@ function ProductCard({ product, activeUserType, index }) {
             transition={{ duration: 0.3 }}
           >
             <div className="product-transformations">
-              {Object.entries(product.transformation).map(([key, val]) => {
+              {Object.entries(product.transformation as Partial<Record<string, string>>).map(([key, val]) => {
                 const u = userTypes.find(x => x.id === key);
                 return (
                   <div

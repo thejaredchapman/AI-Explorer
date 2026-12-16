@@ -1,10 +1,10 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, type DragEvent } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useGame } from '../context/GameContext';
 import { sortTraits } from '../data/gameData';
 import { showToast } from './Toast';
 
-function shuffle(arr) {
+function shuffle<T>(arr: readonly T[]): T[] {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -13,20 +13,23 @@ function shuffle(arr) {
   return a;
 }
 
+type Bucket = 'api' | 'mcp';
+type Trait = (typeof sortTraits)[number];
+
 export default function Level2() {
   const { addXP, wrongAnswer, completeLevel, dispatch } = useGame();
   const shuffled = useMemo(() => shuffle(sortTraits), []);
-  const [sorted, setSorted] = useState({});
-  const [apiItems, setApiItems] = useState([]);
-  const [mcpItems, setMcpItems] = useState([]);
-  const [selectedIdx, setSelectedIdx] = useState(null);
-  const [shakeIdx, setShakeIdx] = useState(null);
-  const [hoveredDetail, setHoveredDetail] = useState(null);
+  const [sorted, setSorted] = useState<Record<number, Bucket>>({});
+  const [apiItems, setApiItems] = useState<Trait[]>([]);
+  const [mcpItems, setMcpItems] = useState<Trait[]>([]);
+  const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
+  const [shakeIdx, setShakeIdx] = useState<number | null>(null);
+  const [hoveredDetail, setHoveredDetail] = useState<string | null>(null);
 
   const sortedCount = Object.keys(sorted).length;
   const done = sortedCount === shuffled.length;
 
-  const attemptSort = (idx, bucket) => {
+  const attemptSort = (idx: number, bucket: Bucket) => {
     if (sorted[idx]) return;
     const trait = shuffled[idx];
     if (trait.bucket === bucket) {
@@ -48,7 +51,7 @@ export default function Level2() {
     }
   };
 
-  const handleDrop = (e, bucket) => {
+  const handleDrop = (e: DragEvent, bucket: Bucket) => {
     e.preventDefault();
     const idx = parseInt(e.dataTransfer.getData('text/plain'));
     attemptSort(idx, bucket);
@@ -84,7 +87,9 @@ export default function Level2() {
               className={`trait-chip ${selectedIdx === i ? 'selected' : ''}`}
               draggable
               onDragStart={(e) => {
-                e.dataTransfer.setData('text/plain', i);
+                // With `draggable` set, motion forwards the native drag event,
+                // but its types still describe the pan-gesture handler.
+                (e as unknown as DragEvent).dataTransfer.setData('text/plain', String(i));
               }}
               onClick={() => setSelectedIdx(selectedIdx === i ? null : i)}
               onMouseEnter={() => setHoveredDetail(trait.detail)}
@@ -118,7 +123,7 @@ export default function Level2() {
           <h3>🔌 API</h3>
           <div className="bucket-contents">
             <AnimatePresence>
-              {apiItems.map((item, i) => (
+              {apiItems.map((item) => (
                 <motion.div
                   key={item.text}
                   className="sorted-chip api-chip"
@@ -142,7 +147,7 @@ export default function Level2() {
           <h3>🤖 MCP</h3>
           <div className="bucket-contents">
             <AnimatePresence>
-              {mcpItems.map((item, i) => (
+              {mcpItems.map((item) => (
                 <motion.div
                   key={item.text}
                   className="sorted-chip mcp-chip"

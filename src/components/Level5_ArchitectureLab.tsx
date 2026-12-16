@@ -3,7 +3,18 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useGame } from '../context/GameContext';
 import { showToast } from './Toast';
 
-const apiNodes = [
+interface ArchNode {
+  id: string;
+  label: string;
+  icon: string;
+  row: number;
+  col: number;
+  desc: string;
+}
+
+type ArchEdge = [from: string, to: string];
+
+const apiNodes: ArchNode[] = [
   { id: 'app', label: 'Your App', icon: '📱', row: 1, col: 1, desc: 'The application that needs data or functionality from an external service. Could be a web app, mobile app, or backend service.' },
   { id: 'sdk', label: 'SDK / HTTP', icon: '📦', row: 1, col: 2, desc: 'You use an SDK library or raw HTTP requests (fetch, axios) to communicate. The developer must write and maintain this code.' },
   { id: 'ep1', label: 'POST /pay', icon: '🎯', row: 0, col: 3, desc: 'A specific URL endpoint like POST /v1/payments. You must know each endpoint, its method, and required parameters in advance.' },
@@ -12,12 +23,12 @@ const apiNodes = [
   { id: 'svc', label: 'Service', icon: '⚙️', row: 1, col: 4, desc: 'The backend service that processes your request and sends a structured response. It controls the response shape — you adapt to it.' },
 ];
 
-const apiEdges = [
+const apiEdges: ArchEdge[] = [
   ['app', 'sdk'], ['sdk', 'ep1'], ['sdk', 'ep2'], ['sdk', 'ep3'],
   ['ep1', 'svc'], ['ep2', 'svc'], ['ep3', 'svc'],
 ];
 
-const mcpNodes = [
+const mcpNodes: ArchNode[] = [
   { id: 'host', label: 'MCP Host', icon: '🏠', row: 1, col: 0, desc: 'An AI application like Claude Desktop, Claude Code, or VS Code. It orchestrates connections to multiple MCP servers.' },
   { id: 'c1', label: 'Client 1', icon: '🔗', row: 0, col: 1, desc: 'An MCP Client instance. The host creates one client per server connection. Uses JSON-RPC 2.0 over Stdio or HTTP.' },
   { id: 'c2', label: 'Client 2', icon: '🔗', row: 2, col: 1, desc: 'Another MCP Client. Each client maintains its own dedicated connection to an MCP server.' },
@@ -27,12 +38,20 @@ const mcpNodes = [
   { id: 'tools', label: 'Tools / Resources / Prompts', icon: '🔧', row: 1, col: 3, desc: 'Each server exposes 3 primitives: Tools (executable functions), Resources (contextual data), and Prompts (interaction templates).' },
 ];
 
-const mcpEdges = [
+const mcpEdges: ArchEdge[] = [
   ['host', 'c1'], ['host', 'c2'], ['c1', 's1'], ['c1', 's2'],
   ['c2', 's3'], ['s1', 'tools'], ['s2', 'tools'], ['s3', 'tools'],
 ];
 
-function ArchDiagram({ nodes, edges, type, onNodeClick, selectedId }) {
+interface ArchDiagramProps {
+  nodes: ArchNode[];
+  edges: ArchEdge[];
+  type: 'api' | 'mcp';
+  onNodeClick: (node: ArchNode) => void;
+  selectedId?: string;
+}
+
+function ArchDiagram({ nodes, edges, type, onNodeClick, selectedId }: ArchDiagramProps) {
   const cols = 5;
   const rows = 3;
 
@@ -42,6 +61,7 @@ function ArchDiagram({ nodes, edges, type, onNodeClick, selectedId }) {
         {edges.map(([fromId, toId], i) => {
           const from = nodes.find(n => n.id === fromId);
           const to = nodes.find(n => n.id === toId);
+          if (!from || !to) return null;
           const x1 = (from.col / (cols - 1)) * 460 + 20;
           const y1 = (from.row / (rows - 1)) * 160 + 20;
           const x2 = (to.col / (cols - 1)) * 460 + 20;
@@ -88,13 +108,13 @@ function ArchDiagram({ nodes, edges, type, onNodeClick, selectedId }) {
 export default function Level5() {
   const { addXP, completeLevel, dispatch } = useGame();
   const [tab, setTab] = useState('api');
-  const [selectedNode, setSelectedNode] = useState(null);
-  const [explored, setExplored] = useState({});
+  const [selectedNode, setSelectedNode] = useState<ArchNode | null>(null);
+  const [explored, setExplored] = useState<Record<string, boolean>>({});
   const totalNodes = apiNodes.length + mcpNodes.length;
   const exploredCount = Object.keys(explored).length;
   const done = exploredCount >= totalNodes;
 
-  const handleNodeClick = (node) => {
+  const handleNodeClick = (node: ArchNode) => {
     setSelectedNode(node);
     if (!explored[node.id]) {
       setExplored(prev => ({ ...prev, [node.id]: true }));

@@ -9,7 +9,17 @@ import {
   sortOptions,
 } from '../data/llmData';
 
-function CapabilityBar({ label, value, max = 10 }) {
+type LlmModel = (typeof llmModels)[number];
+type Capability = keyof LlmModel['capabilities'];
+
+interface ModelCardProps {
+  model: LlmModel;
+  expanded: boolean;
+  onToggle: () => void;
+  index: number;
+}
+
+function CapabilityBar({ label, value, max = 10 }: { label: string; value: number; max?: number }) {
   const pct = (value / max) * 100;
   const color =
     value >= 9 ? '#22c55e' :
@@ -34,8 +44,8 @@ function CapabilityBar({ label, value, max = 10 }) {
   );
 }
 
-function ModelCard({ model, expanded, onToggle, index }) {
-  const categoryColors = {
+function ModelCard({ model, expanded, onToggle, index }: ModelCardProps) {
+  const categoryColors: Record<string, string> = {
     Frontier: '#6366f1',
     Balanced: '#3b82f6',
     Efficient: '#22c55e',
@@ -190,7 +200,7 @@ export default function LlmRubric() {
   const [multimodalOnly, setMultimodalOnly] = useState(false);
   const [sortBy, setSortBy] = useState('name');
   const [sortDir, setSortDir] = useState('asc');
-  const [expandedId, setExpandedId] = useState(null);
+  const [expandedId, setExpandedId] = useState<string | null>(null);
   const [viewMode, setViewMode] = useState('cards'); // 'cards' or 'table'
 
   const filtered = useMemo(() => {
@@ -217,10 +227,11 @@ export default function LlmRubric() {
 
     // Sort
     result.sort((a, b) => {
-      let valA, valB;
+      let valA: string | number;
+      let valB: string | number;
       if (['reasoning', 'coding', 'math', 'speed'].includes(sortBy)) {
-        valA = a.capabilities[sortBy];
-        valB = b.capabilities[sortBy];
+        valA = a.capabilities[sortBy as Capability];
+        valB = b.capabilities[sortBy as Capability];
       } else if (sortBy === 'contextWindow' || sortBy === 'inputCost' || sortBy === 'outputCost') {
         valA = a[sortBy];
         valB = b[sortBy];
@@ -236,15 +247,17 @@ export default function LlmRubric() {
       }
 
       if (typeof valA === 'string') {
-        return sortDir === 'asc' ? valA.localeCompare(valB) : valB.localeCompare(valA);
+        const other = String(valB);
+        return sortDir === 'asc' ? valA.localeCompare(other) : other.localeCompare(valA);
       }
-      return sortDir === 'asc' ? valA - valB : valB - valA;
+      const other = Number(valB);
+      return sortDir === 'asc' ? valA - other : other - valA;
     });
 
     return result;
   }, [search, providerFilter, categoryFilter, pricingFilter, openSourceOnly, multimodalOnly, sortBy, sortDir]);
 
-  const toggleSort = (field) => {
+  const toggleSort = (field: string) => {
     if (sortBy === field) {
       setSortDir(d => d === 'asc' ? 'desc' : 'asc');
     } else {

@@ -1,8 +1,41 @@
-import { createContext, useContext, useReducer, useCallback } from 'react';
+import { createContext, useContext, useReducer, useCallback, type Dispatch, type ReactNode } from 'react';
 
-const GameContext = createContext();
+interface Particle {
+  id: string | number;
+}
 
-const initialState = {
+interface GameState {
+  screen: 'title' | 'level' | 'results';
+  currentLevel: number;
+  xp: number;
+  streak: number;
+  maxStreak: number;
+  levelsCompleted: Record<string, boolean>;
+  levelScores: Record<string, number>;
+  totalLevels: number;
+  particles: Particle[];
+}
+
+type GameAction =
+  | { type: 'START_GAME' | 'BUMP_STREAK' | 'RESET_STREAK' | 'SHOW_RESULTS' | 'RESET' }
+  | { type: 'GO_TO_LEVEL'; level: number }
+  | { type: 'ADD_XP'; amount: number }
+  | { type: 'COMPLETE_LEVEL'; level: number; score?: number }
+  | { type: 'ADD_LEVEL_SCORE'; level: number; score: number }
+  | { type: 'ADD_PARTICLES'; particles: Particle[] }
+  | { type: 'REMOVE_PARTICLE'; id: Particle['id'] };
+
+interface GameContextValue {
+  state: GameState;
+  dispatch: Dispatch<GameAction>;
+  addXP: (amount: number, level: number) => void;
+  wrongAnswer: () => void;
+  completeLevel: (level: number, score?: number) => void;
+}
+
+const GameContext = createContext<GameContextValue | null>(null);
+
+const initialState: GameState = {
   screen: 'title',    // title | level | results
   currentLevel: 0,
   xp: 0,
@@ -14,7 +47,7 @@ const initialState = {
   particles: [],
 };
 
-function reducer(state, action) {
+function reducer(state: GameState, action: GameAction): GameState {
   switch (action.type) {
     case 'START_GAME':
       return { ...state, screen: 'level', currentLevel: 1 };
@@ -64,10 +97,10 @@ function reducer(state, action) {
   }
 }
 
-export function GameProvider({ children }) {
+export function GameProvider({ children }: { children: ReactNode }) {
   const [state, dispatch] = useReducer(reducer, initialState);
 
-  const addXP = useCallback((amount, level) => {
+  const addXP = useCallback((amount: number, level: number) => {
     dispatch({ type: 'ADD_XP', amount });
     dispatch({ type: 'ADD_LEVEL_SCORE', level, score: amount });
     dispatch({ type: 'BUMP_STREAK' });
@@ -77,7 +110,7 @@ export function GameProvider({ children }) {
     dispatch({ type: 'RESET_STREAK' });
   }, []);
 
-  const completeLevel = useCallback((level, score = 0) => {
+  const completeLevel = useCallback((level: number, score = 0) => {
     dispatch({ type: 'COMPLETE_LEVEL', level, score });
   }, []);
 

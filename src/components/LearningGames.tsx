@@ -75,7 +75,7 @@ function Flashcards() {
 function ModelMatchmaker() {
   const [score, setScore] = useState(0);
   const [currentQuestion, setCurrentQuestion] = useState(0);
-  const [feedback, setFeedback] = useState(null);
+  const [feedback, setFeedback] = useState<{ isCorrect: boolean; message: string } | null>(null);
 
   const questions = [
     {
@@ -125,7 +125,7 @@ function ModelMatchmaker() {
     }
   ];
 
-  const handleGuess = (option) => {
+  const handleGuess = (option: string) => {
     if (feedback) return; // Prevent double clicking
     const isCorrect = option === questions[currentQuestion].correct;
     

@@ -18,7 +18,7 @@ const floatingItems = [
   { emoji: '\u{1F680}', x: '30%', y: '10%', delay: 1.8 },
 ];
 
-export default function Hero({ onNavigate }) {
+export default function Hero({ onNavigate }: { onNavigate: (sectionId: string) => void }) {
   return (
     <section className="hero" id="hero">
       <div className="hero-bg-items">

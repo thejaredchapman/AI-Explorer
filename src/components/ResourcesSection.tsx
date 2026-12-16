@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { resources, resourceCategories, stayCurrentTips } from '../data/resourcesData';
 
-function ResourceCard({ resource, index }) {
+function ResourceCard({ resource, index }: { resource: (typeof resources)[number]; index: number }) {
   return (
     <motion.a
       href={resource.url}

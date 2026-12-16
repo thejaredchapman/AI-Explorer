@@ -2,7 +2,17 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { aiConcepts } from '../data/aiData';
 
-function ConceptCard({ concept, isExpanded, onToggle, onOpenDetail, index }) {
+type OpenDetail = (conceptId: string) => void;
+
+interface ConceptCardProps {
+  concept: (typeof aiConcepts)[number];
+  isExpanded: boolean;
+  onToggle: () => void;
+  onOpenDetail?: OpenDetail;
+  index: number;
+}
+
+function ConceptCard({ concept, isExpanded, onToggle, onOpenDetail, index }: ConceptCardProps) {
   return (
     <motion.div
       className="concept-tile"
@@ -101,6 +111,7 @@ function RelationshipDiagram() {
             <div className="layer-items">
               {layer.concepts.map(id => {
                 const c = aiConcepts.find(x => x.id === id);
+                if (!c) return null;
                 return (
                   <motion.div
                     key={id}
@@ -123,10 +134,10 @@ function RelationshipDiagram() {
   );
 }
 
-export default function AiConcepts({ onOpenDetail }) {
-  const [expanded, setExpanded] = useState({});
+export default function AiConcepts({ onOpenDetail }: { onOpenDetail?: OpenDetail }) {
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({});
 
-  const toggle = (id) => {
+  const toggle = (id: string) => {
     setExpanded(prev => ({ ...prev, [id]: !prev[id] }));
   };
 

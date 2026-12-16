@@ -2,7 +2,17 @@ import { useState, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { techniques, categories, difficultyLevels, quickTips } from '../data/promptEngineeringData';
 
-function DifficultyDots({ level }) {
+type Technique = (typeof techniques)[number];
+
+interface TechniqueCardProps {
+  technique: Technique;
+  isExpanded: boolean;
+  onToggle: () => void;
+  onRelatedClick: (id: string) => void;
+  index: number;
+}
+
+function DifficultyDots({ level }: { level: number }) {
   return (
     <span className="pe-difficulty-dots" title={difficultyLevels.find(d => d.id === level)?.label}>
       {[1, 2, 3].map(i => (
@@ -16,7 +26,7 @@ function DifficultyDots({ level }) {
   );
 }
 
-function BeforeAfter({ example, color }) {
+function BeforeAfter({ example, color }: { example: Technique['example']; color: string }) {
   return (
     <div className="pe-before-after">
       <div className="pe-comparison pe-comparison-bad">
@@ -51,7 +61,7 @@ function BeforeAfter({ example, color }) {
   );
 }
 
-function TechniqueCard({ technique, isExpanded, onToggle, onRelatedClick, index }) {
+function TechniqueCard({ technique, isExpanded, onToggle, onRelatedClick, index }: TechniqueCardProps) {
   const cat = categories.find(c => c.id === technique.category);
   const diff = difficultyLevels.find(d => d.id === technique.difficulty);
 
@@ -177,15 +187,15 @@ function TechniqueCard({ technique, isExpanded, onToggle, onRelatedClick, index 
 }
 
 export default function PromptEngineering() {
-  const [expanded, setExpanded] = useState({});
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({});
   const [activeCategory, setActiveCategory] = useState('all');
   const [activeDifficulty, setActiveDifficulty] = useState(0); // 0 = all
 
-  const toggle = useCallback((id) => {
+  const toggle = useCallback((id: string) => {
     setExpanded(prev => ({ ...prev, [id]: !prev[id] }));
   }, []);
 
-  const scrollToAndExpand = useCallback((id) => {
+  const scrollToAndExpand = useCallback((id: string) => {
     setExpanded(prev => ({ ...prev, [id]: true }));
     setTimeout(() => {
       const el = document.getElementById(`pe-card-${id}`);

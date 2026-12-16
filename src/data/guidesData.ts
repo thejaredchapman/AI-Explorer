@@ -1717,7 +1717,7 @@ print(result)`,
   ],
 };
 
-export const providerColors = {
+export const providerColors: Record<string, string> = {
   anthropic: '#d97706',
   openai: '#10a37f',
   google: '#4285f4',

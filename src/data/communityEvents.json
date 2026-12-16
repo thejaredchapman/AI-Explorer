@@ -1,41 +1,9 @@
 {
-  "updatedAt": "2026-12-15T08:08:23.435Z",
+  "updatedAt": "2026-12-16T04:54:12.887Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Istanbul | Build Your Content Machine with Claude Code",
-          "start": "2026-12-15T16:00:00Z",
-          "allDay": false,
-          "city": "Istanbul",
-          "address": "Komünite Space, Radisson Collection Hotel, Ayazağa, Azerbaycan Cd. No:3A, 34475 Sarıyer/İstanbul, Türkiye",
-          "url": "https://luma.com/claude-content-machine"
-        },
-        {
-          "title": "Stuttgart | Claude Workshop",
-          "start": "2026-12-15T16:30:00Z",
-          "allDay": false,
-          "city": "Stuttgart",
-          "address": null,
-          "url": "https://luma.com/claude-es9s"
-        },
-        {
-          "title": "Prague | Claude Meetup",
-          "start": "2026-12-15T16:30:00Z",
-          "allDay": false,
-          "city": "Prague",
-          "address": "Etnetera, 49, Jankovcova 1037, 170 00 Praha 7-Holešovice, Czechia",
-          "url": "https://luma.com/claude-1nki"
-        },
-        {
-          "title": "Detroit | Hands-On Claude PM Evals Workshop",
-          "start": "2026-12-15T23:00:00Z",
-          "allDay": false,
-          "city": "Detroit",
-          "address": "1080 W Entrance Dr, Auburn Hills, MI 48326, USA",
-          "url": "https://luma.com/claude-929u"
-        },
         {
           "title": "Bhopal | Claude Code Workshop",
           "start": "2026-12-16T11:30:00Z",
@@ -241,7 +209,7 @@
           "start": "2026-12-20T07:30:00Z",
           "allDay": false,
           "city": "Mumbai",
-          "address": "Mumbai, India",
+          "address": null,
           "url": "https://luma.com/claude-gaming"
         },
         {
@@ -283,6 +251,14 @@
           "city": "Budapest",
           "address": "Nor/ma Grand, Budapest, Margit körút 75-87, 1024 Hungary",
           "url": "https://luma.com/claude-ufc4"
+        },
+        {
+          "title": "Miami | Claude & Coffee with We Create and Dreamaker",
+          "start": "2026-12-22T14:00:00Z",
+          "allDay": false,
+          "city": "Miami",
+          "address": "The DOCK, 400 NW 26th St, Miami, FL 33127, USA",
+          "url": "https://luma.com/claude-il7j"
         },
         {
           "title": "Tel Aviv | Claude Content Meetup: How Marketers Ship More Content Without Shipping Slop",
@@ -363,6 +339,14 @@
           "city": null,
           "address": null,
           "url": "https://luma.com/claude-y475"
+        },
+        {
+          "title": "Claude Community Bhopal: New Year Meetup 2027 🎉",
+          "start": "2027-01-01T12:30:00Z",
+          "allDay": false,
+          "city": null,
+          "address": null,
+          "url": "https://luma.com/claude-7zj4"
         },
         {
           "title": "Boston | Claude Gov AI Impact Lab",
@@ -523,6 +507,14 @@
           "city": null,
           "address": "Question, 390ｰ2 Shimomaruyachō, Nakagyo Ward, Kyoto, 604-8006, Japan",
           "url": "https://luma.com/claude-zicr"
+        },
+        {
+          "title": "London | Claude After Hours: Cybersecurity Edition",
+          "start": "2027-02-25T18:00:00Z",
+          "allDay": false,
+          "city": "London",
+          "address": null,
+          "url": "https://luma.com/claude-ont9"
         },
         {
           "title": "Bogota | Claude Code Impact Lab | Human & AI Flourishing Challenge By: Young AI Leaders Bogota",

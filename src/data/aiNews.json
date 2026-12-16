@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T08:08:22.253Z",
-  "from": "2026-11-15",
-  "to": "2026-12-15",
+  "updatedAt": "2026-12-16T04:54:11.576Z",
+  "from": "2026-11-16",
+  "to": "2026-12-16",
   "outlets": [
     {
       "domain": "apnews.com",
@@ -18,7 +18,7 @@
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 75,
+      "count": 74,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 92,
+      "count": 96,
       "error": null
     },
     {
@@ -41,6 +41,78 @@
     }
   ],
   "articles": [
+    {
+      "title": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
+      "description": "Merriam-Webster names \"agency\" its 2026 word of the year as AI agents raise questions about human control, with \"prompt\" and \"alignment\" also surging.",
+      "url": "https://www.foxnews.com/us/merriam-webster-crowns-agency-word-year-ai-stirs-fears-over-whos-control",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Stepheny Price",
+      "publishedAt": "2026-12-15T01:30:31Z"
+    },
+    {
+      "title": "Tyrus Reacts: AI Girlfriends, Cheating & Alien Life | Planet Tyrus",
+      "description": "Tyrus reacts to three wild headlines: a married mom claiming she’s “strictly monogamous” while having a boyfriend, men ditching real dating for AI girlfriends, and scientists hunting for alien life on Proxima Centauri b.On this installment of News or Noise on…",
+      "url": "https://radio.foxnews.com/2026/12/14/tyrus-reacts-ai-girlfriends-cheating-alien-life-planet-tyrus/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-14T21:00:00Z"
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "description": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new G…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-14T19:04:22Z"
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "description": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS …",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-14T18:32:19Z"
+    },
+    {
+      "title": "Bargain or Trap? Wall Street’s AI Stock Anxiety",
+      "description": "Wall Street is heading into a high-stakes stress test after the Federal Reserve’s rate hike and forecast for more potential increases in 2027 sent stocks reeling. Investors are now wondering if battered AI names are a bargain or a trap. Founder of Michael Lee…",
+      "url": "https://radio.foxnews.com/2026/12/14/bargain-or-trap-wall-streets-ai-stock-anxiety/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-14T18:06:44Z"
+    },
+    {
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "description": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier t…",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Stevie Bonifield",
+      "publishedAt": "2026-12-14T17:37:01Z"
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "description": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, tha…",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jay Peters",
+      "publishedAt": "2026-12-14T16:49:08Z"
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "description": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents r…",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-14T15:32:15Z"
+    },
     {
       "title": "Mom who lost son to AI sextortion calls out Congress as child safety bill stalls",
       "description": "Shannon Heacock, whose son Elijah died by suicide after AI sextortion, pushes the Kids Online Safety Act.",
@@ -157,6 +229,15 @@
       "domain": "theverge.com",
       "author": "Emma Roth",
       "publishedAt": "2026-12-11T16:41:53Z"
+    },
+    {
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "description": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what …",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Charles Pulliam-Moore",
+      "publishedAt": "2026-12-11T15:35:12Z"
     },
     {
       "title": "OpenAI hires Uber’s Georgie Jeffreys as its marketing chief",
@@ -1903,60 +1984,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-11-16T09:50:24Z"
-    },
-    {
-      "title": "Apple’s new study looks to improve the effectiveness of AI health tools",
-      "description": "Apple announced a new study today with the goal of better understanding how people interact with conversational AI health tools and how useful their responses actually are. The company is conducting the Apple Health AI Usage Study in collaboration with OpenEv…",
-      "url": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Andrew Liszewski",
-      "publishedAt": "2026-11-16T01:26:56Z"
-    },
-    {
-      "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-      "description": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Terrence O’Brien",
-      "publishedAt": "2026-11-15T19:15:43Z"
-    },
-    {
-      "title": "AI mosquito trap targets deadly dengue outbreak",
-      "description": "USF researchers built an AI mosquito trap with over 98% accuracy as Florida battles its largest dengue outbreak in decades with 524 local cases.",
-      "url": "https://www.foxnews.com/tech/ai-mosquito-trap-targets-deadly-dengue-outbreak",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-15T16:46:51Z"
-    },
-    {
-      "title": "Fake AI event invites target Microsoft and Google logins",
-      "description": "Fake OpenAI event pages promise free ChatGPT Pro subscriptions, then trick employees into handing over Microsoft and Google account credentials.",
-      "url": "https://www.foxnews.com/tech/fake-ai-event-invites-target-microsoft-google-logins",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-15T15:51:15Z"
-    },
-    {
-      "title": "AI Company Megaspeed Reacts to Nvidia Spy Scandal",
-      "description": "AI company Megaspeed reacts to Nvidia's spy scandal, Saturday Night Live pokes fun at former Nvidia CEO Jensen Huang, and country star Richard Sterban passes away. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "url": "https://radio.foxnews.com/2026/11/15/ai-company-megaspeed-reacts-to-nvidia-spy-scandal/",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "FOX News Radio",
-      "publishedAt": "2026-11-15T15:34:02Z"
-    },
-    {
-      "title": "The Catholic Church and Artificial Intelligence",
-      "description": "Are we headed at breakneck speed towards the era of “The Terminator”, where the machines rise against their creators? That would be the ugliest side of Artificial Intelligence. The “not-so-attractive” side is that machines can imitate human responses while la…",
-      "url": "https://radio.foxnews.com/2026/11/15/the-catholic-church-and-artificial-intelligence/",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "FOX News Radio",
-      "publishedAt": "2026-11-15T10:41:07Z"
     }
   ]
 }

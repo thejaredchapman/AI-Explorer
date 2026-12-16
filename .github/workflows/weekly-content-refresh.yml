@@ -41,14 +41,14 @@ jobs:
       - name: Check the site still builds and the data lints
         run: |
           npm run build
-          npx eslint src/data/llmData.js src/data/whatsNew.js
+          npx eslint src/data/llmData.ts src/data/whatsNew.ts
 
       # The agent has no shell or git access; only the two data files are committed.
       - name: Open the pull request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          FILES="src/data/llmData.js src/data/whatsNew.js"
+          FILES="src/data/llmData.ts src/data/whatsNew.ts"
           if git diff --quiet -- $FILES; then
             echo "No changes." >> "$GITHUB_STEP_SUMMARY"
             exit 0

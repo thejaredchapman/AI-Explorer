@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T20:06:27.864Z",
-  "from": "2026-11-16",
-  "to": "2026-12-16",
+  "updatedAt": "2026-12-17T17:00:35.522Z",
+  "from": "2026-11-17",
+  "to": "2026-12-17",
   "outlets": [
     {
       "domain": "apnews.com",
       "name": "AP News",
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
@@ -18,13 +18,13 @@
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 75,
+      "count": 74,
       "error": null
     },
     {
       "domain": "bloomberg.com",
       "name": "Bloomberg",
-      "count": 23,
+      "count": 24,
       "error": null
     },
     {
@@ -41,6 +41,87 @@
     }
   ],
   "articles": [
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becomin…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Hayden Field",
+      "publishedAt": "2026-12-16T16:34:02Z"
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "description": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photosho…",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-16T15:45:27Z"
+    },
+    {
+      "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
+      "description": "Four states have filed a lawsuit against AI companies, urging them to implement safety measures before developing “high-risk AI.” The lawsuit, filed on Wednesday by the attorneys general of Rhode Island, Kentucky, New Hampshire, and New Mexico, targets compan…",
+      "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": "KELVIN CHAN",
+      "publishedAt": "2026-12-16T14:24:38Z"
+    },
+    {
+      "title": "States sue AI companies to block ‘out-of-control’ models | CNN Business",
+      "description": "A coalition of state attorneys general filed a federal lawsuit Wednesday to block major AI companies from developing and releasing models that could harm humans.",
+      "url": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "David Goldman, Hanna Ziady",
+      "publishedAt": "2026-12-16T13:48:41Z"
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first re…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Robert Hart",
+      "publishedAt": "2026-12-16T13:13:06Z"
+    },
+    {
+      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+      "description": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini 2, and the unofficial tagline of Apple's sma…",
+      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jennifer Pattison Tuohy",
+      "publishedAt": "2026-12-16T13:07:10Z"
+    },
+    {
+      "title": "AI is dangerous and out of control. But can it save local news?",
+      "description": "As The Washington Post sheds jobs under Jeff Bezos, Axios and OpenAI are betting AI can rebuild local news from the ground up in hundreds of cities.",
+      "url": "https://www.foxnews.com/media/ai-dangerous-out-of-control-save-local-news",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Howard Kurtz",
+      "publishedAt": "2026-12-16T08:00:57Z"
+    },
+    {
+      "title": "Asian stocks decline on Fed, AI trade concerns: Markets wrap",
+      "description": "The S&P 500 is just 0.7% away from erasing all its gains this year, while the tech-heavy Nasdaq 100 has tumbled about 17% from an October peak.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": "Bloomberg",
+      "publishedAt": "2026-12-16T02:12:20Z"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "description": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI pr…",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-15T21:09:49Z"
+    },
     {
       "title": "AI is getting smarter — and better at hiding what it’s up to",
       "description": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improve…",
@@ -1896,33 +1977,6 @@
       "publishedAt": "2026-11-18T14:53:14Z"
     },
     {
-      "title": "Will Wright’s next game uses AI to map your memories",
-      "description": "Will Wright, the creator of legendary franchises like SimCity and The Sims, is working on a new game - and it's built around AI. The new title, focused on your memories, is called MyMems. Like Wright's other titles, it sounds extremely ambitious, giving playe…",
-      "url": "https://www.theverge.com/games/1036140/will-wright-mymems-ai-game-interview",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-18T14:03:07Z"
-    },
-    {
-      "title": "Nvidia isn’t selling any more AI chips to China",
-      "description": "Nvidia has stopped sending its advanced AI chips to China, despite the approval it received from the White House to do so in December last year. The announcement was made by interim Nvidia CEO Colette Kress during an earnings call on Tuesday, marking a notabl…",
-      "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-18T13:01:05Z"
-    },
-    {
-      "title": "Suno now lets you make AI videos for your AI music",
-      "description": "Suno has introduced image and video generation in its latest effort to expand beyond being an AI music platform. The new feature, called \"Visuals,\" allows users to turn Suno songs into AI-generated video clips that automatically lipsync to lyrics, or make ima…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-18T11:16:53Z"
-    },
-    {
       "title": "OpenAI unveils GPT-6.2 Astra, claims edge over Anthropic’s Fable model",
       "description": "OpenAI launches GPT-6.2 Astra for complex professional tasks, claiming better performance than Anthropic’s Fable model while addressing AI safety concerns.",
       "url": "https://www.bloomberg.com/news/articles/2026-11-17/openai-unveils-new-astra-ai-model-after-scrapping-prior-release",
@@ -1950,24 +2004,6 @@
       "publishedAt": "2026-11-18T01:58:10Z"
     },
     {
-      "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-      "description": "Instagram is filled with people posting deepfaked content - including, as of late, from one of Meta's most prominent executives. Earlier in November, Alexandr Wang, Meta's chief AI officer, shared a short clip to promote Muse, the company's consumer AI agent.…",
-      "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Mia Sato",
-      "publishedAt": "2026-11-17T21:00:55Z"
-    },
-    {
-      "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
-      "description": "Google is rebranding its Spark AI agent as \"Tasks\" and making it free to use. The feature, which is powered by Google's new Gemini 4 Hydrogen AI model, can do things like create meal plans, manage your calendar, and dig through your emails to find recurring e…",
-      "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-17T18:58:54Z"
-    },
-    {
       "title": "To beat China on AI, Washington must first earn Americans' trust",
       "description": "Trump has positioned America to lead the AI race against China, but earning public trust through commonsense AI guardrails is the key to winning.",
       "url": "https://www.foxnews.com/opinion/beat-china-ai-washington-must-first-earn-americans-trust",
@@ -1984,33 +2020,6 @@
       "domain": "apnews.com",
       "author": "SETH BORENSTEIN and JENNIFER McDERMOTT - Associated Press",
       "publishedAt": "2026-11-17T02:29:00Z"
-    },
-    {
-      "title": "OpenAI child safety tools target AI-generated abuse",
-      "description": "OpenAI's new classifier flags 48% fewer images for review while detecting similar levels of CSAM, and ChatGPT now suspends users for 24 hours.",
-      "url": "https://www.foxnews.com/tech/openai-child-safety-tools-target-ai-generated-abuse",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-16T17:00:49Z"
-    },
-    {
-      "title": "AI bubble will likely burst and cause a recession by 2028 election, Wall Street’s former top cop says",
-      "description": "The artificial intelligence boom is a bubble that will likely burst and cause a recession prior to the 2028 presidential election, Gary Gensler, the former top cop on Wall Street, told CNN.",
-      "url": "https://www.cnn.com/2026/11/16/economy/ai-bubble-anthropic-ipo-recession",
-      "outlet": "CNN",
-      "domain": "cnn.com",
-      "author": "Matt Egan",
-      "publishedAt": "2026-11-16T10:00:15Z"
-    },
-    {
-      "title": "How America can win the AI race without burning voters",
-      "description": "The AI industry faces a reckoning as voters backed 46 of 47 ballot measures limiting data center development over energy costs and water supply.",
-      "url": "https://www.foxnews.com/opinion/how-america-can-win-ai-race-without-burning-voters",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-16T09:50:24Z"
     }
   ]
 }

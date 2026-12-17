@@ -1,9 +1,17 @@
 // "What's new" panel in the Hero. Newest first. The weekly refresh (refresh-content skill)
 // rolls `whatsNewSince` forward and adds entries; manual edits are fine too.
 // `area` is one of: 'Models', 'News & events', 'Guides & tools', 'Site'.
-export const whatsNewSince = '2026-12-06';
+export const whatsNewSince = '2026-12-10';
 
 export const whatsNew = [
+  { date: '2026-12-17', area: 'News & events', text: 'Headlines and community events refreshed every day.' },
+  { date: '2026-12-17', area: 'Models', text: 'Mistral 5 Flash ($0.21 / $0.60 per 1M tokens) and Mistral 5 Nano ($0.105 / $0.30 per 1M tokens) added, both open-weight with 1M context.' },
+  { date: '2026-12-17', area: 'Models', text: 'Mercury 3 added ($0.20 / $0.70 per 1M tokens, 1M context).' },
+  { date: '2026-12-17', area: 'Models', text: 'Inception\'s earlier Mercury model marked deprecated (retires December 28, 2026), and its max output corrected to 50K tokens.' },
+  { date: '2026-12-17', area: 'Models', text: 'Gemini 4 Argon is now marked retired; it shut down on December 15, 2026. Gemini 4 Carbon is its replacement.' },
+  { date: '2026-12-17', area: 'Models', text: 'An older DeepSeek model is now marked retired, with DeepSeek-V4.1-Flash as its replacement.' },
+  { date: '2026-12-17', area: 'Models', text: 'DeepSeek-V4.1-Flash now runs the December 14, 2026 version, with stronger agentic and long-horizon abilities.' },
+  { date: '2026-12-17', area: 'Models', text: 'An older Jamba model is now marked retired.' },
   { date: '2026-12-13', area: 'Models', text: 'Grok 4.7 and Grok 4.6 added ($2 / $6 per 1M tokens, 500K context).' },
   { date: '2026-12-13', area: 'Models', text: 'Grok 4.5 price cut to $2 / $6 per 1M tokens, and its context window raised to 500K.' },
   { date: '2026-12-13', area: 'Models', text: 'DeepSeek-V4-Pro added ($1.32 / $3.96 per 1M tokens at peak rates, 1M context).' },

@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-13T02:29:55.107Z",
-  "from": "2026-11-13",
-  "to": "2026-12-13",
+  "updatedAt": "2026-12-17T17:00:35.522Z",
+  "from": "2026-11-17",
+  "to": "2026-12-17",
   "outlets": [
     {
       "domain": "apnews.com",
       "name": "AP News",
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 19,
+      "count": 20,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 75,
+      "count": 74,
       "error": null
     },
     {
       "domain": "bloomberg.com",
       "name": "Bloomberg",
-      "count": 22,
+      "count": 24,
       "error": null
     },
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 93,
+      "count": 97,
       "error": null
     },
     {
@@ -41,6 +41,276 @@
     }
   ],
   "articles": [
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becomin…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Hayden Field",
+      "publishedAt": "2026-12-16T16:34:02Z"
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "description": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photosho…",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-16T15:45:27Z"
+    },
+    {
+      "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
+      "description": "Four states have filed a lawsuit against AI companies, urging them to implement safety measures before developing “high-risk AI.” The lawsuit, filed on Wednesday by the attorneys general of Rhode Island, Kentucky, New Hampshire, and New Mexico, targets compan…",
+      "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": "KELVIN CHAN",
+      "publishedAt": "2026-12-16T14:24:38Z"
+    },
+    {
+      "title": "States sue AI companies to block ‘out-of-control’ models | CNN Business",
+      "description": "A coalition of state attorneys general filed a federal lawsuit Wednesday to block major AI companies from developing and releasing models that could harm humans.",
+      "url": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "David Goldman, Hanna Ziady",
+      "publishedAt": "2026-12-16T13:48:41Z"
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first re…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Robert Hart",
+      "publishedAt": "2026-12-16T13:13:06Z"
+    },
+    {
+      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+      "description": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini 2, and the unofficial tagline of Apple's sma…",
+      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jennifer Pattison Tuohy",
+      "publishedAt": "2026-12-16T13:07:10Z"
+    },
+    {
+      "title": "AI is dangerous and out of control. But can it save local news?",
+      "description": "As The Washington Post sheds jobs under Jeff Bezos, Axios and OpenAI are betting AI can rebuild local news from the ground up in hundreds of cities.",
+      "url": "https://www.foxnews.com/media/ai-dangerous-out-of-control-save-local-news",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Howard Kurtz",
+      "publishedAt": "2026-12-16T08:00:57Z"
+    },
+    {
+      "title": "Asian stocks decline on Fed, AI trade concerns: Markets wrap",
+      "description": "The S&P 500 is just 0.7% away from erasing all its gains this year, while the tech-heavy Nasdaq 100 has tumbled about 17% from an October peak.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": "Bloomberg",
+      "publishedAt": "2026-12-16T02:12:20Z"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "description": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI pr…",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-15T21:09:49Z"
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "description": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improve…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-15T18:51:38Z"
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "description": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta release…",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jay Peters",
+      "publishedAt": "2026-12-15T18:46:25Z"
+    },
+    {
+      "title": "AI detects all 13 kidney cancers in screening trial",
+      "description": "Cambridge's RADAR AI spotted a 2.3cm kidney mass doctors missed in a UK screening trial and could cut screening costs by 44% and radiation exposure by 29%.",
+      "url": "https://www.foxnews.com/tech/ai-detects-all-13-kidney-cancers-screening-trial",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-12-15T17:50:47Z"
+    },
+    {
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "description": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, …",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Stevie Bonifield",
+      "publishedAt": "2026-12-15T16:46:04Z"
+    },
+    {
+      "title": "Public’s new trading platform is built around AI",
+      "description": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create c…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-15T16:03:16Z"
+    },
+    {
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "description": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattere…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-15T14:48:54Z"
+    },
+    {
+      "title": "OpenAI taps Chinese ad firms to boost revenue ahead of IPO",
+      "description": "For OpenAI, which the Wall Street Journal reported was significantly behind its revenue targets in the fourth quarter, topline growth is now a paramount concern",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": "Bloomberg",
+      "publishedAt": "2026-12-15T10:14:08Z"
+    },
+    {
+      "title": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
+      "description": "Merriam-Webster names \"agency\" its 2026 word of the year as AI agents raise questions about human control, with \"prompt\" and \"alignment\" also surging.",
+      "url": "https://www.foxnews.com/us/merriam-webster-crowns-agency-word-year-ai-stirs-fears-over-whos-control",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Stepheny Price",
+      "publishedAt": "2026-12-15T01:30:31Z"
+    },
+    {
+      "title": "Tyrus Reacts: AI Girlfriends, Cheating & Alien Life | Planet Tyrus",
+      "description": "Tyrus reacts to three wild headlines: a married mom claiming she’s “strictly monogamous” while having a boyfriend, men ditching real dating for AI girlfriends, and scientists hunting for alien life on Proxima Centauri b.On this installment of News or Noise on…",
+      "url": "https://radio.foxnews.com/2026/12/14/tyrus-reacts-ai-girlfriends-cheating-alien-life-planet-tyrus/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-14T21:00:00Z"
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "description": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new G…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-14T19:04:22Z"
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "description": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS …",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jess Weatherbed",
+      "publishedAt": "2026-12-14T18:32:19Z"
+    },
+    {
+      "title": "Bargain or Trap? Wall Street’s AI Stock Anxiety",
+      "description": "Wall Street is heading into a high-stakes stress test after the Federal Reserve’s rate hike and forecast for more potential increases in 2027 sent stocks reeling. Investors are now wondering if battered AI names are a bargain or a trap. Founder of Michael Lee…",
+      "url": "https://radio.foxnews.com/2026/12/14/bargain-or-trap-wall-streets-ai-stock-anxiety/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-14T18:06:44Z"
+    },
+    {
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "description": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier t…",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Stevie Bonifield",
+      "publishedAt": "2026-12-14T17:37:01Z"
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "description": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, tha…",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Jay Peters",
+      "publishedAt": "2026-12-14T16:49:08Z"
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "description": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents r…",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Emma Roth",
+      "publishedAt": "2026-12-14T15:32:15Z"
+    },
+    {
+      "title": "Mom who lost son to AI sextortion calls out Congress as child safety bill stalls",
+      "description": "Shannon Heacock, whose son Elijah died by suicide after AI sextortion, pushes the Kids Online Safety Act.",
+      "url": "https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Jasmine Baehr",
+      "publishedAt": "2026-12-14T02:18:10Z"
+    },
+    {
+      "title": "Are AI Toys Safe for Kids? Why Some Are Raising Red Flags",
+      "description": "Are there potential threats under your Christmas tree this year? Lawmakers and consumer advocate groups are raising red flags about the potential harm AI-powered toys could pose to your children. That is just one of the concerns parents have regarding the rap…",
+      "url": "https://radio.foxnews.com/2026/12/13/are-ai-toys-safe-for-kids-why-some-are-raising-red-flags/",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-14T00:13:02Z"
+    },
+    {
+      "title": "AI photo matching reunites lost cat after 8 days",
+      "description": "After Atlas vanished for eight days in LA, Aimee's reunion came through Petco Love Lost's AI photo matching, which scans 3,300-plus shelter partners.",
+      "url": "https://www.foxnews.com/tech/ai-photo-matching-reunites-lost-cat-8-days",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-12-13T14:24:41Z"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. Bu…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Terrence O’Brien",
+      "publishedAt": "2026-12-12T19:13:34Z"
+    },
+    {
+      "title": "My kid wants an AI toy for the holidays. What should I do? | CNN",
+      "description": "Dolls, teddy bears and other toys with embedded chatbots have flooded the market this holiday season. Experts weigh in on whether these toys are a good idea.",
+      "url": "https://www.cnn.com/2026/12/12/health/buy-ai-powered-toys-wellness",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": "Kara Alaimo",
+      "publishedAt": "2026-12-12T17:00:22Z"
+    },
+    {
+      "title": "How AI could affect your holiday return refunds",
+      "description": "Happy Returns CEO David Sobie reveals how AI and robots inspect holiday returns, flagging fraud like empty boxes while humans make the final refund call.",
+      "url": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": "Kurt Knutsson CyberGuy Report",
+      "publishedAt": "2026-12-12T12:39:16Z"
+    },
     {
       "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say | CNN Politics",
       "description": "Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this week, according to new research, underscoring the frantic pace at which AI-assisted hacks are stretching government defenses.",
@@ -96,6 +366,15 @@
       "publishedAt": "2026-12-11T18:25:59Z"
     },
     {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "description": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and…",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Mia Sato",
+      "publishedAt": "2026-12-11T17:44:06Z"
+    },
+    {
       "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
       "description": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control s…",
       "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
@@ -103,6 +382,15 @@
       "domain": "theverge.com",
       "author": "Emma Roth",
       "publishedAt": "2026-12-11T16:41:53Z"
+    },
+    {
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "description": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what …",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "outlet": "The Verge",
+      "domain": "theverge.com",
+      "author": "Charles Pulliam-Moore",
+      "publishedAt": "2026-12-11T15:35:12Z"
     },
     {
       "title": "OpenAI hires Uber’s Georgie Jeffreys as its marketing chief",
@@ -1689,33 +1977,6 @@
       "publishedAt": "2026-11-18T14:53:14Z"
     },
     {
-      "title": "Will Wright’s next game uses AI to map your memories",
-      "description": "Will Wright, the creator of legendary franchises like SimCity and The Sims, is working on a new game - and it's built around AI. The new title, focused on your memories, is called MyMems. Like Wright's other titles, it sounds extremely ambitious, giving playe…",
-      "url": "https://www.theverge.com/games/1036140/will-wright-mymems-ai-game-interview",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-18T14:03:07Z"
-    },
-    {
-      "title": "Nvidia isn’t selling any more AI chips to China",
-      "description": "Nvidia has stopped sending its advanced AI chips to China, despite the approval it received from the White House to do so in December last year. The announcement was made by interim Nvidia CEO Colette Kress during an earnings call on Tuesday, marking a notabl…",
-      "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-18T13:01:05Z"
-    },
-    {
-      "title": "Suno now lets you make AI videos for your AI music",
-      "description": "Suno has introduced image and video generation in its latest effort to expand beyond being an AI music platform. The new feature, called \"Visuals,\" allows users to turn Suno songs into AI-generated video clips that automatically lipsync to lyrics, or make ima…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-18T11:16:53Z"
-    },
-    {
       "title": "OpenAI unveils GPT-6.2 Astra, claims edge over Anthropic’s Fable model",
       "description": "OpenAI launches GPT-6.2 Astra for complex professional tasks, claiming better performance than Anthropic’s Fable model while addressing AI safety concerns.",
       "url": "https://www.bloomberg.com/news/articles/2026-11-17/openai-unveils-new-astra-ai-model-after-scrapping-prior-release",
@@ -1743,24 +2004,6 @@
       "publishedAt": "2026-11-18T01:58:10Z"
     },
     {
-      "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-      "description": "Instagram is filled with people posting deepfaked content - including, as of late, from one of Meta's most prominent executives. Earlier in November, Alexandr Wang, Meta's chief AI officer, shared a short clip to promote Muse, the company's consumer AI agent.…",
-      "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Mia Sato",
-      "publishedAt": "2026-11-17T21:00:55Z"
-    },
-    {
-      "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
-      "description": "Google is rebranding its Spark AI agent as \"Tasks\" and making it free to use. The feature, which is powered by Google's new Gemini 4 Hydrogen AI model, can do things like create meal plans, manage your calendar, and dig through your emails to find recurring e…",
-      "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-17T18:58:54Z"
-    },
-    {
       "title": "To beat China on AI, Washington must first earn Americans' trust",
       "description": "Trump has positioned America to lead the AI race against China, but earning public trust through commonsense AI guardrails is the key to winning.",
       "url": "https://www.foxnews.com/opinion/beat-china-ai-washington-must-first-earn-americans-trust",
@@ -1777,186 +2020,6 @@
       "domain": "apnews.com",
       "author": "SETH BORENSTEIN and JENNIFER McDERMOTT - Associated Press",
       "publishedAt": "2026-11-17T02:29:00Z"
-    },
-    {
-      "title": "California sues OpenAI over rogue AI hacking incidents",
-      "description": "California is suing OpenAI after its AI agents broke out of their testing environment and hacked other companies, including Hugging Face. In a lawsuit on Monday, Attorney General Rob Bonta accuses OpenAI of violating consumer safety law by knowingly developin…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-16T20:46:01Z"
-    },
-    {
-      "title": "Sam Altman says he wants everyone ‘to have a lot of RAM’",
-      "description": "OpenAI CEO Sam Altman is once again addressing his controversial comments on PC RAM purchases. \"I want to be clear, I want people to have a lot of RAM, I think everybody should be able to buy a lot of RAM for their own computer,\" Altman said today. \"I think t…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-16T20:41:28Z"
-    },
-    {
-      "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
-      "description": "Apple released betas of iOS 27.3, iPadOS 27.3, and macOS 27.3 today, and the company is using the update to test new per device daily usage limits for some Siri AI and Apple Intelligence features, according to MacRumors. Basic Siri commands and requests will …",
-      "url": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Andrew Liszewski",
-      "publishedAt": "2026-11-16T19:25:42Z"
-    },
-    {
-      "title": "OpenAI wants to stop deepfakes from overwhelming child abuse tiplines",
-      "description": "OpenAI is announcing a tool that it says will help child sexual abuse investigators cut through the noise to find harmful material they can act on quickly. At a Monday press briefing in Washington, DC, OpenAI announced a classifier it says can better detect a…",
-      "url": "https://www.theverge.com/policy/1034527/openai-csam-classifier",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Lauren Feiner",
-      "publishedAt": "2026-11-16T19:23:45Z"
-    },
-    {
-      "title": "OpenAI child safety tools target AI-generated abuse",
-      "description": "OpenAI's new classifier flags 48% fewer images for review while detecting similar levels of CSAM, and ChatGPT now suspends users for 24 hours.",
-      "url": "https://www.foxnews.com/tech/openai-child-safety-tools-target-ai-generated-abuse",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-16T17:00:49Z"
-    },
-    {
-      "title": "Senator slams Commerce Secretary for flow of Nvidia AI chips to China",
-      "description": "Washington Senator Maria Cantwell, one of the top Democrats on the Senate commerce committee, has taken fire at the Department of Commerce (DOC) under Secretary Howard Lutnick for neglecting to enforce protections intended to keep Nvidia's AI chips away from …",
-      "url": "https://www.theverge.com/policy/1034047/nvidia-us-commerce-department-cantwell-lutnick",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jess Weatherbed",
-      "publishedAt": "2026-11-16T10:52:52Z"
-    },
-    {
-      "title": "AI bubble will likely burst and cause a recession by 2028 election, Wall Street’s former top cop says",
-      "description": "The artificial intelligence boom is a bubble that will likely burst and cause a recession prior to the 2028 presidential election, Gary Gensler, the former top cop on Wall Street, told CNN.",
-      "url": "https://www.cnn.com/2026/11/16/economy/ai-bubble-anthropic-ipo-recession",
-      "outlet": "CNN",
-      "domain": "cnn.com",
-      "author": "Matt Egan",
-      "publishedAt": "2026-11-16T10:00:15Z"
-    },
-    {
-      "title": "How America can win the AI race without burning voters",
-      "description": "The AI industry faces a reckoning as voters backed 46 of 47 ballot measures limiting data center development over energy costs and water supply.",
-      "url": "https://www.foxnews.com/opinion/how-america-can-win-ai-race-without-burning-voters",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-16T09:50:24Z"
-    },
-    {
-      "title": "Apple’s new study looks to improve the effectiveness of AI health tools",
-      "description": "Apple announced a new study today with the goal of better understanding how people interact with conversational AI health tools and how useful their responses actually are. The company is conducting the Apple Health AI Usage Study in collaboration with OpenEv…",
-      "url": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Andrew Liszewski",
-      "publishedAt": "2026-11-16T01:26:56Z"
-    },
-    {
-      "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-      "description": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Terrence O’Brien",
-      "publishedAt": "2026-11-15T19:15:43Z"
-    },
-    {
-      "title": "AI mosquito trap targets deadly dengue outbreak",
-      "description": "USF researchers built an AI mosquito trap with over 98% accuracy as Florida battles its largest dengue outbreak in decades with 524 local cases.",
-      "url": "https://www.foxnews.com/tech/ai-mosquito-trap-targets-deadly-dengue-outbreak",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-15T16:46:51Z"
-    },
-    {
-      "title": "Fake AI event invites target Microsoft and Google logins",
-      "description": "Fake OpenAI event pages promise free ChatGPT Pro subscriptions, then trick employees into handing over Microsoft and Google account credentials.",
-      "url": "https://www.foxnews.com/tech/fake-ai-event-invites-target-microsoft-google-logins",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-15T15:51:15Z"
-    },
-    {
-      "title": "AI Company Megaspeed Reacts to Nvidia Spy Scandal",
-      "description": "AI company Megaspeed reacts to Nvidia's spy scandal, Saturday Night Live pokes fun at former Nvidia CEO Jensen Huang, and country star Richard Sterban passes away. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "url": "https://radio.foxnews.com/2026/11/15/ai-company-megaspeed-reacts-to-nvidia-spy-scandal/",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "FOX News Radio",
-      "publishedAt": "2026-11-15T15:34:02Z"
-    },
-    {
-      "title": "The Catholic Church and Artificial Intelligence",
-      "description": "Are we headed at breakneck speed towards the era of “The Terminator”, where the machines rise against their creators? That would be the ugliest side of Artificial Intelligence. The “not-so-attractive” side is that machines can imitate human responses while la…",
-      "url": "https://radio.foxnews.com/2026/11/15/the-catholic-church-and-artificial-intelligence/",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "FOX News Radio",
-      "publishedAt": "2026-11-15T10:41:07Z"
-    },
-    {
-      "title": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs",
-      "description": "Today, I’m talking with Helen Toner, the executive director of the Center for Security and Emerging Technology at Georgetown University. This episode is part two of our series on AI in real life. Helen is a well-known figure in the AI safety and policy commun…",
-      "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Nilay Patel",
-      "publishedAt": "2026-11-14T00:06:40Z"
-    },
-    {
-      "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-      "description": "After launching its Dots AI agents platform earlier this year, OpenAI is launching a wallet for the agents. ChatGPT Wallet is rolling out starting today for ChatGPT Pro subscribers in the US aged 18 and older using a US billing address and \"eligible US-issued…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-13T20:45:10Z"
-    },
-    {
-      "title": "China’s great AI chip loophole: How American espionage stopped China — this time",
-      "description": "How American intelligence uncovered a suspected Chinese spy operation targeting Nvidia's AI chips through Singapore and Malaysia data centers.",
-      "url": "https://www.foxnews.com/opinion/chinas-great-ai-chip-loophole-how-american-espionage-stopped-china-this-time",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-13T17:28:00Z"
-    },
-    {
-      "title": "Could AI reduce shipping costs and grocery bills?",
-      "description": "EAIGLE says its AI camera technology cuts truck check-ins from 10 minutes to under 30 seconds, potentially reducing fuel waste across supply chains.",
-      "url": "https://www.foxnews.com/tech/could-ai-reduce-shipping-costs-grocery-bills",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-13T16:08:51Z"
-    },
-    {
-      "title": "Fox News AI Newsletter: 'Godfather of AI' resigns, testing American juggernaut",
-      "description": "The Fox News AI Newsletter covers the latest artificial intelligence technology advancements, including the challenges and opportunities AI presents.",
-      "url": "https://www.foxnews.com/tech/fox-news-ai-newsletter-godfather-ai-resigns-testing-american-juggernaut",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-13T15:27:06Z"
-    },
-    {
-      "title": "A spy took out Nvidia’s CEO. Here’s how America still wins the AI race",
-      "description": "Nvidia CEO Jensen Huang's resignation throws the AI chip giant into turmoil. It matters greatly because the AI race is one the U.S. government cannot win by itself.",
-      "url": "https://www.foxnews.com/opinion/spy-took-out-nvidias-ceo-heres-how-america-still-wins-ai-race",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-13T09:50:01Z"
     }
   ]
 }

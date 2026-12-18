@@ -7,6 +7,12 @@ import { LIFECYCLE_LABELS, deprecationNotices, fmtDate, replacementFor } from '.
 const news: NewsData = newsJson;
 const PAGE = 24;
 const NOTICES = deprecationNotices();
+const TOP_DEPRECATIONS = 5;
+// Collapsed view: the soonest deprecations plus anything retired in the last 14 days.
+const COLLAPSED = [
+  ...NOTICES.filter((n) => n.status === 'deprecated').slice(0, TOP_DEPRECATIONS),
+  ...NOTICES.filter((n) => n.status === 'retired' && n.recent),
+];
 
 const fmtDay = (iso: string) =>
   new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -14,6 +20,7 @@ const fmtDay = (iso: string) =>
 export default function AiNewsSection() {
   const [outlet, setOutlet] = useState('all');
   const [shown, setShown] = useState(PAGE);
+  const [allNotices, setAllNotices] = useState(false);
 
   const articles = useMemo(
     () => (outlet === 'all' ? news.articles : news.articles.filter((a) => a.domain === outlet)),
@@ -63,16 +70,16 @@ export default function AiNewsSection() {
         <aside className="news-deprecations" aria-labelledby="news-deprecations-title">
           <h3 id="news-deprecations-title">Model deprecation notices</h3>
           <ul>
-            {NOTICES.map((m) => {
+            {(allNotices ? NOTICES : COLLAPSED).map(({ model: m, status }) => {
               const lc = m.lifecycle!;
               const repl = replacementFor(m);
               return (
                 <li key={m.id}>
-                  <span className={`dep-status dep-${lc.status}`}>{LIFECYCLE_LABELS[lc.status]}</span>
+                  <span className={`dep-status dep-${status}`}>{LIFECYCLE_LABELS[status]}</span>
                   <span className="dep-name">{m.name}</span>
                   <span className="dep-meta">
                     {m.provider}
-                    {lc.retiresOn && ` · ${lc.status === 'retired' ? 'retired' : 'retires'} ${fmtDate(lc.retiresOn)}`}
+                    {lc.retiresOn && ` · ${status === 'retired' ? 'retired' : 'retires'} ${fmtDate(lc.retiresOn)}`}
                     {repl && ` · use ${repl.name}`}
                   </span>
                   <a href={lc.source} target="_blank" rel="noopener noreferrer">Notice</a>
@@ -80,6 +87,11 @@ export default function AiNewsSection() {
               );
             })}
           </ul>
+          {NOTICES.length > COLLAPSED.length && (
+            <button className="news-more" aria-expanded={allNotices} onClick={() => setAllNotices((v) => !v)}>
+              {allNotices ? 'Show fewer' : `Show all (${NOTICES.length - COLLAPSED.length} more)`}
+            </button>
+          )}
           <p className="news-summary-note">From each provider's official deprecation page, checked weekly.</p>
         </aside>
       )}

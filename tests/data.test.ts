@@ -42,15 +42,29 @@ describe('markdown export', () => {
 });
 
 describe('deprecationNotices', () => {
-  it('lists deprecated models first, then recently retired ones, and skips old retirements', async () => {
+  it('lists deprecated models first, then retired ones, newest retirement first', async () => {
     const { deprecationNotices } = await import('../src/utils/modelLifecycle');
-    const all = deprecationNotices('2026-12-17', 45);
-    const statuses = all.map((m) => m.lifecycle!.status);
+    const all = deprecationNotices('2026-12-17');
+    const statuses = all.map((n) => n.status);
     const firstRetired = statuses.indexOf('retired');
-    if (firstRetired >= 0) expect(statuses.slice(0, firstRetired).every((x) => x === 'deprecated')).toBe(true);
-    for (const m of all.filter((x) => x.lifecycle!.status === 'retired')) {
-      expect(m.lifecycle!.retiresOn! >= '2026-11-02').toBe(true);
-    }
-    expect(deprecationNotices('2026-12-17', 0).every((m) => m.lifecycle!.status !== 'retired' || m.lifecycle!.retiresOn === '2026-12-17')).toBe(true);
+    expect(firstRetired).toBeGreaterThan(0);
+    expect(statuses.slice(0, firstRetired).every((x) => x === 'deprecated')).toBe(true);
+    expect(statuses.slice(firstRetired).every((x) => x === 'retired')).toBe(true);
+    const dates = all.slice(firstRetired).map((n) => n.model.lifecycle!.retiresOn!);
+    expect(dates).toEqual([...dates].sort().reverse());
+  });
+
+  it('treats a deprecated model past its retirement date as retired, and flags recent retirements', async () => {
+    const { deprecationNotices } = await import('../src/utils/modelLifecycle');
+    const target = llmModels.find((m) => m.lifecycle?.status === 'deprecated' && m.lifecycle.retiresOn)!;
+    const day = target.lifecycle!.retiresOn!;
+    const before = deprecationNotices(new Date(Date.parse(`${day}T00:00:00Z`) - 86400000).toISOString().slice(0, 10)).find((n) => n.model.id === target.id);
+    expect(before?.status).toBe('deprecated');
+    const after = deprecationNotices(new Date(Date.parse(`${day}T00:00:00Z`) + 86400000).toISOString().slice(0, 10)).find((n) => n.model.id === target.id);
+    expect(after?.status).toBe('retired');
+    expect(after?.recent).toBe(true);
+    const old = deprecationNotices(new Date(Date.parse(`${day}T00:00:00Z`) + 30 * 86400000).toISOString().slice(0, 10)).find((n) => n.model.id === target.id);
+    expect(old?.status).toBe('retired');
+    expect(old?.recent).toBe(false);
   });
 });

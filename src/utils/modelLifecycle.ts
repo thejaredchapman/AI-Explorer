@@ -35,15 +35,33 @@ export function upcomingRetirements(today = new Date().toISOString().slice(0, 10
     .sort((a, b) => a.lifecycle!.retiresOn!.localeCompare(b.lifecycle!.retiresOn!));
 }
 
+export interface DeprecationNotice {
+  model: LlmModel;
+  /** Effective status: a deprecated model whose retirement date has passed counts as retired. */
+  status: 'deprecated' | 'retired';
+  /** Retired within the last `soonDays` days (or deprecated: always false). */
+  recent: boolean;
+}
+
 // Notices for the news section: deprecated models (soonest retirement first, undated last)
-// followed by models retired within the last `recentDays` days (most recent first).
-export function deprecationNotices(today = new Date().toISOString().slice(0, 10), recentDays = 45) {
-  const cutoff = new Date(new Date(`${today}T00:00:00Z`).getTime() - recentDays * 86400000).toISOString().slice(0, 10);
-  const deprecated = llmModels
-    .filter((m: LlmModel) => m.lifecycle?.status === 'deprecated')
-    .sort((a, b) => (a.lifecycle!.retiresOn ?? '9999').localeCompare(b.lifecycle!.retiresOn ?? '9999'));
-  const retired = llmModels
-    .filter((m: LlmModel) => m.lifecycle?.status === 'retired' && m.lifecycle.retiresOn && m.lifecycle.retiresOn >= cutoff && m.lifecycle.retiresOn <= today)
-    .sort((a, b) => b.lifecycle!.retiresOn!.localeCompare(a.lifecycle!.retiresOn!));
+// followed by models retired within the last `windowDays` days (most recent first).
+// A model still marked deprecated after its retirement date is shown as retired, so the list
+// stays right between weekly refreshes. `recent` marks retirements within `recentDays`.
+export function deprecationNotices(today = new Date().toISOString().slice(0, 10), windowDays = 45, recentDays = 14): DeprecationNotice[] {
+  const daysAgo = (n: number) => new Date(new Date(`${today}T00:00:00Z`).getTime() - n * 86400000).toISOString().slice(0, 10);
+  const windowCutoff = daysAgo(windowDays);
+  const recentCutoff = daysAgo(recentDays);
+  const deprecated: DeprecationNotice[] = [];
+  const retired: DeprecationNotice[] = [];
+  for (const m of llmModels as LlmModel[]) {
+    const lc = m.lifecycle;
+    if (!lc || (lc.status !== 'deprecated' && lc.status !== 'retired')) continue;
+    const date = lc.retiresOn;
+    const isRetired = lc.status === 'retired' || (!!date && date < today);
+    if (!isRetired) { deprecated.push({ model: m, status: 'deprecated', recent: false }); continue; }
+    if (date && date >= windowCutoff && date <= today) retired.push({ model: m, status: 'retired', recent: date >= recentCutoff });
+  }
+  deprecated.sort((a, b) => (a.model.lifecycle!.retiresOn ?? '9999').localeCompare(b.model.lifecycle!.retiresOn ?? '9999'));
+  retired.sort((a, b) => b.model.lifecycle!.retiresOn!.localeCompare(a.model.lifecycle!.retiresOn!));
   return [...deprecated, ...retired];
 }

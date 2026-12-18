@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:50:53.527Z",
+  "updatedAt": "2026-12-18T06:56:33.073Z",
   "from": "2026-11-18",
   "to": "2026-12-18",
   "outlets": [
@@ -41,17 +41,22 @@
     }
   ],
   "summary": {
-    "text": "The sources do not cover the past week relative to the provided date of December 18, 2026, as the most recent event dated is a lawsuit filed on a Wednesday in December 2026, without a specific day. However, the available reporting details a federal lawsuit filed by a coalition of state attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire against Anthropic, Google, Meta, OpenAI, and SpaceX to block the development of \"high-risk\" AI models, alleging they could enable cyberattacks, weapons of mass destruction, and attacks on critical infrastructure. The complaint seeks to bar developers from advancing these models until independent evaluators and safety guardrails are implemented. This legal action coincides with broader political tensions, including Senator Bernie Sanders declaring AI a national emergency and his September introduction of the Ban Artificial Superintelligence Act, alongside internal concerns at Anthropic where alignment lead Evan Hubinger stated he believes there is a 10% chance within the next decade that AI could kill all humans. While no major model launches are reported, the news highlights significant policy and controversy developments, including Trump’s stance at the G20 Summit in Florida and previous New Mexico court orders requiring Meta to pay $25 billion and $567 million for privacy and youth mental health violations.",
-    "generatedAt": "2026-12-18T06:50:53.527Z",
+    "text": "In recent weeks, AI doomsday fears have gone mainstream, moving beyond Silicon Valley as concerns about existential threats gain wider public traction. Anthropic CEO Dario Amodei announced a delay of at least six weeks for the training of the company’s latest AI model to improve security and model alignment, a decision he framed as holding the company to a higher safety standard rather than responding to a specific incident. Simultaneously, OpenAI leaders are pushing for the creation of a new federal agency to regulate AI, arguing that technology should advance only as fast as people can control it. While OpenAI CEO Sam Altman presented these ideas to G20 attendees, President Donald Trump has expressed skepticism regarding international \"guardrails\" and maintains a libertarian stance, viewing AI development as a net economic boon despite growing political backlash against data centers.",
+    "generatedAt": "2026-12-18T06:56:33.073Z",
     "sources": [
       {
-        "title": "States sue AI companies to block ‘out-of-control’ models",
-        "url": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies",
-        "outlet": "CNN"
+        "title": "Artificial Intelligence: From Productivity Boost to Existential Threat | AP News",
+        "url": "https://apnews.com/article/ai-2026-doomsday-fears-83d3c16834d60f9d62fd783e3de51697",
+        "outlet": "AP News"
       },
       {
-        "title": "Here's what people are saying about AI doomsday fears | AP News",
-        "url": "https://apnews.com/article/ai-2026-doomsday-fears-b0122bbc8aa65b64e3fbc7ad099320c5",
+        "title": "Anthropic delays AI model over safety concerns | AP News",
+        "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+        "outlet": "AP News"
+      },
+      {
+        "title": "OpenAI leaders push for new US agency to regulate AI | AP News",
+        "url": "https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a",
         "outlet": "AP News"
       }
     ]

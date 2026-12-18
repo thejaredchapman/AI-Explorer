@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:56:33.073Z",
+  "updatedAt": "2026-12-18T07:14:47.680Z",
   "from": "2026-11-18",
   "to": "2026-12-18",
   "outlets": [
@@ -41,23 +41,53 @@
     }
   ],
   "summary": {
-    "text": "In recent weeks, AI doomsday fears have gone mainstream, moving beyond Silicon Valley as concerns about existential threats gain wider public traction. Anthropic CEO Dario Amodei announced a delay of at least six weeks for the training of the company’s latest AI model to improve security and model alignment, a decision he framed as holding the company to a higher safety standard rather than responding to a specific incident. Simultaneously, OpenAI leaders are pushing for the creation of a new federal agency to regulate AI, arguing that technology should advance only as fast as people can control it. While OpenAI CEO Sam Altman presented these ideas to G20 attendees, President Donald Trump has expressed skepticism regarding international \"guardrails\" and maintains a libertarian stance, viewing AI development as a net economic boon despite growing political backlash against data centers.",
-    "generatedAt": "2026-12-18T06:56:33.073Z",
+    "text": "In 2026, state-level action and industry proposals have driven AI safety and regulation amid federal hesitancy. Four states filed a federal lawsuit in Rhode Island naming OpenAI, Meta, Anthropic, Google, SpaceX, DeepSeek, Alibaba, Moonshot, and Z.ai, seeking a preliminary injunction to halt the development of “high-risk” AI models. The complaint demands that companies submit to independent third-party assessors, report safety incidents and “near misses,” and dedicate at least 10% of their computing power to safety research. Simultaneously, OpenAI leaders proposed the creation of a new federal agency to regulate AI, arguing that “AI should advance only as fast as people can control it.” This agency would be tasked with establishing capability limits, inspecting development, and preventing further progress if safety standards are not met. At the international level, President Donald Trump indicated at the G20 summit that the U.S. would discuss “guardrails” for AI with China, though he remains skeptical of strict regulation and has characterized AI development as a net economic boon.\n\nSeveral new AI models, products, and initiatives were recently announced. OpenAI released GPT-6.3 Astra, a model designed to assist with coding, visual design, and professional work tasks across fields like law and finance, which is being rolled out to ChatGPT, Codex, and the OpenAI API. Google launched a new Gemini AI agent intended to perform everyday tasks such as calling repair shops or booking appointments. In the open-weight sector, Moonshot AI’s Kimi K3.1 Pro was found by the AI Security Institute to match the cybersecurity capabilities of Anthropic’s restricted Claude Mythos 5 on specific benchmarks. Additionally, Nvidia, Microsoft, OpenAI, and Notion formed a consortium to improve data exchange between different AI agents, while JPMorgan established a new AI Market Lab to develop foundation models for predicting financial market price moves.\n\nAI-driven dealmaking is pushing Wall Street toward a record $5 trillion year in 2026, fueled by megamergers such as Marvell Technology and Lumentum Holdings, and Dominion Energy and NextEra Energy, alongside major investments in OpenAI and Anthropic. This financing frenzy is upending a 20-year stock-market squeeze and ushering in a new era of volatility, with companies like SpaceX using innovative special purpose vehicles to raise hundreds of billions of dollars for AI infrastructure. While leaders at Anthropic and OpenAI call for pacing the frontier of AI model development, a new class of startups is advancing in defense, robotics, and infrastructure, and the U.S. government is shifting policy to share top-secret CIA intelligence on Chinese espionage with major AI firms including OpenAI, Anthropic, Google, Meta, and xAI, as four states simultaneously sue major tech companies over high-risk AI models.",
+    "generatedAt": "2026-12-18T07:14:47.680Z",
     "sources": [
       {
-        "title": "Artificial Intelligence: From Productivity Boost to Existential Threat | AP News",
-        "url": "https://apnews.com/article/ai-2026-doomsday-fears-83d3c16834d60f9d62fd783e3de51697",
-        "outlet": "AP News"
-      },
-      {
-        "title": "Anthropic delays AI model over safety concerns | AP News",
-        "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+        "title": "States seek additional safety measures in lawsuit targeting AI companies | AP News",
+        "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
         "outlet": "AP News"
       },
       {
         "title": "OpenAI leaders push for new US agency to regulate AI | AP News",
         "url": "https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a",
         "outlet": "AP News"
+      },
+      {
+        "title": "2026 was the year more people stood up to Big Tech - AP News",
+        "url": "https://apnews.com/article/ai-resistance-flock-google-anthropic-openai-protests-afeaa0aba31d88940219a94a9e8cd707",
+        "outlet": "AP News"
+      },
+      {
+        "title": "OpenAI Releases GPT-6.3 Astra After Backlash - Gizmodo",
+        "url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
+        "outlet": "Gizmodo"
+      },
+      {
+        "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg.com",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+        "outlet": "Bloomberg"
+      },
+      {
+        "title": "Chinese AI Model Matches Anthropic's Restricted Mythos in Tests - Gizmodo",
+        "url": "https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813",
+        "outlet": "Gizmodo"
+      },
+      {
+        "title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+        "outlet": "Bloomberg"
+      },
+      {
+        "title": "Why Big Tech’s AI Funding Spree Is Putting Markets Under Pressure",
+        "url": "https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure",
+        "outlet": "Bloomberg"
+      },
+      {
+        "title": "SpaceX, Anthropic Use Innovative Financing to Raise Billions for AI Projects - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-23/tech-companies-are-getting-more-creative-to-raise-billions",
+        "outlet": "Bloomberg"
       }
     ]
   },

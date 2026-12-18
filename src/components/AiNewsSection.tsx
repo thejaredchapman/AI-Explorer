@@ -2,9 +2,11 @@ import { useMemo, useState } from 'react';
 import { motion } from 'framer-motion';
 import newsJson from '../data/aiNews.json';
 import type { NewsData } from '../types';
+import { LIFECYCLE_LABELS, deprecationNotices, fmtDate, replacementFor } from '../utils/modelLifecycle';
 
 const news: NewsData = newsJson;
 const PAGE = 24;
+const NOTICES = deprecationNotices();
 
 const fmtDay = (iso: string) =>
   new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
@@ -35,6 +37,52 @@ export default function AiNewsSection() {
           refreshed every two days. Each headline links to the original story.
         </p>
       </motion.div>
+
+      {news.summary?.text && (
+        <aside className="news-summary" aria-labelledby="news-summary-title">
+          <h3 id="news-summary-title">This week in AI</h3>
+          {news.summary.text.split(/\n+/).map((para, i) => <p key={i}>{para}</p>)}
+          {news.summary.sources.length > 0 && (
+            <p className="news-summary-sources">
+              Sources:{' '}
+              {news.summary.sources.map((src, i) => (
+                <span key={src.url}>
+                  {i > 0 && ' · '}
+                  <a href={src.url} target="_blank" rel="noopener noreferrer">{src.outlet}</a>
+                </span>
+              ))}
+            </p>
+          )}
+          <p className="news-summary-note">
+            Summary written by Tavily from recent coverage on {fmtDay(news.summary.generatedAt)}. Check the linked stories for details.
+          </p>
+        </aside>
+      )}
+
+      {NOTICES.length > 0 && (
+        <aside className="news-deprecations" aria-labelledby="news-deprecations-title">
+          <h3 id="news-deprecations-title">Model deprecation notices</h3>
+          <ul>
+            {NOTICES.map((m) => {
+              const lc = m.lifecycle!;
+              const repl = replacementFor(m);
+              return (
+                <li key={m.id}>
+                  <span className={`dep-status dep-${lc.status}`}>{LIFECYCLE_LABELS[lc.status]}</span>
+                  <span className="dep-name">{m.name}</span>
+                  <span className="dep-meta">
+                    {m.provider}
+                    {lc.retiresOn && ` · ${lc.status === 'retired' ? 'retired' : 'retires'} ${fmtDate(lc.retiresOn)}`}
+                    {repl && ` · use ${repl.name}`}
+                  </span>
+                  <a href={lc.source} target="_blank" rel="noopener noreferrer">Notice</a>
+                </li>
+              );
+            })}
+          </ul>
+          <p className="news-summary-note">From each provider's official deprecation page, checked weekly.</p>
+        </aside>
+      )}
 
       <div className="filter-bar" role="group" aria-label="Filter by outlet">
         <button className={`filter-chip ${outlet === 'all' ? 'active' : ''}`} aria-pressed={outlet === 'all'} onClick={() => pick('all')}>

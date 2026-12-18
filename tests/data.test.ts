@@ -40,3 +40,17 @@ describe('markdown export', () => {
     for (const m of llmModels) expect(md).toContain(`### ${m.name}`);
   });
 });
+
+describe('deprecationNotices', () => {
+  it('lists deprecated models first, then recently retired ones, and skips old retirements', async () => {
+    const { deprecationNotices } = await import('../src/utils/modelLifecycle');
+    const all = deprecationNotices('2026-12-17', 45);
+    const statuses = all.map((m) => m.lifecycle!.status);
+    const firstRetired = statuses.indexOf('retired');
+    if (firstRetired >= 0) expect(statuses.slice(0, firstRetired).every((x) => x === 'deprecated')).toBe(true);
+    for (const m of all.filter((x) => x.lifecycle!.status === 'retired')) {
+      expect(m.lifecycle!.retiresOn! >= '2026-11-02').toBe(true);
+    }
+    expect(deprecationNotices('2026-12-17', 0).every((m) => m.lifecycle!.status !== 'retired' || m.lifecycle!.retiresOn === '2026-12-17')).toBe(true);
+  });
+});

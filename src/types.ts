@@ -108,6 +108,8 @@ export interface NewsData {
   from: string | null;
   to: string | null;
   outlets: { domain: string; name: string; count: number; error: string | null }[];
+  /** Written by Tavily from the past week's coverage. Absent until the first run that returns one. */
+  summary?: { text: string; generatedAt: string; sources: { title: string; url: string; outlet: string }[] } | null;
   articles: {
     outlet: string;
     domain: string;

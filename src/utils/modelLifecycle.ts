@@ -34,3 +34,16 @@ export function upcomingRetirements(today = new Date().toISOString().slice(0, 10
     .filter((m: LlmModel) => m.lifecycle?.status === 'deprecated' && m.lifecycle.retiresOn && m.lifecycle.retiresOn >= today)
     .sort((a, b) => a.lifecycle!.retiresOn!.localeCompare(b.lifecycle!.retiresOn!));
 }
+
+// Notices for the news section: deprecated models (soonest retirement first, undated last)
+// followed by models retired within the last `recentDays` days (most recent first).
+export function deprecationNotices(today = new Date().toISOString().slice(0, 10), recentDays = 45) {
+  const cutoff = new Date(new Date(`${today}T00:00:00Z`).getTime() - recentDays * 86400000).toISOString().slice(0, 10);
+  const deprecated = llmModels
+    .filter((m: LlmModel) => m.lifecycle?.status === 'deprecated')
+    .sort((a, b) => (a.lifecycle!.retiresOn ?? '9999').localeCompare(b.lifecycle!.retiresOn ?? '9999'));
+  const retired = llmModels
+    .filter((m: LlmModel) => m.lifecycle?.status === 'retired' && m.lifecycle.retiresOn && m.lifecycle.retiresOn >= cutoff && m.lifecycle.retiresOn <= today)
+    .sort((a, b) => b.lifecycle!.retiresOn!.localeCompare(a.lifecycle!.retiresOn!));
+  return [...deprecated, ...retired];
+}

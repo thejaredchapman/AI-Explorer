@@ -117,7 +117,9 @@ describe('fetch scripts', () => {
     await fetchWith('scripts/fetch-ai-news.ts', `globalThis.fetch = async (url, init) => {
       if (url !== 'https://api.tavily.com/search' || init.headers.Authorization !== 'Bearer test') return new Response('{}', { status: 401 });
       const sent = JSON.parse(init.body);
-      if (sent.topic !== 'news' || sent.include_domains.length !== 1) return new Response('{}', { status: 400 });
+      if (sent.topic !== 'news') return new Response('{}', { status: 400 });
+      if (sent.include_answer) return new Response(JSON.stringify({ answer: 'Weekly AI summary text.', results: [{ title: 'Verge story', url: 'https://www.theverge.com/s', content: 'x' }] }));
+      if (sent.include_domains.length !== 1) return new Response('{}', { status: 400 });
       return new Response(JSON.stringify({ results: [
         { title: 'OpenAI ships a thing', url: 'https://x.test/a', content: 'snippet', published_date: new Date().toUTCString() },
         { title: 'Local bake sale', url: 'https://x.test/b', content: 'cake', published_date: new Date().toUTCString() },
@@ -130,6 +132,20 @@ describe('fetch scripts', () => {
     expect(news).not.toContain('no date');
     expect(news).toContain('Kept AI story from last week');
     expect(news).not.toContain('Expired AI story');
+    const parsed = JSON.parse(news);
+    expect(parsed.summary.text).toBe('Weekly AI summary text.');
+    expect(parsed.summary.sources).toEqual([{ title: 'Verge story', url: 'https://www.theverge.com/s', outlet: 'The Verge' }]);
+  });
+
+  it('keeps the previous summary when the summary request fails', async () => {
+    const file = join(dir, 'src/data/aiNews.json');
+    writeFileSync(file, JSON.stringify({ updatedAt: null, from: null, to: null, outlets: [], summary: { text: 'Old summary', generatedAt: '2026-01-01T00:00:00Z', sources: [] }, articles: [] }));
+    await fetchWith('scripts/fetch-ai-news.ts', `globalThis.fetch = async (url, init) => {
+      const sent = JSON.parse(init.body);
+      if (sent.include_answer) return new Response('{}', { status: 500 });
+      return new Response(JSON.stringify({ results: [{ title: 'OpenAI ships a thing', url: 'https://x.test/a', published_date: new Date().toUTCString() }] }));
+    };`);
+    expect(JSON.parse(read('src/data/aiNews.json')).summary.text).toBe('Old summary');
   });
 
   it('parses upcoming calendar events', async () => {

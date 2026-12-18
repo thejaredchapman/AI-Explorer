@@ -92,7 +92,40 @@ async function fetchOutlet({ domain, name }: (typeof OUTLETS)[number]): Promise<
   return out;
 }
 
-const results = await Promise.allSettled(OUTLETS.map(fetchOutlet));
+// One extra request asks Tavily for a written summary of the past week's coverage
+// (include_answer). Tavily writes it from the search results, so every claim traces
+// back to the listed sources. A failure keeps the previous summary.
+type Summary = { text: string; generatedAt: string; sources: { title: string; url: string; outlet: string }[] };
+async function fetchSummary(): Promise<Summary> {
+  const res = await fetch('https://api.tavily.com/search', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', 'User-Agent': 'ai-explorer-news/1.0' },
+    body: JSON.stringify({
+      query: 'Summarize the most important AI news stories of the past week: major model launches, company and policy news, and notable controversies.',
+      topic: 'news',
+      days: 7,
+      include_domains: OUTLETS.map((o) => o.domain),
+      max_results: PER_OUTLET,
+      search_depth: 'advanced',
+      include_answer: 'advanced',
+    }),
+  });
+  const body = await res.json().catch(() => ({}));
+  const text = typeof body.answer === 'string' ? body.answer.trim() : '';
+  if (!res.ok || !text) throw new Error(`summary: ${res.status} ${body?.detail?.error || 'no answer returned'}`.trim());
+  const sources: Summary['sources'] = [];
+  for (const r of (body.results ?? []) as TavilyResult[]) {
+    const o = OUTLETS.find((x) => r.url && new URL(r.url).hostname.replace(/^www\./, '').endsWith(x.domain));
+    if (r.title && r.url && isHttps(r.url) && o && sources.length < 6) sources.push({ title: clean(r.title), url: r.url, outlet: o.name });
+  }
+  return { text, generatedAt: now.toISOString(), sources };
+}
+
+const [results, summaryResult] = await Promise.all([
+  Promise.allSettled(OUTLETS.map(fetchOutlet)),
+  fetchSummary().then((v) => ({ ok: true as const, v }), (e: Error) => ({ ok: false as const, e })),
+]);
+if (!summaryResult.ok) console.error(`warning: ${summaryResult.e.message}`);
 const errors = results.filter((r) => r.status === 'rejected').map((r) => r.reason.message);
 errors.forEach((e) => console.error(`warning: ${e}`));
 
@@ -103,8 +136,11 @@ if (errors.length === OUTLETS.length) {
 
 // Stories already on file, kept while they are still inside the 30-day window.
 let previous: Article[] = [];
+let previousSummary: Summary | null = null;
 try {
-  previous = JSON.parse(await readFile(OUT_FILE, 'utf8')).articles ?? [];
+  const old = JSON.parse(await readFile(OUT_FILE, 'utf8'));
+  previous = old.articles ?? [];
+  previousSummary = old.summary ?? null;
 } catch { /* first run or unreadable file: start fresh */ }
 const known = new Set(OUTLETS.map((o) => o.domain));
 const kept = previous.filter((a) => known.has(a.domain) && new Date(a.publishedAt) >= cutoff);
@@ -133,6 +169,7 @@ const data = {
     count: articles.filter((a) => a.domain === o.domain).length,
     error: errors.find((e) => e.startsWith(`${o.name}:`)) ? 'unavailable' : null,
   })),
+  summary: summaryResult.ok ? summaryResult.v : previousSummary,
   articles,
 };
 

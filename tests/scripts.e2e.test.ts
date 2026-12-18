@@ -133,8 +133,24 @@ describe('fetch scripts', () => {
     expect(news).toContain('Kept AI story from last week');
     expect(news).not.toContain('Expired AI story');
     const parsed = JSON.parse(news);
+    // All three topic requests get the same fake answer, so duplicates collapse to one paragraph.
     expect(parsed.summary.text).toBe('Weekly AI summary text.');
     expect(parsed.summary.sources).toEqual([{ title: 'Verge story', url: 'https://www.theverge.com/s', outlet: 'The Verge' }]);
+  });
+
+  it('builds one paragraph per topic and skips a topic that fails', async () => {
+    const file = join(dir, 'src/data/aiNews.json');
+    writeFileSync(file, JSON.stringify({ updatedAt: null, from: null, to: null, outlets: [], articles: [] }));
+    await fetchWith('scripts/fetch-ai-news.ts', `globalThis.fetch = async (url, init) => {
+      const sent = JSON.parse(init.body);
+      if (!sent.include_answer) return new Response(JSON.stringify({ results: [] }));
+      if (sent.query.includes('regulation')) return new Response(JSON.stringify({ answer: 'Policy paragraph.', results: [{ title: 'P', url: 'https://apnews.com/p' }] }));
+      if (sent.query.includes('models')) return new Response(JSON.stringify({ answer: 'Products paragraph.', results: [{ title: 'M', url: 'https://www.theverge.com/m' }] }));
+      return new Response('{}', { status: 500 });
+    };`);
+    const { summary } = JSON.parse(read('src/data/aiNews.json'));
+    expect(summary.text).toBe('Policy paragraph.\n\nProducts paragraph.');
+    expect(summary.sources.map((x: { outlet: string }) => x.outlet)).toEqual(['AP News', 'The Verge']);
   });
 
   it('keeps the previous summary when the summary request fails', async () => {

@@ -93,20 +93,29 @@ async function fetchOutlet({ domain, name }: (typeof OUTLETS)[number]): Promise<
   return out;
 }
 
-// One extra request asks Tavily for a written summary of the last two weeks of coverage
-// (include_answer, last 14 days). Tavily writes it from the search results, so every claim traces
-// back to the listed sources. A failure keeps the previous summary.
+// Three extra requests ask Tavily for short written summaries of the last two weeks, one per
+// topic, each limited to the outlets that cover it best. Together they give one paragraph on
+// policy and safety, one on products and models, and one on business. Tavily writes each from
+// its search results, so every claim traces back to the listed sources. A topic that fails or
+// answers "no coverage" is skipped; if all three fail the previous summary is kept.
 const NO_ANSWER = /^(the )?(provided )?(sources?|search results?|articles?|information)\b[^.]{0,80}\b(do(es)? not|don't|doesn't|no )\b|^(i )?(could not|couldn't|cannot|can't|unable to)\b/i;
 type Summary = { text: string; generatedAt: string; sources: { title: string; url: string; outlet: string }[] };
-async function fetchSummary(): Promise<Summary> {
+const byDomains = (...d: string[]) => d;
+const SUMMARY_TOPICS = [
+  { query: 'AI regulation, policy, safety and politics news', domains: byDomains('apnews.com', 'cnn.com', 'foxnews.com', 'bloomberg.com') },
+  { query: 'new AI models, products and launches', domains: byDomains('theverge.com', 'gizmodo.com', 'bloomberg.com', 'cnn.com') },
+  { query: 'AI companies, funding, deals and business news', domains: byDomains('bloomberg.com', 'foxnews.com', 'cnn.com', 'theverge.com') },
+];
+
+async function fetchTopicSummary({ query, domains }: (typeof SUMMARY_TOPICS)[number]) {
   const res = await fetch('https://api.tavily.com/search', {
     method: 'POST',
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', 'User-Agent': 'ai-explorer-news/1.0' },
     body: JSON.stringify({
-      query: 'latest AI news',
+      query,
       topic: 'news',
       days: SUMMARY_DAYS,
-      include_domains: OUTLETS.map((o) => o.domain),
+      include_domains: domains,
       max_results: PER_OUTLET,
       search_depth: 'advanced',
       include_answer: 'advanced',
@@ -114,22 +123,40 @@ async function fetchSummary(): Promise<Summary> {
   });
   const body = await res.json().catch(() => ({}));
   const text = typeof body.answer === 'string' ? body.answer.trim() : '';
-  if (!res.ok || !text) throw new Error(`summary: ${res.status} ${body?.detail?.error || 'no answer returned'}`.trim());
-  // Tavily sometimes answers with what it could not find. Keep the previous summary instead.
-  if (NO_ANSWER.test(text)) throw new Error('summary: Tavily returned a "no coverage" answer');
+  if (!res.ok || !text) throw new Error(`summary (${query}): ${res.status} ${body?.detail?.error || 'no answer returned'}`.trim());
+  // Tavily sometimes answers with what it could not find. Skip that topic instead.
+  if (NO_ANSWER.test(text)) throw new Error(`summary (${query}): Tavily returned a "no coverage" answer`);
   const sources: Summary['sources'] = [];
   for (const r of (body.results ?? []) as TavilyResult[]) {
     const o = OUTLETS.find((x) => r.url && new URL(r.url).hostname.replace(/^www\./, '').endsWith(x.domain));
-    if (r.title && r.url && isHttps(r.url) && o && sources.length < 6) sources.push({ title: clean(r.title), url: r.url, outlet: o.name });
+    if (r.title && r.url && isHttps(r.url) && o && sources.length < 3) sources.push({ title: clean(r.title), url: r.url, outlet: o.name });
   }
-  return { text, generatedAt: now.toISOString(), sources };
+  return { text, sources };
+}
+
+async function fetchSummary(): Promise<{ summary: Summary | null; errors: string[] }> {
+  const settled = await Promise.allSettled(SUMMARY_TOPICS.map(fetchTopicSummary));
+  const errors = settled.filter((r): r is PromiseRejectedResult => r.status === 'rejected').map((r) => r.reason.message);
+  const parts = settled.filter((r): r is PromiseFulfilledResult<Awaited<ReturnType<typeof fetchTopicSummary>>> => r.status === 'fulfilled').map((r) => r.value);
+  const seenText = new Set<string>();
+  const seenUrl = new Set<string>();
+  const paragraphs: string[] = [];
+  const sources: Summary['sources'] = [];
+  for (const p of parts) {
+    if (seenText.has(p.text)) continue;
+    seenText.add(p.text);
+    paragraphs.push(p.text.replace(/\s*\n+\s*/g, ' '));
+    for (const src of p.sources) if (!seenUrl.has(src.url)) { seenUrl.add(src.url); sources.push(src); }
+  }
+  if (!paragraphs.length) return { summary: null, errors };
+  return { summary: { text: paragraphs.join('\n\n'), generatedAt: now.toISOString(), sources }, errors };
 }
 
 const [results, summaryResult] = await Promise.all([
   Promise.allSettled(OUTLETS.map(fetchOutlet)),
-  fetchSummary().then((v) => ({ ok: true as const, v }), (e: Error) => ({ ok: false as const, e })),
+  fetchSummary(),
 ]);
-if (!summaryResult.ok) console.error(`warning: ${summaryResult.e.message}`);
+summaryResult.errors.forEach((e) => console.error(`warning: ${e}`));
 const errors = results.filter((r) => r.status === 'rejected').map((r) => r.reason.message);
 errors.forEach((e) => console.error(`warning: ${e}`));
 
@@ -173,7 +200,7 @@ const data = {
     count: articles.filter((a) => a.domain === o.domain).length,
     error: errors.find((e) => e.startsWith(`${o.name}:`)) ? 'unavailable' : null,
   })),
-  summary: summaryResult.ok ? summaryResult.v : previousSummary,
+  summary: summaryResult.summary ?? previousSummary,
   articles,
 };
 

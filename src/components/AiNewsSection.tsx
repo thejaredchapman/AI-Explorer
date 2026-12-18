@@ -40,7 +40,7 @@ export default function AiNewsSection() {
 
       {news.summary?.text && (
         <aside className="news-summary" aria-labelledby="news-summary-title">
-          <h3 id="news-summary-title">This week in AI</h3>
+          <h3 id="news-summary-title">Recent AI news, summarized</h3>
           {news.summary.text.split(/\n+/).map((para, i) => <p key={i}>{para}</p>)}
           {news.summary.sources.length > 0 && (
             <p className="news-summary-sources">
@@ -54,7 +54,7 @@ export default function AiNewsSection() {
             </p>
           )}
           <p className="news-summary-note">
-            Summary written by Tavily from recent coverage on {fmtDay(news.summary.generatedAt)}. Check the linked stories for details.
+            Summary written by Tavily from the last two weeks of coverage, generated {fmtDay(news.summary.generatedAt)}. Check the linked stories for details.
           </p>
         </aside>
       )}

@@ -36,6 +36,7 @@ type Article = { title: string; description: string; url: string; outlet: string
 const isAiHeadline = (title: string) => AI_ACRONYM.test(title) || AI_TERMS.test(title) || AI_QUALIFIED.test(title);
 
 const DAYS = 30;
+const SUMMARY_DAYS = 14;
 const PER_OUTLET = 20; // Tavily's maximum max_results; 6 requests per run
 const OUT_FILE = new URL('../src/data/aiNews.json', import.meta.url);
 
@@ -92,18 +93,19 @@ async function fetchOutlet({ domain, name }: (typeof OUTLETS)[number]): Promise<
   return out;
 }
 
-// One extra request asks Tavily for a written summary of the past week's coverage
-// (include_answer). Tavily writes it from the search results, so every claim traces
+// One extra request asks Tavily for a written summary of the last two weeks of coverage
+// (include_answer, last 14 days). Tavily writes it from the search results, so every claim traces
 // back to the listed sources. A failure keeps the previous summary.
+const NO_ANSWER = /^(the )?(provided )?(sources?|search results?|articles?|information)\b[^.]{0,80}\b(do(es)? not|don't|doesn't|no )\b|^(i )?(could not|couldn't|cannot|can't|unable to)\b/i;
 type Summary = { text: string; generatedAt: string; sources: { title: string; url: string; outlet: string }[] };
 async function fetchSummary(): Promise<Summary> {
   const res = await fetch('https://api.tavily.com/search', {
     method: 'POST',
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', 'User-Agent': 'ai-explorer-news/1.0' },
     body: JSON.stringify({
-      query: 'Summarize the most important AI news stories of the past week: major model launches, company and policy news, and notable controversies.',
+      query: 'latest AI news',
       topic: 'news',
-      days: 7,
+      days: SUMMARY_DAYS,
       include_domains: OUTLETS.map((o) => o.domain),
       max_results: PER_OUTLET,
       search_depth: 'advanced',
@@ -113,6 +115,8 @@ async function fetchSummary(): Promise<Summary> {
   const body = await res.json().catch(() => ({}));
   const text = typeof body.answer === 'string' ? body.answer.trim() : '';
   if (!res.ok || !text) throw new Error(`summary: ${res.status} ${body?.detail?.error || 'no answer returned'}`.trim());
+  // Tavily sometimes answers with what it could not find. Keep the previous summary instead.
+  if (NO_ANSWER.test(text)) throw new Error('summary: Tavily returned a "no coverage" answer');
   const sources: Summary['sources'] = [];
   for (const r of (body.results ?? []) as TavilyResult[]) {
     const o = OUTLETS.find((x) => r.url && new URL(r.url).hostname.replace(/^www\./, '').endsWith(x.domain));

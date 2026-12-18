@@ -148,6 +148,17 @@ describe('fetch scripts', () => {
     expect(JSON.parse(read('src/data/aiNews.json')).summary.text).toBe('Old summary');
   });
 
+  it('rejects a "no coverage" summary and keeps the previous one', async () => {
+    const file = join(dir, 'src/data/aiNews.json');
+    writeFileSync(file, JSON.stringify({ updatedAt: null, from: null, to: null, outlets: [], summary: { text: 'Good summary', generatedAt: '2026-01-01T00:00:00Z', sources: [] }, articles: [] }));
+    await fetchWith('scripts/fetch-ai-news.ts', `globalThis.fetch = async (url, init) => {
+      const sent = JSON.parse(init.body);
+      if (sent.include_answer) return new Response(JSON.stringify({ answer: 'The sources do not cover the past week.', results: [] }));
+      return new Response(JSON.stringify({ results: [] }));
+    };`);
+    expect(JSON.parse(read('src/data/aiNews.json')).summary.text).toBe('Good summary');
+  });
+
   it('parses upcoming calendar events', async () => {
     await fetchWith('scripts/fetch-community-events.ts', `const d = new Date(Date.now() + 86400000).toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
       globalThis.fetch = async () => new Response(['BEGIN:VCALENDAR', 'BEGIN:VEVENT', 'DTSTART:' + d, 'SUMMARY:Test meetup',

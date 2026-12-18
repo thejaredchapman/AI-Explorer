@@ -32,7 +32,7 @@ export default function AiNewsSection() {
         <h2>AI in the News</h2>
         <p>
           AI headlines from the past 30 days at AP News, CNN, Fox News, Bloomberg, The Verge and Gizmodo,
-          refreshed daily. Each headline links to the original story.
+          refreshed every two days. Each headline links to the original story.
         </p>
       </motion.div>
 
@@ -57,7 +57,7 @@ export default function AiNewsSection() {
       <p className="filter-count">
         {news.updatedAt
           ? <>Updated {fmtDay(news.updatedAt)} · stories from {fmtDay(news.from!)} to {fmtDay(news.to!)}</>
-          : 'Headlines appear after the first daily update runs.'}
+          : 'Headlines appear after the first update runs.'}
       </p>
 
       {articles.length > 0 && (
@@ -84,7 +84,7 @@ export default function AiNewsSection() {
       )}
 
       <p className="news-credit">
-        Headlines via <a href="https://newsapi.org" target="_blank" rel="noopener noreferrer">NewsAPI.org</a>.
+        Headlines via <a href="https://tavily.com" target="_blank" rel="noopener noreferrer">Tavily</a>.
         Stories belong to their publishers.
       </p>
     </section>

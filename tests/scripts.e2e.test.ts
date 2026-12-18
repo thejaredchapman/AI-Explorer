@@ -106,17 +106,30 @@ describe('refresh agent', () => {
 describe('fetch scripts', () => {
   const fetchWith = (script: string, stub: string) => {
     writeFileSync(join(dir, 'stub.mjs'), stub);
-    return run(process.execPath, ['--import', './stub.mjs', script], { cwd: dir, env: { PATH: process.env.PATH, NEWS_API_KEY: 'test' } });
+    return run(process.execPath, ['--import', './stub.mjs', script], { cwd: dir, env: { PATH: process.env.PATH, TAVILY_API_KEY: 'test' } });
   };
 
-  it('keeps only AI headlines', async () => {
-    await fetchWith('scripts/fetch-ai-news.ts', `globalThis.fetch = async () => new Response(JSON.stringify({ status: 'ok', articles: [
-      { title: 'OpenAI ships a thing', url: 'https://x.test/a', publishedAt: new Date().toISOString() },
-      { title: 'Local bake sale', url: 'https://x.test/b', publishedAt: new Date().toISOString() },
-    ] }));`);
+  it('keeps only AI headlines, sends the Tavily key, and merges with stories on file', async () => {
+    const day = 86400000;
+    const old = (title: string, url: string, ageDays: number) => ({ title, url, outlet: 'The Verge', domain: 'theverge.com', description: '', author: null, publishedAt: new Date(Date.now() - ageDays * day).toISOString() });
+    const file = join(dir, 'src/data/aiNews.json');
+    writeFileSync(file, JSON.stringify({ updatedAt: null, from: null, to: null, outlets: [], articles: [old('Kept AI story from last week', 'https://x.test/old1', 7), old('Expired AI story from long ago', 'https://x.test/old2', 45)] }));
+    await fetchWith('scripts/fetch-ai-news.ts', `globalThis.fetch = async (url, init) => {
+      if (url !== 'https://api.tavily.com/search' || init.headers.Authorization !== 'Bearer test') return new Response('{}', { status: 401 });
+      const sent = JSON.parse(init.body);
+      if (sent.topic !== 'news' || sent.include_domains.length !== 1) return new Response('{}', { status: 400 });
+      return new Response(JSON.stringify({ results: [
+        { title: 'OpenAI ships a thing', url: 'https://x.test/a', content: 'snippet', published_date: new Date().toUTCString() },
+        { title: 'Local bake sale', url: 'https://x.test/b', content: 'cake', published_date: new Date().toUTCString() },
+        { title: 'OpenAI story with no date', url: 'https://x.test/c', content: 'nodate' },
+      ] }));
+    };`);
     const news = read('src/data/aiNews.json');
     expect(news).toContain('OpenAI ships a thing');
     expect(news).not.toContain('bake sale');
+    expect(news).not.toContain('no date');
+    expect(news).toContain('Kept AI story from last week');
+    expect(news).not.toContain('Expired AI story');
   });
 
   it('parses upcoming calendar events', async () => {

@@ -1,11 +1,13 @@
 #!/usr/bin/env node
-// Fetch the last 30 days of AI headlines from selected outlets via NewsAPI.org
-// and write them to src/data/aiNews.json for the "AI in the News" section.
+// Fetch recent AI headlines from selected outlets via Tavily (topic "news") and
+// merge them into src/data/aiNews.json for the "AI in the News" section.
+// Tavily returns at most 20 results per request, so new stories are merged into
+// the existing file and anything older than 30 days is dropped.
 //
-// Usage: NEWS_API_KEY=... node scripts/fetch-ai-news.ts
-// The key is sent in the X-Api-Key header and is never written to disk.
+// Usage: TAVILY_API_KEY=... node scripts/fetch-ai-news.ts
+// The key is sent in the Authorization header and is never written to disk.
 
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 
 const OUTLETS = [
   { domain: 'apnews.com', name: 'AP News' },
@@ -16,7 +18,9 @@ const OUTLETS = [
   { domain: 'gizmodo.com', name: 'Gizmodo' },
 ];
 
-const QUERY = 'AI OR "artificial intelligence" OR OpenAI OR ChatGPT OR Anthropic OR Claude OR Gemini OR Copilot OR chatbot OR chatbots OR deepfake OR DeepSeek OR Grok OR xAI OR "Sam Altman" OR "Character.ai" OR Suno OR agentic OR "machine learning" OR "language model"';
+// Tavily takes natural-language queries (max ~400 chars), not boolean operators.
+// The headline filter below does the strict AI check.
+const QUERY = 'artificial intelligence AI news OpenAI ChatGPT Anthropic Claude Gemini Copilot chatbot DeepSeek Grok xAI';
 // Strict AI-only filter. A story is kept only if its HEADLINE is about AI;
 // a passing mention in the summary or body is not enough.
 // Case-sensitive acronyms, so "Ai Weiwei" or "agi" in other words don't match.
@@ -26,22 +30,24 @@ const AI_TERMS = /\b(artificial intelligence|machine learning|deep learning|neur
 // Names that are ambiguous on their own (zodiac Gemini, car copilots, people named Claude)
 // only count with a clear AI or company signal in the same headline.
 const AI_QUALIFIED = /\b(Google'?s? Gemini|Gemini (AI|chatbot|app|model|for|in|Live|Pro|Flash|Ultra)|(Microsoft|GitHub)'?s? Copilot|Claude (AI|chatbot|model|Code|Opus|Sonnet|Haiku)|Anthropic'?s? Claude)\b/i;
-type RawArticle = { title: string; url: string; description?: string; publishedAt: string; urlToImage?: string; author?: string };
+type TavilyResult = { title?: string; url?: string; content?: string; published_date?: string };
+type Article = { title: string; description: string; url: string; outlet: string; domain: string; author: string | null; publishedAt: string };
 
 const isAiHeadline = (title: string) => AI_ACRONYM.test(title) || AI_TERMS.test(title) || AI_QUALIFIED.test(title);
 
 const DAYS = 30;
-const PER_OUTLET = 100; // NewsAPI's maximum pageSize; 6 requests per run
+const PER_OUTLET = 20; // Tavily's maximum max_results; 6 requests per run
 const OUT_FILE = new URL('../src/data/aiNews.json', import.meta.url);
 
-const key = process.env.NEWS_API_KEY;
+const key = process.env.TAVILY_API_KEY;
 if (!key) {
-  console.error('NEWS_API_KEY is not set.');
+  console.error('TAVILY_API_KEY is not set.');
   process.exit(1);
 }
 
 const now = new Date();
-const from = new Date(now.getTime() - DAYS * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+const cutoff = new Date(now.getTime() - DAYS * 24 * 60 * 60 * 1000);
+const from = cutoff.toISOString().slice(0, 10);
 const to = now.toISOString().slice(0, 10);
 
 const clean = (s: unknown) => (typeof s === 'string' ? s.replace(/\s+/g, ' ').trim() : '');
@@ -49,36 +55,41 @@ const isHttps = (u: string) => {
   try { return new URL(u).protocol === 'https:'; } catch { return false; }
 };
 
-async function fetchOutlet({ domain, name }: (typeof OUTLETS)[number]) {
-  const params = new URLSearchParams({
-    q: QUERY,
-    searchIn: 'title', // fill the 100 slots with headline matches only
-    domains: domain,
-    from,
-    to,
-    language: 'en',
-    sortBy: 'publishedAt',
-    pageSize: String(PER_OUTLET),
-  });
-  const res = await fetch(`https://newsapi.org/v2/everything?${params}`, {
-    headers: { 'X-Api-Key': key!, 'User-Agent': 'ai-explorer-news/1.0' },
+async function fetchOutlet({ domain, name }: (typeof OUTLETS)[number]): Promise<Article[]> {
+  const res = await fetch('https://api.tavily.com/search', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', 'User-Agent': 'ai-explorer-news/1.0' },
+    body: JSON.stringify({
+      query: QUERY,
+      topic: 'news',
+      days: DAYS,
+      include_domains: [domain],
+      max_results: PER_OUTLET,
+      search_depth: 'basic',
+    }),
   });
   const body = await res.json().catch(() => ({}));
-  if (!res.ok || body.status !== 'ok') {
-    throw new Error(`${name}: ${body.code || res.status} ${body.message || ''}`.trim());
+  if (!res.ok || !Array.isArray(body.results)) {
+    const detail = body?.detail?.error || body?.error || '';
+    throw new Error(`${name}: ${res.status} ${detail}`.trim());
   }
-  return body.articles
-    .filter((a: RawArticle) => a.title && a.title !== '[Removed]' && isHttps(a.url))
-    .filter((a: RawArticle) => isAiHeadline(a.title))
-    .map((a: RawArticle) => ({
-      title: clean(a.title),
-      description: clean(a.description).slice(0, 300),
-      url: a.url,
+  const out: Article[] = [];
+  for (const r of body.results as TavilyResult[]) {
+    const title = clean(r.title);
+    const published = r.published_date ? new Date(r.published_date) : null;
+    if (!title || !r.url || !isHttps(r.url) || !published || Number.isNaN(published.getTime())) continue;
+    if (!isAiHeadline(title) || published < cutoff) continue;
+    out.push({
+      title,
+      description: clean(r.content).slice(0, 300),
+      url: r.url,
       outlet: name,
       domain,
-      author: clean(a.author).slice(0, 120) || null,
-      publishedAt: a.publishedAt,
-    }));
+      author: null,
+      publishedAt: published.toISOString(),
+    });
+  }
+  return out;
 }
 
 const results = await Promise.allSettled(OUTLETS.map(fetchOutlet));
@@ -90,11 +101,20 @@ if (errors.length === OUTLETS.length) {
   process.exit(1);
 }
 
+// Stories already on file, kept while they are still inside the 30-day window.
+let previous: Article[] = [];
+try {
+  previous = JSON.parse(await readFile(OUT_FILE, 'utf8')).articles ?? [];
+} catch { /* first run or unreadable file: start fresh */ }
+const known = new Set(OUTLETS.map((o) => o.domain));
+const kept = previous.filter((a) => known.has(a.domain) && new Date(a.publishedAt) >= cutoff);
+
 // Merge, drop duplicates (same URL or same headline), newest first.
-const seen = new Set();
-const articles = results
-  .filter((r) => r.status === 'fulfilled')
-  .flatMap((r) => r.value)
+const seen = new Set<string>();
+const articles = [
+  ...results.filter((r): r is PromiseFulfilledResult<Article[]> => r.status === 'fulfilled').flatMap((r) => r.value),
+  ...kept,
+]
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
   .filter((a) => {
     const k1 = a.url.split('?')[0];

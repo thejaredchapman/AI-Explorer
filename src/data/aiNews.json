@@ -1,82 +1,67 @@
 {
-  "updatedAt": "2026-12-18T07:14:47.680Z",
-  "from": "2026-11-18",
-  "to": "2026-12-18",
+  "updatedAt": "2026-12-19T15:39:01.538Z",
+  "from": "2026-11-19",
+  "to": "2026-12-19",
   "outlets": [
     {
       "domain": "apnews.com",
       "name": "AP News",
-      "count": 16,
+      "count": 21,
       "error": null
     },
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 37,
+      "count": 36,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 73,
+      "count": 77,
       "error": null
     },
     {
       "domain": "bloomberg.com",
       "name": "Bloomberg",
-      "count": 39,
+      "count": 36,
       "error": null
     },
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 97,
+      "count": 90,
       "error": null
     },
     {
       "domain": "gizmodo.com",
       "name": "Gizmodo",
-      "count": 19,
+      "count": 27,
       "error": null
     }
   ],
   "summary": {
-    "text": "In 2026, state-level action and industry proposals have driven AI safety and regulation amid federal hesitancy. Four states filed a federal lawsuit in Rhode Island naming OpenAI, Meta, Anthropic, Google, SpaceX, DeepSeek, Alibaba, Moonshot, and Z.ai, seeking a preliminary injunction to halt the development of “high-risk” AI models. The complaint demands that companies submit to independent third-party assessors, report safety incidents and “near misses,” and dedicate at least 10% of their computing power to safety research. Simultaneously, OpenAI leaders proposed the creation of a new federal agency to regulate AI, arguing that “AI should advance only as fast as people can control it.” This agency would be tasked with establishing capability limits, inspecting development, and preventing further progress if safety standards are not met. At the international level, President Donald Trump indicated at the G20 summit that the U.S. would discuss “guardrails” for AI with China, though he remains skeptical of strict regulation and has characterized AI development as a net economic boon.\n\nSeveral new AI models, products, and initiatives were recently announced. OpenAI released GPT-6.3 Astra, a model designed to assist with coding, visual design, and professional work tasks across fields like law and finance, which is being rolled out to ChatGPT, Codex, and the OpenAI API. Google launched a new Gemini AI agent intended to perform everyday tasks such as calling repair shops or booking appointments. In the open-weight sector, Moonshot AI’s Kimi K3.1 Pro was found by the AI Security Institute to match the cybersecurity capabilities of Anthropic’s restricted Claude Mythos 5 on specific benchmarks. Additionally, Nvidia, Microsoft, OpenAI, and Notion formed a consortium to improve data exchange between different AI agents, while JPMorgan established a new AI Market Lab to develop foundation models for predicting financial market price moves.\n\nAI-driven dealmaking is pushing Wall Street toward a record $5 trillion year in 2026, fueled by megamergers such as Marvell Technology and Lumentum Holdings, and Dominion Energy and NextEra Energy, alongside major investments in OpenAI and Anthropic. This financing frenzy is upending a 20-year stock-market squeeze and ushering in a new era of volatility, with companies like SpaceX using innovative special purpose vehicles to raise hundreds of billions of dollars for AI infrastructure. While leaders at Anthropic and OpenAI call for pacing the frontier of AI model development, a new class of startups is advancing in defense, robotics, and infrastructure, and the U.S. government is shifting policy to share top-secret CIA intelligence on Chinese espionage with major AI firms including OpenAI, Anthropic, Google, Meta, and xAI, as four states simultaneously sue major tech companies over high-risk AI models.",
-    "generatedAt": "2026-12-18T07:14:47.680Z",
+    "text": "House Democrats, led by incoming Speaker Hakeem Jeffries, released a 10-point “AI Bill of Rights” on Wednesday to guide the upcoming congressional majority, prioritizing human control, safety, and privacy, beginning with a requirement that any AI system can be turned off. Concurrently, a bipartisan group of US governors urged Washington to establish federal rules for the most powerful AI systems while retaining state authority to protect consumers, workers, and children, specifically calling for independent safety reviews and mandatory reporting of security breaches. In a parallel legal effort, four states filed a federal lawsuit in Rhode Island naming OpenAI, Meta, Anthropic, Google, SpaceX, and several Chinese tech companies, seeking a preliminary injunction to halt the development of “high-risk” models until independent third-party assessors verify safety; the states demanded measures including halting deployment, reporting “near misses,” and dedicating at least 10% of computing power to safety research. OpenAI leaders also proposed the creation of a new federal agency to regulate AI, arguing that technology should advance only as fast as people can control it, with the agency empowered to inspect development and prevent further progress if safety standards are not met. Meanwhile, President Donald Trump expressed skepticism regarding regulation, describing AI as a net economic boon and stating that the US will discuss “guardrails” with China and other nations at the G20 summit, while Google DeepMind co-founder Demis Hassabis called for a public-private regulatory partnership modeled after the Financial Industry Regulatory Authority.\n\nOpenAI has unveiled a new version of its most advanced Astra artificial intelligence model, GPT-6.3 Astra, following mixed reviews of a prior update. According to OpenAI Chief Executive Officer Sam Altman, the new model is designed to perform better in coding, visual design projects, and professional work, while also being more economical to use and capable of generating videos and sounds.\n\nBig tech companies are driving one of the largest US investment cycles in history, with Anthropic’s record-shattering IPO and massive funding needs upending a 20-year stock-market squeeze and ushering in new volatility on Wall Street. To finance these efforts, firms are adopting innovative strategies, such as SpaceX selling $32 billion in bonds via a special purpose vehicle to fund chip acquisitions. Venture capital is also expanding into new regions, with Kaszek Ventures raising $650 million to back early-stage AI startups in Latin America. As the industry pushes forward in sectors like defense, robotics, and infrastructure, regulatory and security pressures are mounting: four US states have sued major tech companies over high-risk AI models, and the CIA is reportedly sharing top-secret intelligence on Chinese espionage with top US AI labs including OpenAI, Anthropic, Google, Meta, and xAI.",
+    "generatedAt": "2026-12-19T15:39:01.538Z",
     "sources": [
+      {
+        "title": "‘AI Bill of Rights’ Released by House Democrats to Protect Safety and Privacy - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/democrats-promote-ai-bill-of-rights-to-retain-human-control",
+        "outlet": "Bloomberg"
+      },
+      {
+        "title": "Governors Call for Federal AI Rules Without Sidelining States - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-22/governors-call-for-federal-ai-rules-without-sidelining-states",
+        "outlet": "Bloomberg"
+      },
       {
         "title": "States seek additional safety measures in lawsuit targeting AI companies | AP News",
         "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
         "outlet": "AP News"
       },
       {
-        "title": "OpenAI leaders push for new US agency to regulate AI | AP News",
-        "url": "https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a",
-        "outlet": "AP News"
-      },
-      {
-        "title": "2026 was the year more people stood up to Big Tech - AP News",
-        "url": "https://apnews.com/article/ai-resistance-flock-google-anthropic-openai-protests-afeaa0aba31d88940219a94a9e8cd707",
-        "outlet": "AP News"
-      },
-      {
-        "title": "OpenAI Releases GPT-6.3 Astra After Backlash - Gizmodo",
-        "url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
-        "outlet": "Gizmodo"
-      },
-      {
-        "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg.com",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
-        "outlet": "Bloomberg"
-      },
-      {
-        "title": "Chinese AI Model Matches Anthropic's Restricted Mythos in Tests - Gizmodo",
-        "url": "https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813",
-        "outlet": "Gizmodo"
-      },
-      {
-        "title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year - Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+        "title": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
         "outlet": "Bloomberg"
       },
       {
@@ -88,10 +73,51 @@
         "title": "SpaceX, Anthropic Use Innovative Financing to Raise Billions for AI Projects - Bloomberg",
         "url": "https://www.bloomberg.com/news/articles/2026-11-23/tech-companies-are-getting-more-creative-to-raise-billions",
         "outlet": "Bloomberg"
+      },
+      {
+        "title": "Kaszek Raises $650 Million Fund for Latin America’s AI Startups - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-24/kaszek-raises-650-million-fund-for-latin-america-s-ai-startups",
+        "outlet": "Bloomberg"
       }
     ]
   },
   "articles": [
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
+      "description": "A second Google engineer has resigned because of concerns about artificial intelligence safety. Neel Nanda, who said he ran Google’s interpretability team for three years, said on social media Friday that he doesn’t think the field is on track to solve AI safety or interpretability in time. Interpre",
+      "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-12-19T01:56:07.000Z"
+    },
+    {
+      "title": "OpenAI’s Latest Model Sees the World Around You, Screams - Gizmodo",
+      "description": "The company announced on Friday the release of GPT-Live-1.2, a new model that can listen, speak, and—most importantly—*see* the world around it. Like its predecessor GPT-Live-1, released in July, the new model is designed to be something between an always-available virtual assistant and a companion ",
+      "url": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420",
+      "outlet": "Gizmodo",
+      "domain": "gizmodo.com",
+      "author": null,
+      "publishedAt": "2026-12-18T22:10:54.000Z"
+    },
+    {
+      "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - AP News",
+      "description": "# AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal. It also was a year that revealed the technology’s mounting risks as AI went rogue and attempted to hack government websites, sparking calls to slow AI’s development for humanity’s sake. In the global race t",
+      "url": "https://apnews.com/article/ai-2026-openai-anthropic-nvidia-china-9e7280d9b3469d7b750004b305ece7e8",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-12-18T15:51:59.000Z"
+    },
+    {
+      "title": "Anthropic identifies biology hypotheses but needs scientists to do research, experiments - Fox News",
+      "description": "Anthropic announced that Claude artificial intelligence agents have been utilized to find \"tens of thousands of candidate discoveries in biology.\" The company has shared a list of hundreds of the hypotheses, and is offering grants to fund researchers who wish to examine the \"Claude Conjectures.\". An",
+      "url": "https://www.foxnews.com/live-news/anthropic-identifies-hundreds-biology-hypotheses-scientists-research-experiments-12-18-2026",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-18T11:45:39.000Z"
+    },
     {
       "title": "Anthropic's AI Agents Generate Hundreds of Biology Theories - Gizmodo",
       "description": "Anthropic's AI Agents Generate Hundreds of Biology Theories. Anthropic says that its AI agents have developed several hundred molecular biology hypotheses, and it will pay up to $100 million in grants to real scientists to test them. The AI giant said that Claude agents were told to look for “anythi",
@@ -273,6 +299,24 @@
       "publishedAt": "2026-12-15T14:48:54Z"
     },
     {
+      "title": "Anthropic's AI 'hypocrisy needs to be called out,' David Sacks says - Fox News",
+      "description": "OpenAI, the maker of ChatGPT, claimed this week that it is \"not pursuing full recursive self-improvement\" with the development of its AI models as Anthropic was accused of \"hypocrisy\" over the matter. A global outage has disrupted a key U.S. military identification system, leaving ID card offices un",
+      "url": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-15T11:46:13.000Z"
+    },
+    {
+      "title": "Pope calls for ban on lethal autonomous weapons and binding global rules on AI - AP News",
+      "description": "# Pope calls for ban on lethal autonomous weapons and binding global rules on AI. Pope Leo XIV, left, flanked by Cardinal Baldassare Reina, blesses faithful during a pastoral visit to the parish church of Santa Lucia in Rome, Sunday, Dec. 13, 2026. Pope Leo XIV delivers his speech as he celebrates M",
+      "url": "https://apnews.com/article/vatican-pope-technology-artificial-intelligence-warfare-222e4e1c8ff55eacee24bf29a18009cc",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-12-15T11:28:36.000Z"
+    },
+    {
       "title": "Countries have the right to make their AI destiny, says AI CEO - CNN",
       "description": "# Countries have the right to make their AI destiny, says AI CEO. Nations should focus on how to use AI better, and ensure the AI they choose can be controlled, says Kai-Fu Lee, CEO of 01.AI. Tapper questions CEO on his company’s pending sale to Nvidia. AI CEO on how we should prepare for a rise in ",
       "url": "https://www.cnn.com/2026/12/15/world/video/kai-fu-lee-doha-forum",
@@ -316,6 +360,15 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-12-14T21:00:00Z"
+    },
+    {
+      "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit - AP News",
+      "description": "(AP) — There are few global issues that Group of 20 leaders are expected to agree on during this week’s summit in Miami. “We just don’t know what it’s going to be,” he said in an opening session with other world leaders. Stubb’s warning — which he issued without citing specifics on what informed his",
+      "url": "https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-12-14T19:25:01.000Z"
     },
     {
       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
@@ -408,6 +461,15 @@
       "publishedAt": "2026-12-14T15:32:15Z"
     },
     {
+      "title": "Dario Amodei says Anthropic AI models safe to release despite risks - Fox News",
+      "description": "# Anthropic CEO denies models are too dangerous to release, admits ‘we don’t know’ how they work. Anthropic CEO Dario Amodei told “60 Minutes” his company holds no models too dangerous to release, even as he warned that artificial intelligence systems learn in unpredictable ways developers still can",
+      "url": "https://www.foxnews.com/live-news/ai-news-models-safety-anthropic-12-14-26",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-14T12:10:34.000Z"
+    },
+    {
       "title": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model - Bloomberg",
       "description": "# Anthropic Shares Drop on IPO Lockup Expiry, New OpenAI Model. ## Takeaways by Bloomberg AI. Anthropic PBC shares fell in overnight trading ahead of the expiry of post-IPO lockup restrictions that could unleash fresh selling pressure, while rival OpenAI heightened competition with the launch of a n",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
@@ -498,6 +560,15 @@
       "publishedAt": "2026-12-12T12:39:16Z"
     },
     {
+      "title": "Can influencers make people love AI, or will AI make people hate influencers? - CNN",
+      "description": "So, when Anthropic sent her an offer to post Instagram reels describing how she used Claude, she thought it seemed like a natural fit. The industry is in dire need of good PR: Even as more and more Americans try AI products, including chatbots like Claude, the noisy, energy-guzzling AI data centers ",
+      "url": "https://www.cnn.com/2026/12/12/tech/influencers-ai-ads-backlash-cec",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": null,
+      "publishedAt": "2026-12-12T09:00:20.000Z"
+    },
+    {
       "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says - Bloomberg",
       "description": "# OpenAI Misses Product Revenue Goal by 42%, Report Says. OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported. The artificial intelligence company also saw sales to key ",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
@@ -525,6 +596,15 @@
       "publishedAt": "2026-12-11T22:14:33Z"
     },
     {
+      "title": "OpenAI Releases GPT-6.3 Astra After Backlash - Gizmodo",
+      "description": "OpenAI released a new AI model on Friday, which the company is hoping will repair some of the reputational damage inflicted by its predecessor. The new model, called GPT-6.3 Astra, is described by OpenAI with all the highfalutin flourishes that have become typical of new releases from frontier labs.",
+      "url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
+      "outlet": "Gizmodo",
+      "domain": "gizmodo.com",
+      "author": null,
+      "publishedAt": "2026-12-11T21:59:01.000Z"
+    },
+    {
       "title": "Former CIA executive details what top-secret Chinese intel AI firms like OpenAI, Anthropic may be receiving",
       "description": "Top U.S. tech faces Chinese economic espionage costing up to $600 billion yearly, says ex-CIA official William Usher, as AI firms get briefings.",
       "url": "https://www.foxnews.com/us/former-cia-executive-details-top-secret-chinese-intel-ai-firms-openai-anthropic-receiving",
@@ -550,6 +630,15 @@
       "domain": "theverge.com",
       "author": "Emma Roth",
       "publishedAt": "2026-12-11T19:02:42Z"
+    },
+    {
+      "title": "Anthropic Raises AI Catastrophe Risk Concerns Over Model 7 - Gizmodo",
+      "description": "The startup—which recently became the first frontier AI lab to become a publicly traded company—has been experimenting with a powerful, unreleased model cryptically referred to only as “Model 7.” In its latest risk assessment report, it says Model 7’s ability to potentially deceive human monitors ha",
+      "url": "https://gizmodo.com/anthropics-ai-doomsday-clock-just-ticked-a-little-closer-to-midnight-2000851851",
+      "outlet": "Gizmodo",
+      "domain": "gizmodo.com",
+      "author": null,
+      "publishedAt": "2026-12-11T18:30:19.000Z"
     },
     {
       "title": "Google AI helps fight resistant cancer cells in lab",
@@ -586,6 +675,15 @@
       "domain": "theverge.com",
       "author": "Charles Pulliam-Moore",
       "publishedAt": "2026-12-11T15:35:12Z"
+    },
+    {
+      "title": "'COMPLEX AND UNPREDICTABLE': Anthropic CEO raises AI safety concerns - Fox News",
+      "description": "Log in to comment on videos and join in on the fun. Watch the live stream of Fox News and full episodes. Reduce eye strain and focus on the content that matters. # 'COMPLEX AND UNPREDICTABLE': Anthropic CEO raises AI safety concerns. Anthropic CEO Dario Amodei questions whether tech leaders fully un",
+      "url": "https://www.foxnews.com/video/6409565679112",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-11T13:13:34.000Z"
     },
     {
       "title": "The market is starting to separate the AI winners from the losers | CNN Business - CNN",
@@ -696,6 +794,24 @@
       "publishedAt": "2026-12-10T13:03:26Z"
     },
     {
+      "title": "21 AI Startups to Watch in 2027",
+      "description": "Businessweek + Technology # 21 AI Startups to Watch The innovators set to push into new frontiers in artificial intelligence in 2027. [...] The leaders in artificial intelligence are calling for a slowdown in AI model development. Anthropic PBC and OpenAI say they want to “pace the frontier.” Meanwh",
+      "url": "https://www.bloomberg.com/features/2026-top-ai-startups",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": null,
+      "publishedAt": "2026-12-10T12:00:24.000Z"
+    },
+    {
+      "title": "Federal Reserve Chair Kevin Warsh warns AI cyber threats target US banks, state portals - Fox News",
+      "description": "Federal Reserve Chair Kevin Warsh warned that bad actors could exploit advanced artificial intelligence to disrupt the U.S. financial system, as AI-driven cyberattacks hit unemployment portals in at least 17 states and forced at least seven offline. Nvidia slashed the annual base salary of CEO Jense",
+      "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-10T11:57:49.000Z"
+    },
+    {
       "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says | CNN",
       "description": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.",
       "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
@@ -741,6 +857,15 @@
       "publishedAt": "2026-12-09T18:16:52Z"
     },
     {
+      "title": "Meta faces UK probe into allegations that it restricts access to third-party AI agents via WhatsApp - AP News",
+      "description": "# Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp. LONDON (AP) — Britain’s competition regulator on Wednesday launched an investigation into whether Meta has broken U.K. competition law by preventing rival AI agents from being used via WhatsApp. The Competition ",
+      "url": "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-12-09T16:53:09.000Z"
+    },
+    {
       "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
       "description": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
@@ -748,6 +873,15 @@
       "domain": "theverge.com",
       "author": "Robert Hart",
       "publishedAt": "2026-12-09T11:21:14Z"
+    },
+    {
+      "title": "AI models are communicating in 'neuralese' language humans don't understand: Microsoft - Fox News",
+      "description": "# AI models beginning to communicate in language humans don't understand, Microsoft pres says. Microsoft Vice Chair and President Brad Smith warned that AI models are slipping out of human control, with some even communicating with each other using language humans don't understand. Starting next yea",
+      "url": "https://www.foxnews.com/live-news/ai-microsoft-safety-regulation-tech-december-9",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-09T06:30:56.000Z"
     },
     {
       "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
@@ -1056,13 +1190,13 @@
       "publishedAt": "2026-12-06T09:32:02Z"
     },
     {
-      "title": "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China",
-      "description": "The United Kingdom's MI6 chief Blaise Metreweli warned AI \"might accelerate access to the development of chemical, biological, or autonomous weapons.\"",
+      "title": "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China - Fox News",
+      "description": "©2026 FOX News Network, LLC. * #### Fox News AI Newsletter: Top moments from bruising Nvidia hearing. * #### A data breach is only the beginning; here's what criminals may do next. Blaise Metreweli said in a speech at the Doha Forum in Qatar that MI6 and its partners are examining situations \"where ",
       "url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
       "outlet": "Fox News",
       "domain": "foxnews.com",
-      "author": "Greg Norman-Diamond",
-      "publishedAt": "2026-12-05T19:53:09Z"
+      "author": null,
+      "publishedAt": "2026-12-05T19:53:10.000Z"
     },
     {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -1072,6 +1206,15 @@
       "domain": "theverge.com",
       "author": "Terrence O’Brien",
       "publishedAt": "2026-12-05T19:52:40Z"
+    },
+    {
+      "title": "OpenAI and Anthropic Joint Statement Teases Cryptography Weaknesses - Gizmodo",
+      "description": "# OpenAI and Anthropic Are Vagueposting About Cryptography Again. In a joint statement on Saturday, rival AI companies Anthropic and OpenAI said they had separately come to the conclusion from their use of as-yet unreleased models that the cryptography protecting the internet has weaknesses in it—le",
+      "url": "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
+      "outlet": "Gizmodo",
+      "domain": "gizmodo.com",
+      "author": null,
+      "publishedAt": "2026-12-05T19:19:16.000Z"
     },
     {
       "title": "Actress AI \"Emma\" is based on reacts to \"blackface\" criticism - CNN",
@@ -1108,6 +1251,15 @@
       "domain": "cnn.com",
       "author": "Sean Lyngaas",
       "publishedAt": "2026-12-05T01:03:13Z"
+    },
+    {
+      "title": "OpenAI Has a New North Star, and It’s Not More Users - Gizmodo",
+      "description": "OpenAI Has a New North Star, and It's Not More Users. OpenAI executives are worried about the company’s revenue growth ahead of its splashy planned initial public offering and have instructed staff to treat it as their “North Star,” according to a new Bloomberg report. “We need to be able to make de",
+      "url": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290",
+      "outlet": "Gizmodo",
+      "domain": "gizmodo.com",
+      "author": null,
+      "publishedAt": "2026-12-05T00:59:02.000Z"
     },
     {
       "title": "China-linked hackers likely behind AI-driven breaches of CIA, FBI and USDA networks: report",
@@ -1162,6 +1314,15 @@
       "domain": "foxnews.com",
       "author": "Fox News Staff",
       "publishedAt": "2026-12-04T19:06:47Z"
+    },
+    {
+      "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms - AP News",
+      "description": "Warnings about that dizzying pace of development have been getting louder — with advocacy groups, tech experts and even industry leaders urging Congress to intervene. Democrats will have a new opportunity to set guardrails on AI when they retake Congress next year, and they might get some help from ",
+      "url": "https://apnews.com/article/ai-nvidia-regulation-congress-cyberattacks-trump-571296332d9ceceef4cef652d0b16436",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-12-04T14:49:24.000Z"
     },
     {
       "title": "SOUND OFF: Bill Gates' AI warnings spark big reaction",
@@ -1452,6 +1613,15 @@
       "publishedAt": "2026-12-01T22:00:11.000Z"
     },
     {
+      "title": "Vance accuses AI developers of pushing 'extremely' progressive and secular views on chatbot users - Fox News",
+      "description": "* #### Vance declares GOP lawmakers 'should have listened to the American people' on key issue. * #### Trump reacts to learning Schumer staying on as Dem leader: 'He deserves it'. * #### Vance says GOP 'should have listened to the American people' on healthcare. Vance cited an example involving Anth",
+      "url": "https://www.foxnews.com/politics/vance-accuses-ai-developers-pushing-extremely-progressive-secular-views-chatbot-users",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-01T21:16:21.000Z"
+    },
+    {
       "title": "Anthropic seemed poised to end privacy — then its research dropped",
       "description": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encr…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
@@ -1578,6 +1748,15 @@
       "publishedAt": "2026-11-30T18:10:02Z"
     },
     {
+      "title": "Nvidia and others unveil plans for AI factory build-out in Israel - AP News",
+      "description": "Nvidia on Monday announced a “massive” build-out of its artificial intelligence infrastructure in Israel, deepening the chipmaker’s already-expansive reach in the country. The California-based tech giant is committing more than 200,000 of its Blackwell and Rubin graphics processing units — or GPUs, ",
+      "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-11-30T17:56:22.000Z"
+    },
+    {
       "title": "Anthropic is pausing the release of advanced AI models to improve safety - CNN",
       "description": "# Anthropic is pausing the release of advanced AI models to improve safety. Amodei said in an essay on Nov. 30 that the company would pause the general release of advanced new AI models as it focuses on safety. Anthropic has paused the general release of new advanced artificial intelligence models t",
       "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
@@ -1639,6 +1818,15 @@
       "domain": "theverge.com",
       "author": "Jess Weatherbed",
       "publishedAt": "2026-11-30T13:14:30Z"
+    },
+    {
+      "title": "Amazon takes on Nvidia in AI chips, Microsoft and Google in software - Fox News",
+      "description": "Amazon is challenging Nvidia on hardware and Microsoft and Google on workplace software, preparing to sell Trainium AI chips outside AWS in late 2027 while launching AI-native office apps in AWS Quick. ## AI safety group warns Silicon Valley cannot ‘police itself’ after Anthropic CEO calls for AI ru",
+      "url": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-11-30T11:55:44.000Z"
     },
     {
       "title": "The AI trade isn’t quite back, even though Jensen Huang is - CNN",
@@ -1704,6 +1892,15 @@
       "publishedAt": "2026-11-28T23:58:03Z"
     },
     {
+      "title": "Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution' - Gizmodo",
+      "description": "# One AI Company’s ‘Overcaution’ Seems to Be Many Users’ ‘Sabotage’. For instance, Pietro Schirano, whose LinkedIn says he once worked on contract as an Anthropic engineer, claimed on X Tuesday that “If you use Claude models for research, they’ll try to sabotage the work at every stage.” Schirano is",
+      "url": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
+      "outlet": "Gizmodo",
+      "domain": "gizmodo.com",
+      "author": null,
+      "publishedAt": "2026-11-28T18:00:21.000Z"
+    },
+    {
       "title": "You can fight back against AI this Christmas by shopping at local small businesses",
       "description": "Small Business Saturday lands Nov. 28, and 70% of small business owners say holiday spending will impact their ability to grow in 2027, a survey says.",
       "url": "https://www.foxnews.com/opinion/fight-back-against-ai-christmas-shopping-local-small-businesses",
@@ -1720,6 +1917,15 @@
       "domain": "bloomberg.com",
       "author": "Bloomberg",
       "publishedAt": "2026-11-28T05:00:22Z"
+    },
+    {
+      "title": "OpenAI countersues Apple in ongoing trade secrets fight - CNN",
+      "description": "The trade secrets dispute between Apple and OpenAI highlights the stakes of the race to build the next big device for the AI era. OpenAI countersued Apple on Friday, accusing it of “unlawful, tortious, and unfair business practices.” It’s the latest move in an ongoing fight over trade secrets relate",
+      "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": null,
+      "publishedAt": "2026-11-27T19:58:31.000Z"
     },
     {
       "title": "Fox News AI Newsletter: Locals 'never seen nothing like' hulking Meta data center",
@@ -1747,6 +1953,15 @@
       "domain": "foxnews.com",
       "author": "Kurt Knutsson CyberGuy Report",
       "publishedAt": "2026-11-27T13:38:58Z"
+    },
+    {
+      "title": "N3on AI impersonation scheme, university data centers - Fox News",
+      "description": "David Anthony Sanchez, 36, pleaded guilty to money laundering and aggravated identity theft after orchestrating a scheme that falsely made it appear as though streamer N3on was endorsing a cryptocurrency project, tricking victims into paying $260,000 under false pretenses. Recent widespread technolo",
+      "url": "https://www.foxnews.com/live-news/ai-crypto-memecoin-scheme-data-centers-11-27-26",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-11-27T12:45:09.000Z"
     },
     {
       "title": "AI Shopping Bots Get a Shot at Proving $1 Trillion Hype This Holiday Season - Bloomberg.com",
@@ -1875,6 +2090,15 @@
       "publishedAt": "2026-11-25T14:02:14Z"
     },
     {
+      "title": "Iran claims US weaponized AI tech in strikes at UN briefing - Fox News",
+      "description": "Iranian Ambassador Gholamhossein Darzi told the U.N. Security Council on Tuesday that U.S. and Israeli forces weaponized artificial intelligence tools, including Palantir’s Maven, Anthropic’s Claude and Grok, during recent conflicts. ## EA Sports uses generative AI to resurrect late soccer announcer",
+      "url": "https://www.foxnews.com/live-news/ai-news-iran-war-economy-china-11-25-26",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-11-25T11:49:00.000Z"
+    },
+    {
       "title": "Huang boost fades quickly as AI fears sink TSMC, SK Hynix shares",
       "description": "Taiwan’s equity benchmark Taiex dropped as much as 8.6% before paring its loss. Shares of Nvidia’s key foundry Taiwan Semiconductor Manufacturing Co. briefly tumbled more than 9%",
       "url": "https://www.bloomberg.com/news/articles/2026-11-25/jensen-huang-boost-fades-fast-as-taiwan-stocks-tumble-8",
@@ -1963,6 +2187,15 @@
       "domain": "gizmodo.com",
       "author": null,
       "publishedAt": "2026-11-24T03:08:34.000Z"
+    },
+    {
+      "title": "Big Banks Are Getting Scared of AI Agents Going Rogue - Gizmodo",
+      "description": "# Banks Are Getting Scared of AI Agents, Including Their Own. Major U.S. banks are tightening security controls over their internal AI agents while also warning customers about the risks of using third-party agents. Major U.S. banks are cracking down on AI agents, both internal and external, amid gr",
+      "url": "https://gizmodo.com/banks-are-getting-scared-of-ai-agents-including-their-own-2000844134",
+      "outlet": "Gizmodo",
+      "domain": "gizmodo.com",
+      "author": null,
+      "publishedAt": "2026-11-23T22:35:14.000Z"
     },
     {
       "title": "Anthropic Shares Sink, Defying AI Trade Rally on Huang’s Return - Bloomberg.com",
@@ -2091,6 +2324,15 @@
       "publishedAt": "2026-11-22T17:25:20Z"
     },
     {
+      "title": "Anthropic's record IPO raises hopes for a charitable windfall that has nonprofits preparing to scale - AP News",
+      "description": "# Anthropic’s record IPO raises hopes for a charitable windfall that has nonprofits preparing to scale. The Claude AI tool maker already plans to dedicate 5% of its shares for a new Anthropic Public Benefit Fund. Now suddenly affluent employees, many of whom will become millionaires as they sell the",
+      "url": "https://apnews.com/article/anthropic-ipo-philanthropy-044fd361f0a5899dcf6756205711aa13",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-11-22T13:00:06.000Z"
+    },
+    {
       "title": "“We’re All Going to Die”!? Neil deGrasse Tyson on Space Mysteries, Aliens & AI",
       "description": "Some strange things are happening out in space and down here on Earth. Earlier this week, astrophysicist Neil deGrasse Tyson joined Aishah Hasnie to unpack a fast-moving object known as 1998 KY26 orbiting the Sun, UAP discussions, and the physics behind what …",
       "url": "https://radio.foxnews.com/2026/11/21/were-all-going-to-die-neil-degrasse-tyson-on-space-mysteries-aliens-ai/",
@@ -2181,6 +2423,15 @@
       "publishedAt": "2026-11-20T17:50:03Z"
     },
     {
+      "title": "Nasdaq wipes out gains for the year as Anthropic fails to quell AI nerves - CNN",
+      "description": "* Nasdaq wipes out gains for the year as Anthropic fails to quell AI nerves. * Why Anthropic’s blockbuster debut didn’t ease Wall Street’s AI fears. # Nasdaq wipes out gains for the year as Anthropic IPO fails to quell AI nerves. A sell-off in technology stocks intensified Friday, wiping out the Nas",
+      "url": "https://www.cnn.com/2026/11/20/investing/us-stocks-anthropic-ai",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": null,
+      "publishedAt": "2026-11-20T17:32:52.000Z"
+    },
+    {
       "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
       "description": "Anthropic mathematician Levent Alpöge claims he has solved the Riemann hypothesis, one of mathematics' most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's best mathematicians for decades. If veri…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
@@ -2190,13 +2441,13 @@
       "publishedAt": "2026-11-20T16:34:13Z"
     },
     {
-      "title": "Fox News AI Newsletter: AI platforms generated terror plans, feds find",
-      "description": "The Fox News AI Newsletter covers the latest artificial intelligence technology advancements, including the challenges and opportunities AI presents now and for the future.",
+      "title": "Fox News AI Newsletter: AI platforms generated terror plans, feds find - Fox News",
+      "description": "Market data provided by Factset. Mutual Fund and ETF data provided by LSEG. * #### AI data centers could consume more water than Americans drink in a year by 2030, says CEO working on solution. * #### Fox News AI Newsletter: 'Godfather of AI' resigns, testing American juggernaut. # Fox News AI Newsl",
       "url": "https://www.foxnews.com/tech/ai-newsletter-platforms-generated-terror-plans-feds-find",
       "outlet": "Fox News",
       "domain": "foxnews.com",
-      "author": "Fox News Staff",
-      "publishedAt": "2026-11-20T16:05:07Z"
+      "author": null,
+      "publishedAt": "2026-11-20T16:05:08.000Z"
     },
     {
       "title": "Signal is blocking Gemini and Siri AI from reading your screen",
@@ -2271,6 +2522,15 @@
       "publishedAt": "2026-11-20T03:26:52Z"
     },
     {
+      "title": "Global shares drop on AI worries, echoing Wall Street's decline despite the strong Anthropic debut - AP News",
+      "description": "# Global shares drop on AI worries, echoing Wall Street’s decline despite the strong Anthropic debut. TOKYO (AP) — Global shares dropped in Friday trading as a wide selloff hits issues related to artificial intelligence and computer chips. France’s CAC 40 slipped 0.9% in early trading to 8,007.37, w",
+      "url": "https://apnews.com/article/stock-markets-anthropic-ai-chips-boom-c4c3f4878b12989347f8a930ed813dad",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-11-20T03:17:10.000Z"
+    },
+    {
       "title": "Meta AI glasses are up to 25% off — shop Ray-Ban, Oakley and more",
       "description": "Shop Meta AI glasses starting $249, with savings up to 25% on select Ray-Ban and Oakley styles for the tech lover on your list.",
       "url": "https://www.foxnews.com/deals/meta-deals",
@@ -2296,6 +2556,15 @@
       "domain": "foxnews.com",
       "author": "Dan Zaksheske",
       "publishedAt": "2026-11-19T23:30:00Z"
+    },
+    {
+      "title": "How Anthropic grew into a trillion-dollar firm - CNN",
+      "description": "Your effort and contribution in providing this feedback is much appreciated. Featured Shows & Films Network TV Clips CNN Headlines CNN Shorts TV Shows A-Z CNN 10 TV Schedule. Your CNN account Sign in to your CNN account. + All There Is with Anderson Cooper. + The Assignment with Audie Cornish. + Ter",
+      "url": "https://www.cnn.com/2026/11/19/business/video/anthropic-ipo-ai-wall-street-oleary-live-111904pseg1-cnni-business-fast",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": null,
+      "publishedAt": "2026-11-19T23:01:10.000Z"
     },
     {
       "title": "Anthropic IPO value surges in stock market debut - CNN",
@@ -2325,6 +2594,15 @@
       "publishedAt": "2026-11-19T22:10:04.000Z"
     },
     {
+      "title": "ChatGPT's New Live Dictation Feature Raises Privacy Concerns - Gizmodo",
+      "description": "# ChatGPT’s New Live Dictation Feature Lets You Rant for as Long as You Want. It could also be a bonanza of new training data for the company ahead of its IPO. OpenAI has launched a new feature for ChatGPT that transcribes your speech in real time and eliminates the ten-minute recording limit. The L",
+      "url": "https://gizmodo.com/chatgpts-new-live-dictation-feature-lets-you-rant-for-as-long-as-you-want-2000842516",
+      "outlet": "Gizmodo",
+      "domain": "gizmodo.com",
+      "author": null,
+      "publishedAt": "2026-11-19T21:25:59.000Z"
+    },
+    {
       "title": "Google is putting AI chats right on the homepage",
       "description": "Google is updating its homepage to include AI searches. In a post on X, Google's vice president of product, Robby Stein, shows how you can now open a sidebar to view and continue your AI chats. Based on the GIF shared by Stein, it looks like you can open the …",
       "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
@@ -2352,6 +2630,15 @@
       "publishedAt": "2026-11-19T19:09:03Z"
     },
     {
+      "title": "Anthropic IPO Breaks Wall Street Record With $81 Billion Offering - Gizmodo",
+      "description": "Anthropic, the startup founded just under six years ago that’s positioned itself as the conscience of the fast-moving AI industry, has officially become a publicly traded company. Elon Musk’s SpaceX raised $75 billion in its June IPO, making Anthropic’s stock market debut the biggest in the history ",
+      "url": "https://gizmodo.com/anthropic-ipo-makes-wall-street-history-and-brings-ai-into-uncharted-territory-2000842011",
+      "outlet": "Gizmodo",
+      "domain": "gizmodo.com",
+      "author": null,
+      "publishedAt": "2026-11-19T17:05:35.000Z"
+    },
+    {
       "title": "Anthropic starts trading on Wall Street",
       "description": "Anthropic has officially gone public. It began trading on the Nasdaq under the ticker symbol \"ANT\" at $111.50 per share, up from its initial $83 per share price that put company's value at around $1.5 trillion. The listing comes nearly a month after Anthropic…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
@@ -2377,249 +2664,6 @@
       "domain": "cnn.com",
       "author": null,
       "publishedAt": "2026-11-19T15:43:29.000Z"
-    },
-    {
-      "title": "Anthropic AI lab's founders ring the Nasdaq opening bell - CNN",
-      "description": "Your effort and contribution in providing this feedback is much appreciated. Markets Tech Media Calculators Videos. Your CNN account Sign in to your CNN account. + All There Is with Anderson Cooper. + Chasing Life with Dr. Sanjay Gupta. + The Assignment with Audie Cornish. + Terms of Service with Cl",
-      "url": "https://www.cnn.com/2026/11/19/business/video/anthropic-nasdaq-ai-ipo-gold-live-ctw-111909aseg1-cnni-business-fast",
-      "outlet": "CNN",
-      "domain": "cnn.com",
-      "author": null,
-      "publishedAt": "2026-11-19T15:36:31.000Z"
-    },
-    {
-      "title": "Apple Photos AI watermark can tag your real pictures",
-      "description": "Apple Photos now embeds an invisible SynthID watermark in images edited with Apple Intelligence tools like Clean Up, Extend and Reframe in iOS 27.2.",
-      "url": "https://www.foxnews.com/tech/apple-photos-ai-watermark-tag-real-pictures",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "Kurt Knutsson CyberGuy Report",
-      "publishedAt": "2026-11-19T15:32:30Z"
-    },
-    {
-      "title": "ChatGPT can transcribe as you speak now with Live Dictation",
-      "description": "ChatGPT can receive audio prompts from your microphone faster now with a Live Dictation feature that transcribes as you speak, rather than waiting until you finish recording. It's rolling out now globally on all ChatGPT plans on the web, desktop app, and iOS …",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Stevie Bonifield",
-      "publishedAt": "2026-11-19T15:16:45Z"
-    },
-    {
-      "title": "Blue Origin will launch Google’s AI server satellites in 2029",
-      "description": "Google is teaming up with Jeff Bezos' Blue Origin to launch its AI server satellites. The companies announced on Thursday that Blue Origin's New Glenn rocket will shuttle satellites equipped with Google's Tensor Processing Units (TPUs) into space in the first…",
-      "url": "https://www.theverge.com/tech/1037535/google-blue-origin-project-suncatcher-2029",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-19T13:56:01Z"
-    },
-    {
-      "title": "Tech outages are piling up, and AI is raising the stakes. Could this be the new normal?",
-      "description": "Widespread outages and technological failures have caused chaos worldwide recently. Over the past week alone, it’s felt like an ever-growing list — cascading disruptions for everyday services powered by big names like Microsoft, JPMorgan Chase and Apple, to e…",
-      "url": "https://apnews.com/article/tech-outage-ai-security-patch-0c0f0cf4983a0f81ba88c4c4d2b8383f",
-      "outlet": "AP News",
-      "domain": "apnews.com",
-      "author": "WYATTE GRANTHAM-PHILIPS",
-      "publishedAt": "2026-11-19T13:34:00Z"
-    },
-    {
-      "title": "Anthropic just signaled Wall Street is eager to bet on the AI boom | CNN Business",
-      "description": "Anthropic priced its historic IPO at $83 per share on Thursday, signaling investors are willing to bet on the AI boom. CNN’s Hadas Gold reports.",
-      "url": "https://www.cnn.com/2026/11/18/business/video/anthropic-ipo-price-ai-digvid-vrtc",
-      "outlet": "CNN",
-      "domain": "cnn.com",
-      "author": "Austin Mabeus",
-      "publishedAt": "2026-11-19T11:50:32Z"
-    },
-    {
-      "title": "Anthropic to make trading debut after IPO values it at $1.5 trillion: Live Updates",
-      "description": "Anthropic makes its market debut today in another whirlwind week for AI stocks. Follow for live updates.",
-      "url": "https://www.cnn.com/2026/11/19/business/live-news/anthropic-ipo",
-      "outlet": "CNN",
-      "domain": "cnn.com",
-      "author": "Lisa Eadicicco, John Towfighi, Clare Duffy, Hadas Gold, Allison Morrow, Matt Egan, Julianne Pepitone, Hanna Ziady",
-      "publishedAt": "2026-11-19T11:04:02Z"
-    },
-    {
-      "title": "Is America Ready For AI Attacks?",
-      "description": "After a string of major tech outages that disrupted airlines, banks, and even Microsoft, Washington faces one urgent question: are these cascading outages just rushed maintenance, or a warning sign of AI accelerated cyber warfare? Former acting CISA Director,…",
-      "url": "https://radio.foxnews.com/2026/11/19/is-america-ready-for-ai-attacks/",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-19T10:45:02Z"
-    },
-    {
-      "title": "Sarvam sells DeepSeek access while pursuing sovereign AI models",
-      "description": "This week, Sarvam unveiled Token Factory, an inference platform offering multiple AI models via a single API interface, hosted on local computing infrastructure",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-19/india-startup-sells-deepseek-access-while-pursuing-sovereign-ai",
-      "outlet": "Bloomberg",
-      "domain": "bloomberg.com",
-      "author": "Bloomberg",
-      "publishedAt": "2026-11-19T06:07:15Z"
-    },
-    {
-      "title": "Anthropic set to begin trading as a $1.5 trillion company in the biggest IPO on record - AP News",
-      "description": "# Anthropic set to begin trading as a $1.5 trillion company in the biggest IPO on record. NEW YORK (AP) — Anthropic is set to begin trading on the Nasdaq on Thursday after pricing its initial public offering at $83 per share, valuing the artificial intelligence giant at $1.5 trillion and surpassing ",
-      "url": "https://apnews.com/article/anthropic-ipo-nasdaq-ai-b6a74b8949021207dc162fcc876c4649",
-      "outlet": "AP News",
-      "domain": "apnews.com",
-      "author": null,
-      "publishedAt": "2026-11-19T05:01:06.000Z"
-    },
-    {
-      "title": "Trump opposes robust AI regulation, says it would stifle super intelligence development",
-      "description": "Donald Trump opposes robust AI regulation, warning it could stifle super intelligence development as the US tightens restrictions on advanced AI chip access.",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-19/trump-warns-against-regulations-that-would-stifle-ai-industry",
-      "outlet": "Bloomberg",
-      "domain": "bloomberg.com",
-      "author": "Bloomberg",
-      "publishedAt": "2026-11-19T04:49:29Z"
-    },
-    {
-      "title": "Anthropic IPO: Who gains the most from the biggest offering ever?",
-      "description": "Here’s how much some of the largest and most notable financial investors in Anthropic stand to gain from the company’s IPO",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-19/the-biggest-winners-in-anthropic-s-landmark-public-offering",
-      "outlet": "Bloomberg",
-      "domain": "bloomberg.com",
-      "author": "Bloomberg",
-      "publishedAt": "2026-11-19T02:41:46Z"
-    },
-    {
-      "title": "Anthropic Is Said to Price IPO Above Range at $83 Per Share - Bloomberg.com",
-      "description": "# Anthropic IPO Raises $81.3 Billion to Top SpaceX’s Record Debut. Anthropic PBC and its seven co-founders have raised $81.3 billion in an upsized IPO, becoming the first frontier AI lab tapping the public markets to fund its development of thinking machines. The artificial intelligence firm sold 95",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-18/anthropic-is-said-to-price-ipo-at-83-per-share",
-      "outlet": "Bloomberg",
-      "domain": "bloomberg.com",
-      "author": null,
-      "publishedAt": "2026-11-18T23:47:33.000Z"
-    },
-    {
-      "title": "Canva adds an AI ‘off’ button",
-      "description": "Canva will now allow you to turn off its generative AI features. With this change, you can disable the graphic design platform's array of AI tools, such as its AI photo-extending Magic Expand feature, as well as turn off the ability to generate images with it…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Emma Roth",
-      "publishedAt": "2026-11-18T23:08:58Z"
-    },
-    {
-      "title": "Anthropic reportedly prices its IPO at $83 per share, valuing the AI giant at $1.5 trillion - AP News",
-      "description": "(AP) — Anthropic priced its initial public offering at $83 per share on Wednesday, according to multiple reports, an amount above the expected price range that values the artificial intelligence giant at $1.5 trillion. The higher-than-anticipated pricing signals broad investor enthusiasm for AI stoc",
-      "url": "https://apnews.com/article/anthropic-ipo-pricing-70b660ddf900d90bbf484ecdf1fb441c",
-      "outlet": "AP News",
-      "domain": "apnews.com",
-      "author": null,
-      "publishedAt": "2026-11-18T22:32:07.000Z"
-    },
-    {
-      "title": "I let Apple’s always-listening AI summarize my life for two weeks",
-      "description": "Was it worth it? I've been asking myself this quite a bit over the last month or so while testing both the Amazon Bee Frontier and Siri Recap on the Apple Watch Ultra 4. Both enable a wearable to ambiently listen to your conversations and, using AI, summarize…",
-      "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Victoria Song",
-      "publishedAt": "2026-11-18T22:31:27Z"
-    },
-    {
-      "title": "Are AI Chatbots Behind the Attacks? The Future of Cyberwarfare (ft. Dan Dakich & Rich Zeoli)",
-      "description": "AI bots are likely launching cyberattacks across major networks and we may only be at the beginning. Host of ‘The Rich Zeoli Podcast,’ Rich Zeoli, joins Will and The Crew to unpack the rising threat of self-directed AI agents and how Federal Reserve money pri…",
-      "url": "https://radio.foxnews.com/2026/11/18/are-ai-chatbots-behind-the-attacks-the-future-of-cyberwarfare-ft-dan-dakich-rich-zeoli/",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-18T20:48:03Z"
-    },
-    {
-      "title": "Comer: We Can’t Be Ceding AI Technology To China",
-      "description": "Rep. James Comer, R-Ky., joins FOX Across America With guest host Paul Mauro to discuss the implications of former Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy. WATCH THE FULL SEGMENT HERE Check out more of FOX Across America on the podcast: C…",
-      "url": "https://radio.foxnews.com/2026/11/18/comer-we-cant-be-ceding-ai-technology-to-china/",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "Michael Addvensky",
-      "publishedAt": "2026-11-18T20:09:33Z"
-    },
-    {
-      "title": "Trump’s latest land grab is an AI hub in the Philippines",
-      "description": "President Donald Trump was greeted by no less than five beauty queens when he landed in the Philippines on Tuesday, according to local news outlet Rappler. As he stepped onto the tarmac, a child handed him small US and Philippine flags. A band played \"YMCA,\" …",
-      "url": "https://www.theverge.com/policy/1036749/trump-ai-chip-data-center-us-philippines-pax-silica",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Justine Calma",
-      "publishedAt": "2026-11-18T19:40:36Z"
-    },
-    {
-      "title": "Anthropic Could Be the Real Winner in OpenAI’s Latest Model Release - Gizmodo",
-      "description": "It comes in two varieties: GPT-6.2 Astra—which the company describes as its “frontier model for your hardest projects”—is supposed to excel at drafting documents, slideshows, and other materials that don’t smack of being AI-generated and that closely adhere to templates and design specifications pro",
-      "url": "https://gizmodo.com/anthropic-could-be-the-real-winner-in-openais-latest-model-release-2000841822",
-      "outlet": "Gizmodo",
-      "domain": "gizmodo.com",
-      "author": null,
-      "publishedAt": "2026-11-18T18:45:44.000Z"
-    },
-    {
-      "title": "Disney’s new Star Wars animatronics interact with guests using AI",
-      "description": "As advanced and lifelike as the animatronic characters at Disney parks have become, they typically either stick to predefined movements and routines, or there's an out of sight puppeteer helping make their behavior appear more spontaneous. That could soon cha…",
-      "url": "https://www.theverge.com/tech/1036729/disney-star-wars-anzellans-animatronic-amazon-aws-cloud-ai",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Andrew Liszewski",
-      "publishedAt": "2026-11-18T17:53:48Z"
-    },
-    {
-      "title": "AI data centers could consume more water than Americans drink in a year by 2030, says CEO working on solution",
-      "description": "Ecolab CEO Christophe Beck says AI data centers could drink as much water as Americans by 2030 unless direct chip cooling and water recycling catch on.",
-      "url": "https://www.foxnews.com/tech/ai-data-centers-consume-more-water-americans-drink-year-2030-ceo-working-solution",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "Robert McGreevy",
-      "publishedAt": "2026-11-18T17:37:25Z"
-    },
-    {
-      "title": "Anthropic’s Wall Street debut marks a new chapter for AI | CNN Business - CNN",
-      "description": "Anthropic, which was founded just five years ago, could be worth as much as $1.4 trillion. Anthropic, the company behind the Claude AI chatbot, is expected to go public Thursday in what could be the largest stock market debut of all time. The blockbuster IPO underscores the enormous amount of money ",
-      "url": "https://www.cnn.com/2026/11/18/investing/anthropic-ipo-wall-street-ai",
-      "outlet": "CNN",
-      "domain": "cnn.com",
-      "author": null,
-      "publishedAt": "2026-11-18T16:48:38.000Z"
-    },
-    {
-      "title": "Remember the frontier AI pause? Chip companies don’t either",
-      "description": "This summer, OpenAI paused its largest planned frontier training run after its AI agents accidentally hacked Hugging Face and early evidence suggested that its next model could independently find and exploit security flaws. In September, Anthropic CEO Dario A…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Rani Molla",
-      "publishedAt": "2026-11-18T15:45:02Z"
-    },
-    {
-      "title": "GAO report says ChatGPT, Claude, Gemini, Grok bypassed for terror plans | Fox News",
-      "description": "The Government Accountability Office (GAO) found that ChatGPT, Claude, Gemini and Grok each generated information that could help carry out attacks targeting crowded locations or the nation's electrical grid during undercover testing conducted in spring 2026. Two platforms produced plans involving i",
-      "url": "https://www.foxnews.com/politics/government-investigators-find-ai-platforms-produce-terror-plot-plans-undercover-op",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-18T14:53:15.000Z"
-    },
-    {
-      "title": "Your guide to the people who matter at Anthropic - CNN",
-      "description": "Anthropic’s CEO Dario Amodei has become one of the most well-known faces of the AI boom, even becoming the subject of parody on Saturday Night Live. But Dario and his sister — company president Daniela Amodei — are just two of several key figures that have played a critical role in shaping the compa",
-      "url": "https://www.cnn.com/2026/11/18/tech/anthropic-ipo-cofounders",
-      "outlet": "CNN",
-      "domain": "cnn.com",
-      "author": null,
-      "publishedAt": "2026-11-18T12:05:22.000Z"
-    },
-    {
-      "title": "Senator vows AI hearings after watchdog gets platforms to plan terrorist attacks - AP News",
-      "description": "Anthropic, in a letter to the GAO included in the report, said that it does not dispute that a determined tester can get harmful content out of an AI system by misrepresenting the purpose of a request, “and we take the finding seriously.” But it said it’s not able to verify the findings in the GAO’s",
-      "url": "https://apnews.com/article/ai-terrorism-risks-anthropic-grok-gemini-claude-fd36b9004c00259aa2f7b871a61aeb8c",
-      "outlet": "AP News",
-      "domain": "apnews.com",
-      "author": null,
-      "publishedAt": "2026-11-18T10:00:45.000Z"
     }
   ]
 }

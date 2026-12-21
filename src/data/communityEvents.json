@@ -1,73 +1,9 @@
 {
-  "updatedAt": "2026-12-19T15:39:13.165Z",
+  "updatedAt": "2026-12-21T19:59:57.240Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Glendale | Claude Workshop",
-          "start": "2026-12-19T19:00:00Z",
-          "allDay": false,
-          "city": "Glendale",
-          "address": null,
-          "url": "https://luma.com/claude-v44z"
-        },
-        {
-          "title": "Mumbai | Claude Game House: Meetup",
-          "start": "2026-12-20T03:30:00Z",
-          "allDay": false,
-          "city": "Mumbai",
-          "address": null,
-          "url": "https://luma.com/claude-gamemeetup"
-        },
-        {
-          "title": "Kurume | Claude Code Workshop",
-          "start": "2026-12-20T04:30:00Z",
-          "allDay": false,
-          "city": "Kurume",
-          "address": "Kurume City Plaza, Small Meeting Rooms 1+2, 8-1 Mutsumon-machi, Kurume, Fukuoka 830-0031, Japan",
-          "url": "https://luma.com/claude-eb5q"
-        },
-        {
-          "title": "Yamaguchi | Claude × 医療・ヘルスケア 入門Workshop",
-          "start": "2026-12-20T05:00:00Z",
-          "allDay": false,
-          "city": "Yamaguchi",
-          "address": "YIC Studio, 2-24 Ogōrikoganemachi, Yamaguchi, 754-0021, Japan",
-          "url": "https://luma.com/claude-68j2"
-        },
-        {
-          "title": "Mumbai | Claude Game House: Build Day",
-          "start": "2026-12-20T07:30:00Z",
-          "allDay": false,
-          "city": "Mumbai",
-          "address": null,
-          "url": "https://luma.com/claude-gaming"
-        },
-        {
-          "title": "Los Angeles | Claude for Social Media",
-          "start": "2026-12-20T17:00:00Z",
-          "allDay": false,
-          "city": "Los Angeles",
-          "address": "The KINN, 150 Horizon Ave, Venice, CA 90291, USA",
-          "url": "https://luma.com/claude-g9qa"
-        },
-        {
-          "title": "Tokyo | Claude Workshop",
-          "start": "2026-12-21T10:00:00Z",
-          "allDay": false,
-          "city": "Tokyo",
-          "address": null,
-          "url": "https://luma.com/claude-1vz4"
-        },
-        {
-          "title": "Tel Aviv | Claude Meetup: The Human in the Design Loop",
-          "start": "2026-12-21T16:00:00Z",
-          "allDay": false,
-          "city": "Tel Aviv",
-          "address": null,
-          "url": "https://luma.com/claude-wizx"
-        },
         {
           "title": "Year-End Claude RWD Quant Celebration",
           "start": "2026-12-21T22:00:00Z",
@@ -75,14 +11,6 @@
           "city": null,
           "address": "Edge Studio Voice Over, 115 W 45th St Floor 8, New York, NY 10036, USA",
           "url": "https://luma.com/claude-9b23"
-        },
-        {
-          "title": "Budapest | Claude Meetup for Everyone :: In Person Christmas Edition",
-          "start": "2026-12-22T08:30:00Z",
-          "allDay": false,
-          "city": "Budapest",
-          "address": "Nor/ma Grand, Budapest, Margit körút 75-87, 1024 Hungary",
-          "url": "https://luma.com/claude-ufc4"
         },
         {
           "title": "Miami | Claude & Coffee with We Create and Dreamaker",
@@ -165,12 +93,28 @@
           "url": "https://luma.com/claude-taipei-13"
         },
         {
+          "title": "Istanbul | Claude Build Day: Game",
+          "start": "2026-12-26T10:00:00Z",
+          "allDay": false,
+          "city": "Istanbul",
+          "address": "StartGate, Maslak, Eski Büyükdere Cd. No:21, 34485 Sarıyer/İstanbul, Türkiye",
+          "url": "https://luma.com/claude-ekk6"
+        },
+        {
           "title": "Bhopal | Claude Code Workshop",
           "start": "2026-12-27T12:00:00Z",
           "allDay": false,
           "city": "Bhopal",
           "address": null,
           "url": "https://luma.com/claude-27q4"
+        },
+        {
+          "title": "Taipei | Claude Meetup Year End Party",
+          "start": "2026-12-30T10:30:00Z",
+          "allDay": false,
+          "city": "Taipei",
+          "address": null,
+          "url": "https://luma.com/claude-u287"
         },
         {
           "title": "Claude Community Bhopal - Year End Meetup",
@@ -195,6 +139,14 @@
           "city": "Boston",
           "address": "Microsoft New England Research and Development Center, 1 Memorial Dr, Cambridge, MA 02142, USA",
           "url": "https://luma.com/claude-njf8"
+        },
+        {
+          "title": "Las Vegas | Beginner Claude Workshop for Small Business",
+          "start": "2027-01-13T01:30:00Z",
+          "allDay": false,
+          "city": "Las Vegas",
+          "address": null,
+          "url": "https://luma.com/claude-qm28"
         },
         {
           "title": "Düsseldorf | Build Your Content Machine with Claude Code – AI & KI-Workshop",

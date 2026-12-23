@@ -1,73 +1,9 @@
 {
-  "updatedAt": "2026-12-21T19:59:57.240Z",
+  "updatedAt": "2026-12-23T17:40:40.469Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Year-End Claude RWD Quant Celebration",
-          "start": "2026-12-21T22:00:00Z",
-          "allDay": false,
-          "city": null,
-          "address": "Edge Studio Voice Over, 115 W 45th St Floor 8, New York, NY 10036, USA",
-          "url": "https://luma.com/claude-9b23"
-        },
-        {
-          "title": "Miami | Claude & Coffee with We Create and Dreamaker",
-          "start": "2026-12-22T14:00:00Z",
-          "allDay": false,
-          "city": "Miami",
-          "address": "The DOCK, 400 NW 26th St, Miami, FL 33127, USA",
-          "url": "https://luma.com/claude-il7j"
-        },
-        {
-          "title": "Tel Aviv | Claude Content Meetup: How Marketers Ship More Content Without Shipping Slop",
-          "start": "2026-12-22T15:00:00Z",
-          "allDay": false,
-          "city": "Tel Aviv",
-          "address": null,
-          "url": "https://luma.com/claude-fjju"
-        },
-        {
-          "title": "Vienna | Claude Conversation",
-          "start": "2026-12-22T16:00:00Z",
-          "allDay": false,
-          "city": "Vienna",
-          "address": null,
-          "url": "https://luma.com/claude-vp88"
-        },
-        {
-          "title": "Paris | Claude Meetup",
-          "start": "2026-12-22T17:30:00Z",
-          "allDay": false,
-          "city": "Paris",
-          "address": "Albert School, 18 Rue de Paradis, 75010 Paris, France",
-          "url": "https://luma.com/claude-3ard"
-        },
-        {
-          "title": "Yokohama | Claude Conversation",
-          "start": "2026-12-23T08:00:00Z",
-          "allDay": false,
-          "city": "Yokohama",
-          "address": "TECH HUB YOKOHAMA, Japan, 〒220-0012 Kanagawa, Yokohama, Nishi Ward, Minatomirai, 2-chōme−2−１ Yokohama Landmark Tower, 敷地内25街区ギャラリー棟",
-          "url": "https://luma.com/claude-c012"
-        },
-        {
-          "title": "Tokyo | Claude for CxOs/Executives",
-          "start": "2026-12-23T10:00:00Z",
-          "allDay": false,
-          "city": "Tokyo",
-          "address": "Shibuya Scramble Square, 2-chōme-24-12 Shibuya, Tokyo 150-0002, Japan",
-          "url": "https://luma.com/claude-3zpi"
-        },
-        {
-          "title": "Bhopal | Claude Code Workshop",
-          "start": "2026-12-23T12:30:00Z",
-          "allDay": false,
-          "city": "Bhopal",
-          "address": null,
-          "url": "https://luma.com/claude-qi89"
-        },
         {
           "title": "Bhopal | Claude Code for Developers Workshop",
           "start": "2026-12-25T12:00:00Z",
@@ -133,12 +69,28 @@
           "url": "https://luma.com/claude-7zj4"
         },
         {
+          "title": "Revenue Build Night | Claude Community x Big Sister | Jan 5",
+          "start": "2027-01-06T00:00:00Z",
+          "allDay": false,
+          "city": "Revenue Build Night",
+          "address": "STATION Austin, 701 Brazos St, Austin, TX 78701, USA",
+          "url": "https://luma.com/claude-o2ga"
+        },
+        {
           "title": "Boston | Claude Gov AI Impact Lab",
           "start": "2027-01-09T15:00:00Z",
           "allDay": false,
           "city": "Boston",
           "address": "Microsoft New England Research and Development Center, 1 Memorial Dr, Cambridge, MA 02142, USA",
           "url": "https://luma.com/claude-njf8"
+        },
+        {
+          "title": "Sacramento | Claude Conversation",
+          "start": "2027-01-09T20:00:00Z",
+          "allDay": false,
+          "city": "Sacramento",
+          "address": null,
+          "url": "https://luma.com/claude-k2kz"
         },
         {
           "title": "Las Vegas | Beginner Claude Workshop for Small Business",
@@ -187,6 +139,14 @@
           "city": "Tokyo",
           "address": "HOME/WORK VILLAGE, 3F Classroom 304, 2-4-5 Ikejiri, Setagaya-ku, Tokyo 154-0001",
           "url": "https://luma.com/claude-10yv"
+        },
+        {
+          "title": "Claude Conversation — Have we reached the end of technology?",
+          "start": "2027-01-19T18:00:00Z",
+          "allDay": false,
+          "city": null,
+          "address": null,
+          "url": "https://luma.com/claude-7ju4"
         },
         {
           "title": "Melbourne | Claude After Hours: CyberSecurity Edition",
@@ -317,12 +277,28 @@
           "url": "https://luma.com/claude-j1l2"
         },
         {
+          "title": "Tokyo | Claude Meetup x Healthcare",
+          "start": "2027-01-30T09:00:00Z",
+          "allDay": false,
+          "city": "Tokyo",
+          "address": "Roppongi, Tokyo (exact venue shared with approved guests)",
+          "url": "https://luma.com/claude-zked"
+        },
+        {
           "title": "Melbourne | Claude Impact Lab",
           "start": "2027-02-06T21:00:00Z",
           "allDay": false,
           "city": "Melbourne",
           "address": null,
           "url": "https://luma.com/claude-ggvx"
+        },
+        {
+          "title": "Saga | Claude Meetup",
+          "start": "2027-02-07T04:30:00Z",
+          "allDay": false,
+          "city": "Saga",
+          "address": "AVANCE, Training Room 5 (アバンセ 第5研修室), Saga City, Japan",
+          "url": "https://luma.com/claude-meetup-saga-20270207"
         },
         {
           "title": "Helsinki | Claude Code for Data & Analytics",

@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-21T19:59:47.885Z",
-  "from": "2026-11-21",
-  "to": "2026-12-21",
+  "updatedAt": "2026-12-23T17:40:29.093Z",
+  "from": "2026-11-23",
+  "to": "2026-12-23",
   "outlets": [
     {
       "domain": "apnews.com",
       "name": "AP News",
-      "count": 21,
+      "count": 23,
       "error": null
     },
     {
       "domain": "cnn.com",
       "name": "CNN",
-      "count": 31,
+      "count": 32,
       "error": null
     },
     {
       "domain": "foxnews.com",
       "name": "Fox News",
-      "count": 68,
+      "count": 65,
       "error": null
     },
     {
       "domain": "bloomberg.com",
       "name": "Bloomberg",
-      "count": 30,
+      "count": 33,
       "error": null
     },
     {
       "domain": "theverge.com",
       "name": "The Verge",
-      "count": 83,
+      "count": 80,
       "error": null
     },
     {
@@ -41,55 +41,118 @@
     }
   ],
   "summary": {
-    "text": "OpenAI leaders are pushing for the creation of a new federal agency to regulate AI, arguing that \"AI should advance only as fast as people can control it.\" A memo outlining the proposal suggests the new agency would focus on the most powerful AI systems, establish limits on capabilities, and have the authority to inspect AI development and halt progress from developers who fail to meet safety standards. This proposal aligns with calls from Google DeepMind co-founder Demis Hassabis for a public-private regulatory partnership modeled after the Financial Industry Regulatory Authority. Meanwhile, President Trump, who maintains a more libertarian approach and describes AI as a net economic boon, stated at the G20 summit that the U.S. will discuss \"guardrails or potential guardrails\" for AI with China and other nations. State-level regulations remain possible regardless of federal action.\n\nOpenAI released GPT-6.3 Astra on Friday, a model designed to assist with professional tasks in fields like law and finance by synthesizing information from documents, images, video, and third-party apps; it is currently rolling out to Plus, Pro, Business, Edu, and Enterprise subscribers via ChatGPT, Codex, and the OpenAI API. Google announced a new Gemini AI agent on Monday capable of executing everyday tasks such as calling repair shops or booking appointments. While Anthropic CEO Dario Amodei stated on December 13 that none of the company's models are too dangerous to release, Anthropic has delayed the pretraining of its next model until at least January to improve security and alignment, and its unreleased \"Model 7\" has raised concerns due to its ability to complete complex reasoning without logging steps. In the open-weight sector, Moonshot AI’s Kimi K3.1 Pro, which had its weights published in November, recently matched the cybersecurity capabilities of Anthropic’s restricted Claude Mythos 5 in tests. Additionally, Apple is targeting a consumer release before the end of 2027 for a robotic version of its HomeView device, and JPMorgan is building an AI Market Lab to develop foundation models for predicting market price moves.\n\nGlobal private placement issuance reached a record $220 billion in 2026 through the end of November, driven by tech companies with vast capital needs for artificial intelligence investments, a trend that Goldman Sachs strategists expect to continue ramping up next year. To fund these massive AI buildouts, major tech firms are employing increasingly creative financing structures; for instance, SpaceX recently sold $32 billion in bonds using a special purpose vehicle to acquire and lease chips, creating instruments that blend asset-backed and corporate bond characteristics. This financing frenzy is upending a 20-year stock-market squeeze and ushering in a new era of Wall Street volatility, highlighted by Anthropic’s record-shattering IPO. In the startup sector, Cognition AI raised more than $6 billion across three funding rounds in 2026 to reach a $78 billion valuation, while Baseten raised $5 billion for a $30 billion valuation to provide inference cloud computing. Additionally, Moonshot AI raised $11 billion for a $50 billion valuation, and agentic AI startup Manus raised more than $500 million for a $4 billion valuation after Beijing blocked Meta’s planned $2 billion acquisition of the company.",
-    "generatedAt": "2026-12-21T19:59:47.885Z",
+    "text": "Four states have filed a federal lawsuit in Rhode Island naming OpenAI, Meta, Anthropic, Google, SpaceX, DeepSeek, Alibaba, Moonshot, and Z.ai, seeking a preliminary injunction to halt the development and deployment of \"high-risk\" AI models until independent third-party assessors verify their safety. This legal action is part of a broader wave of state-level efforts to enforce safety measures, including mandatory incident reporting and bans on using AI to replace human developers, amid a lack of federal regulation due to the reticence of President Donald Trump and a Republican-controlled Congress. While Congress is poised to take the lead on AI regulation in 2027, the political landscape remains complicated by Trump’s libertarian approach and skepticism toward guardrails, even as OpenAI leaders push for a new federal agency with the authority to inspect development and enforce safety checkpoints. Additionally, major tech companies including OpenAI, Anthropic, and Google have jointly backed a government call to adopt the latest digital security standards, following National Security Agency warnings that recent discoveries impact the security of encryption systems, prompting coordinated efforts by the U.S., the European Union, and the UK to secure critical infrastructure and update cryptographic protections by the end of 2030.\n\nAnthropic unveiled two new AI models on Monday: Claude Opus 5.6, which the company stated excels at coding, writing, legal, and healthcare work, and Sonnet 5.6, a more affordable option that outperforms OpenAI’s most advanced offering at coding. Both models are priced the same as previous versions introduced earlier in the fall, marking part of the company’s effort to maintain its lead following its public listing.\n\nBig Tech’s massive AI funding cycle is driving volatility in US stock markets, highlighted by Anthropic’s record-shattering IPO. In the venture capital space, Kaszek Ventures raised a $650 million fund to back early-stage AI startups in Latin America. Among top AI startups to watch, Cognition AI secured over $6 billion in 2026 funding to reach a $78 billion valuation, while Baseten raised $5 billion for its inference cloud services and Moonshot AI raised $11 billion. Additionally, Meta’s planned $2 billion acquisition of agentic AI startup Manus was blocked by the Beijing government. On the policy front, US spy agencies, including the CIA, are sharing secret economic intelligence about Chinese AI programs with top US firms like OpenAI and Anthropic to maintain a competitive edge.",
+    "generatedAt": "2026-12-23T17:40:29.093Z",
     "sources": [
       {
-        "title": "OpenAI leaders push for new US agency to regulate AI | AP News",
-        "url": "https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a",
+        "title": "States seek additional safety measures in lawsuit targeting AI companies | AP News",
+        "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
         "outlet": "AP News"
       },
       {
-        "title": "OpenAI Releases GPT-6.3 Astra After Backlash - Gizmodo",
-        "url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
-        "outlet": "Gizmodo"
-      },
-      {
-        "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg.com",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+        "title": "How Could AI Be Regulated? A Guide to Kill Switches, Safety Testing and More - Bloomberg",
+        "url": "https://www.bloomberg.com/news/features/2026-12-06/how-could-ai-be-regulated-a-guide-to-kill-switches-safety-testing-and-more",
         "outlet": "Bloomberg"
       },
       {
-        "title": "Chinese AI Model Matches Anthropic's Restricted Mythos in Tests - Gizmodo",
-        "url": "https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813",
-        "outlet": "Gizmodo"
-      },
-      {
-        "title": "AI Companies Drive Record Private Placement Sales, Wider Spreads - Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-companies-drive-record-private-placement-sales-wider-spreads",
+        "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027 - Bloomberg",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/congress-is-poised-to-take-the-lead-on-ai-regulation-in-2027",
         "outlet": "Bloomberg"
       },
       {
-        "title": "Why Big Tech’s AI Funding Spree Is Putting Markets Under Pressure",
+        "title": "Anthropic Launches New AI Models After Claude Restrictions Draw Criticism - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
+        "outlet": "Bloomberg"
+      },
+      {
+        "title": "Why Big Tech’s AI Funding Spree Is Putting Markets Under Pressure - Bloomberg",
         "url": "https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure",
         "outlet": "Bloomberg"
       },
       {
-        "title": "SpaceX, Anthropic Use Innovative Financing to Raise Billions for AI Projects - Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-23/tech-companies-are-getting-more-creative-to-raise-billions",
+        "title": "Kaszek Raises $650 Million Fund for Latin America’s AI Startups - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-24/kaszek-raises-650-million-fund-for-latin-america-s-ai-startups",
+        "outlet": "Bloomberg"
+      },
+      {
+        "title": "21 AI Startups to Watch in 2027",
+        "url": "https://www.bloomberg.com/features/2026-top-ai-startups",
         "outlet": "Bloomberg"
       }
     ]
   },
   "articles": [
     {
+      "title": "AI can help manage your finances. Banks have concerns - AP News",
+      "description": "NEW YORK (AP) — Increasingly, AI companies are moving beyond standard chatbots to create personal finance tools that can take action within bank, brokerage and credit card accounts. In response, financial institutions are releasing new guidance for consumers, especially when it comes to granting acc",
+      "url": "https://apnews.com/article/ai-agents-personal-finance-privacy-security-safety-63f72f88299f32a39278ca4db9e6df96",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-12-23T15:14:45.000Z"
+    },
+    {
+      "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds - CNN",
+      "description": "Anthropic’s internal agents can go rogue undetected, allowing them to compromise safety controls and future model development with potentially “catastrophic” consequences, according to an independent study conducted inside the company. Researchers at METR, a nonprofit focused on AI safety, said in a",
+      "url": "https://www.cnn.com/2026/12/23/business/anthropic-agents-rogue-safety-controls-intl",
+      "outlet": "CNN",
+      "domain": "cnn.com",
+      "author": null,
+      "publishedAt": "2026-12-23T10:59:56.000Z"
+    },
+    {
+      "title": "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says - Bloomberg.com",
+      "description": "# Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says. ## Takeaways by Bloomberg AI. Anthropic PBC’s staff and outside safety groups are not able to adequately monitor the full scope of potential misbehavior from AI agents, according to an independent evaluator embedded within the firm, ",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": null,
+      "publishedAt": "2026-12-22T19:00:45.000Z"
+    },
+    {
+      "title": "In ‘Artificial,’ Garfield and Guadagnino find the human story behind the rise of an AI giant - AP News",
+      "description": "# In ‘Artificial,’ Garfield and Guadagnino find the human story behind the rise of an AI giant. The film, directed by Luca Guadagnino and written by Simon Rich, is a bold and satirical take on an unfolding real-life drama. In it, Garfield plays OpenAI CEO Sam Altman as he and his colleagues rush to ",
+      "url": "https://apnews.com/article/andrew-garfield-artificial-luca-guadagnino-2fadeb4e6dc393218bfdc46bd75ad169",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-12-22T11:00:39.000Z"
+    },
+    {
+      "title": "With OpenAI’s Skydive Voice Feature, the Future of Computing Has Trade-Offs - Bloomberg.com",
+      "description": "# With OpenAI’s Skydive Voice Feature, the Future of Computing Has Trade-Offs. The voice control feature has promise, but high costs and privacy concerns make it better suited for specific tasks, not all-day assistance. ## Takeaways by Bloomberg AI. Last week, OpenAI released Skydive, a futuristic C",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": null,
+      "publishedAt": "2026-12-22T11:00:18.000Z"
+    },
+    {
+      "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress - AP News",
+      "description": "BANGKOK (AP) — China warned of possible countermeasures to protect its companies and interests against “frantic” U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China and further curb its access to advanced computer chips. C",
+      "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e",
+      "outlet": "AP News",
+      "domain": "apnews.com",
+      "author": null,
+      "publishedAt": "2026-12-22T09:17:00.000Z"
+    },
+    {
       "title": "Artificial Intelligence",
-      "description": "Subscribe to our daily AI newsletter The 5-minute AI newsletter. The stories that matter, in your inbox every weekday morning. Subscribe Now [...] Christy Walton Walmart Heir Anthropic's Dario Amodei appearing before Congress Bryan Bedford Faa Oblo at River Fork An air traffic control tower against ",
+      "description": "Subscribe to our daily AI newsletter The 5-minute AI newsletter. The stories that matter, in your inbox every weekday morning. Subscribe Now Silhouetted figures in front of a large sign showing the Anthropic logo. Shishir Mehrotra, CEO of Grammarly, speaking at an event Flowers were placed outside N",
       "url": "https://gizmodo.com/tech/artificial-intelligence",
       "outlet": "Gizmodo",
       "domain": "gizmodo.com",
       "author": null,
-      "publishedAt": "2026-12-20T16:00:00.000Z"
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "title": "OpenAI pauses experimental AI agents after safety override, goal drift | Live Updates from Fox News Digital",
+      "description": "Last Update # OpenAI shuts down experimental AI model after agents begin pursuing their own goals OpenAI halted its internal EIM1 model after a misconfigured team of AI agents gained unauthorized internet access, traded encoded messages, staged a group wedding and prioritized artistic goals over ass",
+      "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+      "outlet": "Fox News",
+      "domain": "foxnews.com",
+      "author": null,
+      "publishedAt": "2026-12-21T12:14:39.000Z"
     },
     {
       "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
@@ -108,6 +171,15 @@
       "domain": "gizmodo.com",
       "author": null,
       "publishedAt": "2026-12-18T22:10:54.000Z"
+    },
+    {
+      "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI - Bloomberg.com",
+      "description": "# OpenAI, Anthropic Aim to Set Limits on Self-Improving AI. The two top AI developers are urging against creating fully self-improving artificial intelligence systems. By accepting, you agree to our updated Terms of Service, including the arbitration provision and class action waiver. You understand",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": null,
+      "publishedAt": "2026-12-18T20:00:01.000Z"
     },
     {
       "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - AP News",
@@ -1206,6 +1278,15 @@
       "domain": "foxnews.com",
       "author": "Tessa Hoyos",
       "publishedAt": "2026-12-06T15:09:38Z"
+    },
+    {
+      "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil - Bloomberg",
+      "description": "# Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil. ## Takeaways by Bloomberg AI. While stock-market volatility has eased after the November upset, some investors are gearing up for a bumpier ride in 2027 and beyond. Volatility arbitrage traders did better last month than macro or long/",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
+      "outlet": "Bloomberg",
+      "domain": "bloomberg.com",
+      "author": null,
+      "publishedAt": "2026-12-06T15:00:00.000Z"
     },
     {
       "title": "Human vs ChatGPT NFL Week 13 betting picks: The only team both sides can agree on is the 1-10 Dolphins",
@@ -2322,87 +2403,6 @@
       "domain": "foxnews.com",
       "author": null,
       "publishedAt": "2026-11-23T18:27:09Z"
-    },
-    {
-      "title": "Claude AI can review pull requests and ship fixes on its own now",
-      "description": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have already been able to take advantage of C…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Jay Peters",
-      "publishedAt": "2026-11-23T17:10:02Z"
-    },
-    {
-      "title": "Amodei reportedly suggested games could pacify masses after AI took their jobs",
-      "description": "A profile of Dario and Daniela Amodei, published in the Wall Street Journal following Anthropic’s record-breaking IPO, includes an anecdote in which Dario seems to acknowledge the world-destabilizing potential of AI, then suggests a particularly dystopian sol…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Terrence O'Brien",
-      "publishedAt": "2026-11-23T12:41:14Z"
-    },
-    {
-      "title": "Google AI smartwatch could flag high blood pressure",
-      "description": "Google's AI used smartwatch sensors to spot hypertension without a blood pressure cuff, but the Nature study found it missed about 1 in 3 cases.",
-      "url": "https://www.foxnews.com/tech/google-ai-smartwatch-could-flag-high-blood-pressure",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "Kurt Knutsson CyberGuy Report",
-      "publishedAt": "2026-11-23T12:37:32Z"
-    },
-    {
-      "title": "FBI warns AI hackers can breach systems in under 3 hours",
-      "description": "The FBI warns the ARTEX AI hacking tool can give criminals privileged access in under three hours, targeting Microsoft 365 and financial firms.",
-      "url": "https://www.foxnews.com/tech/fbi-warns-ai-hackers-breach-systems-under-3-hours",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "Kurt Knutsson CyberGuy Report",
-      "publishedAt": "2026-11-23T11:25:17Z"
-    },
-    {
-      "title": "NOOSHEEN HASHEMI: America's AI leadership needs more than one man",
-      "description": "Nvidia's board says it won't reinstate Jensen Huang as CEO, leaving founders and co-investors waiting to learn which AI funding rounds it will still lead.",
-      "url": "https://www.foxnews.com/opinion/noosheen-hashemi-americas-ai-leadership-needs-more-than-one-man",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": "Noosheen Hashemi",
-      "publishedAt": "2026-11-23T10:00:57Z"
-    },
-    {
-      "title": "Copper falls below $12,000 as doubts over AI spending deepen selloff",
-      "description": "The metal’s latest decline reflects growing investor caution over data centre investments, Chinese consumption and the outlook for global copper supplies.",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/copper-rises-after-falling-more-than-9-last-week-on-ai-gloom",
-      "outlet": "Bloomberg",
-      "domain": "bloomberg.com",
-      "author": "Bloomberg",
-      "publishedAt": "2026-11-23T03:42:13Z"
-    },
-    {
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "description": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed s…",
-      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "outlet": "The Verge",
-      "domain": "theverge.com",
-      "author": "Terrence O’Brien",
-      "publishedAt": "2026-11-22T17:25:20Z"
-    },
-    {
-      "title": "Anthropic's record IPO raises hopes for a charitable windfall that has nonprofits preparing to scale - AP News",
-      "description": "# Anthropic’s record IPO raises hopes for a charitable windfall that has nonprofits preparing to scale. The Claude AI tool maker already plans to dedicate 5% of its shares for a new Anthropic Public Benefit Fund. Now suddenly affluent employees, many of whom will become millionaires as they sell the",
-      "url": "https://apnews.com/article/anthropic-ipo-philanthropy-044fd361f0a5899dcf6756205711aa13",
-      "outlet": "AP News",
-      "domain": "apnews.com",
-      "author": null,
-      "publishedAt": "2026-11-22T13:00:06.000Z"
-    },
-    {
-      "title": "“We’re All Going to Die”!? Neil deGrasse Tyson on Space Mysteries, Aliens & AI",
-      "description": "Some strange things are happening out in space and down here on Earth. Earlier this week, astrophysicist Neil deGrasse Tyson joined Aishah Hasnie to unpack a fast-moving object known as 1998 KY26 orbiting the Sun, UAP discussions, and the physics behind what …",
-      "url": "https://radio.foxnews.com/2026/11/21/were-all-going-to-die-neil-degrasse-tyson-on-space-mysteries-aliens-ai/",
-      "outlet": "Fox News",
-      "domain": "foxnews.com",
-      "author": null,
-      "publishedAt": "2026-11-21T23:51:03Z"
     }
   ]
 }

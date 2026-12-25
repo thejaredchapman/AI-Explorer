@@ -1,25 +1,9 @@
 {
-  "updatedAt": "2026-12-23T17:40:40.469Z",
+  "updatedAt": "2026-12-25T17:27:15.703Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Bhopal | Claude Code for Developers Workshop",
-          "start": "2026-12-25T12:00:00Z",
-          "allDay": false,
-          "city": "Bhopal",
-          "address": null,
-          "url": "https://luma.com/claude-ybzi"
-        },
-        {
-          "title": "Cairo | Claude for Everyone",
-          "start": "2026-12-25T12:00:00Z",
-          "allDay": false,
-          "city": "Cairo",
-          "address": null,
-          "url": "https://luma.com/claude-cairo-1"
-        },
         {
           "title": "Taipei | Claude Meetup: PR Salon",
           "start": "2026-12-26T06:00:00Z",
@@ -61,6 +45,14 @@
           "url": "https://luma.com/claude-y475"
         },
         {
+          "title": "Nairobi | Claude Impact Lab: Season Finale",
+          "start": "2026-12-31T14:00:00Z",
+          "allDay": false,
+          "city": "Nairobi",
+          "address": "Hackhouse Africa, Nairobi",
+          "url": "https://luma.com/claude-400p"
+        },
+        {
           "title": "Claude Community Bhopal: New Year Meetup 2027 🎉",
           "start": "2027-01-01T12:30:00Z",
           "allDay": false,
@@ -75,6 +67,14 @@
           "city": "Revenue Build Night",
           "address": "STATION Austin, 701 Brazos St, Austin, TX 78701, USA",
           "url": "https://luma.com/claude-o2ga"
+        },
+        {
+          "title": "Mumbai | Claude Build Day for College Builders",
+          "start": "2027-01-09T09:30:00Z",
+          "allDay": false,
+          "city": "Mumbai",
+          "address": null,
+          "url": "https://luma.com/claude-college-buildday"
         },
         {
           "title": "Boston | Claude Gov AI Impact Lab",
@@ -99,6 +99,14 @@
           "city": "Las Vegas",
           "address": null,
           "url": "https://luma.com/claude-qm28"
+        },
+        {
+          "title": "Budapest | Claude Meetup for Everyone",
+          "start": "2027-01-13T16:30:00Z",
+          "allDay": false,
+          "city": "Budapest",
+          "address": "CREATE26 Coworking, Budapest, Király u. 26, 1061 Hungary",
+          "url": "https://luma.com/claude-ueub"
         },
         {
           "title": "Düsseldorf | Build Your Content Machine with Claude Code – AI & KI-Workshop",
@@ -195,6 +203,14 @@
           "city": "Miyakonojo",
           "address": "Miyakonojo Wellness Koryu Plaza, Seminar Room B (都城市ウエルネス交流プラザ セミナールームB), 11-25 Kurahara-cho, Miyakonojo, Miyazaki 885-0051, Japan",
           "url": "https://luma.com/claude-6eyj"
+        },
+        {
+          "title": "Sapporo | Claude Hackathon",
+          "start": "2027-01-23T02:35:00Z",
+          "allDay": false,
+          "city": "Sapporo",
+          "address": "オープンイノベーションハブエンレイソウ, 8 Chome Kita 11 Jonishi, Kita Ward, Sapporo, Hokkaido 060-0811, Japan",
+          "url": "https://luma.com/claude-8ycg"
         },
         {
           "title": "Guadalajara | Claude Community x Improving: Build Day",

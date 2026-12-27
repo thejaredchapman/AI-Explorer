@@ -1,25 +1,9 @@
 {
-  "updatedAt": "2026-12-25T17:27:15.703Z",
+  "updatedAt": "2026-12-27T17:12:10.476Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Taipei | Claude Meetup: PR Salon",
-          "start": "2026-12-26T06:00:00Z",
-          "allDay": false,
-          "city": "Taipei",
-          "address": null,
-          "url": "https://luma.com/claude-taipei-13"
-        },
-        {
-          "title": "Istanbul | Claude Build Day: Game",
-          "start": "2026-12-26T10:00:00Z",
-          "allDay": false,
-          "city": "Istanbul",
-          "address": "StartGate, Maslak, Eski Büyükdere Cd. No:21, 34485 Sarıyer/İstanbul, Türkiye",
-          "url": "https://luma.com/claude-ekk6"
-        },
         {
           "title": "Bhopal | Claude Code Workshop",
           "start": "2026-12-27T12:00:00Z",
@@ -205,7 +189,7 @@
           "url": "https://luma.com/claude-6eyj"
         },
         {
-          "title": "Sapporo | Claude Hackathon",
+          "title": "Sapporo | Claude Workshop - Hackathon",
           "start": "2027-01-23T02:35:00Z",
           "allDay": false,
           "city": "Sapporo",

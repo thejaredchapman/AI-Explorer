@@ -3485,7 +3485,7 @@ export const llmModels: LlmModel[] = [
 ];
 
 // ── Data freshness ──
-export const dataAsOf = '2026-12-25';
+export const dataAsOf = '2026-12-27';
 
 // ── Incident: AI agents breach Hugging Face ──
 export const hfIncident = {

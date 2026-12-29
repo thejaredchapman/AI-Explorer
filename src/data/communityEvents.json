@@ -1,17 +1,9 @@
 {
-  "updatedAt": "2026-12-27T17:12:10.476Z",
+  "updatedAt": "2026-12-29T18:25:56.777Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Bhopal | Claude Code Workshop",
-          "start": "2026-12-27T12:00:00Z",
-          "allDay": false,
-          "city": "Bhopal",
-          "address": null,
-          "url": "https://luma.com/claude-27q4"
-        },
         {
           "title": "Taipei | Claude Meetup Year End Party",
           "start": "2026-12-30T10:30:00Z",
@@ -77,6 +69,14 @@
           "url": "https://luma.com/claude-k2kz"
         },
         {
+          "title": "Mumbai | Claude & Coffee Part 2: The Refill",
+          "start": "2027-01-10T04:30:00Z",
+          "allDay": false,
+          "city": "Mumbai",
+          "address": null,
+          "url": "https://luma.com/claude-coffee-mumbai"
+        },
+        {
           "title": "Las Vegas | Beginner Claude Workshop for Small Business",
           "start": "2027-01-13T01:30:00Z",
           "allDay": false,
@@ -110,14 +110,14 @@
         },
         {
           "title": "Kolkata | Claude Build Day",
-          "start": "2027-01-16T04:30:00Z",
+          "start": "2027-01-16T03:30:00Z",
           "allDay": false,
           "city": "Kolkata",
-          "address": null,
+          "address": "Kolkata, West Bengal, India",
           "url": "https://luma.com/claude-xrjz"
         },
         {
-          "title": "Fukuoka | Claude Workshop for Physical AI",
+          "title": "Fukuoka | Claude for Physical AI Workshop",
           "start": "2027-01-16T05:00:00Z",
           "allDay": false,
           "city": "Fukuoka",
@@ -309,14 +309,6 @@
           "url": "https://luma.com/claude-code-for-data-analytics"
         },
         {
-          "title": "Mexico City | Claude for Enterprise Governance",
-          "start": "2027-02-13T00:00:00Z",
-          "allDay": false,
-          "city": "Mexico City",
-          "address": "Mexico City, Mexico",
-          "url": "https://luma.com/claude-enterprise"
-        },
-        {
           "title": "京都｜Claude Code Workshop vol.2",
           "start": "2027-02-16T02:30:00Z",
           "allDay": false,
@@ -331,6 +323,14 @@
           "city": "London",
           "address": null,
           "url": "https://luma.com/claude-ont9"
+        },
+        {
+          "title": "Mexico City | Claude for Enterprise Governance",
+          "start": "2027-02-27T00:00:00Z",
+          "allDay": false,
+          "city": "Mexico City",
+          "address": "Mexico City, Mexico",
+          "url": "https://luma.com/claude-enterprise"
         },
         {
           "title": "Bogota | Claude Code Impact Lab | Human & AI Flourishing Challenge By: Young AI Leaders Bogota",

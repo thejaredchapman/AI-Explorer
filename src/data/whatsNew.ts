@@ -3,15 +3,13 @@
 // `area` is one of: 'Models', 'News & events', 'Guides & tools', 'Site'.
 import type { WhatsNewEntry } from '../types.ts';
 
-export const whatsNewSince = '2026-12-14';
+export const whatsNewSince = '2026-12-24';
 
 export const whatsNew: WhatsNewEntry[] = [
-  { date: '2026-12-21', area: 'Models', text: 'Claude Opus 5.6 ($4 / $20 per 1M tokens) and Claude Sonnet 5.6 ($2 / $10 per 1M tokens) added, both with 1M context.' },
-  { date: '2026-12-21', area: 'Models', text: 'Gemini Helium added ($1.50 / $7.50 per 1M tokens, 1M context).' },
-  { date: '2026-12-21', area: 'Models', text: 'Gemini 4 Argon is now marked retired; its December 15 shutdown has passed and Gemini 4 Carbon replaces it.' },
-  { date: '2026-12-21', area: 'Models', text: 'Claude Opus 4.5 and Claude Sonnet 4.5 now point to Claude Opus 5.6 and Claude Sonnet 5.6 as their replacements.' },
-  { date: '2026-12-17', area: 'News & events', text: 'AI news is now summarized by topic across more outlets, and the news panel has a new title.' },
-  { date: '2026-12-17', area: 'News & events', text: 'The deprecation list is capped to the most relevant entries, and past-due deprecations show as retired.' },
-  { date: '2026-12-17', area: 'News & events', text: 'A weekly news summary and model deprecation notices were added to the news section.' },
-  { date: '2026-12-15', area: 'News & events', text: 'Headlines and community events refreshed every two days.' },
+  { date: '2026-12-31', area: 'Models', text: 'Mercury 3 added ($0.20 / $0.70 per 1M tokens, 1M context).' },
+  { date: '2026-12-31', area: 'Models', text: 'Grok 4.3 ($1.25 / $2.50 per 1M tokens, 1M context) and Grok Build 0.1 ($1 / $2 per 1M tokens, 256K context) added.' },
+  { date: '2026-12-31', area: 'Models', text: 'Mercury 2 max output raised from 8K to 50K tokens.' },
+  { date: '2026-12-31', area: 'Models', text: 'DeepSeek-V4.1-Flash is now served by version DeepSeek-V4.1-Flash-1214.' },
+  { date: '2026-12-31', area: 'Models', text: 'A Jamba model is now marked retired.' },
+  { date: '2026-12-31', area: 'News & events', text: 'Headlines and community events refreshed every two days.' },
 ];

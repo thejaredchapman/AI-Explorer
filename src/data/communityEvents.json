@@ -1,25 +1,9 @@
 {
-  "updatedAt": "2026-12-29T18:25:56.777Z",
+  "updatedAt": "2026-12-31T18:20:04.287Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Taipei | Claude Meetup Year End Party",
-          "start": "2026-12-30T10:30:00Z",
-          "allDay": false,
-          "city": "Taipei",
-          "address": null,
-          "url": "https://luma.com/claude-u287"
-        },
-        {
-          "title": "Claude Community Bhopal - Year End Meetup",
-          "start": "2026-12-30T13:00:00Z",
-          "allDay": false,
-          "city": null,
-          "address": null,
-          "url": "https://luma.com/claude-y475"
-        },
         {
           "title": "Nairobi | Claude Impact Lab: Season Finale",
           "start": "2026-12-31T14:00:00Z",
@@ -35,6 +19,14 @@
           "city": null,
           "address": null,
           "url": "https://luma.com/claude-7zj4"
+        },
+        {
+          "title": "Istanbul | Claude Show Your Project Night",
+          "start": "2027-01-05T15:30:00Z",
+          "allDay": false,
+          "city": "Istanbul",
+          "address": "QNBEYOND, Esentepe Mahallesi Eski Büyükdere Caddesi Kristal Kule Binası, Esentepe, B Blok No:215, 34394 Şişli/İstanbul, Türkiye",
+          "url": "https://luma.com/claude-4wno"
         },
         {
           "title": "Revenue Build Night | Claude Community x Big Sister | Jan 5",
@@ -77,6 +69,14 @@
           "url": "https://luma.com/claude-coffee-mumbai"
         },
         {
+          "title": "Taipei | Claude Meetup",
+          "start": "2027-01-12T11:00:00Z",
+          "allDay": false,
+          "city": "Taipei",
+          "address": null,
+          "url": "https://luma.com/claude-taipei"
+        },
+        {
           "title": "Las Vegas | Beginner Claude Workshop for Small Business",
           "start": "2027-01-13T01:30:00Z",
           "allDay": false,
@@ -101,6 +101,14 @@
           "url": "https://luma.com/claude-ecot"
         },
         {
+          "title": "Seattle | Claude Conversation: Women Building with AI",
+          "start": "2027-01-15T02:00:00Z",
+          "allDay": false,
+          "city": "Seattle",
+          "address": "The SWELL at SURF Incubator, 999 3rd Ave Ste 700, Seattle, WA 98104, USA",
+          "url": "https://luma.com/claude-convo"
+        },
+        {
           "title": "Kagoshima | Claude Workshop",
           "start": "2027-01-16T01:00:00Z",
           "allDay": false,
@@ -113,7 +121,7 @@
           "start": "2027-01-16T03:30:00Z",
           "allDay": false,
           "city": "Kolkata",
-          "address": "Kolkata, West Bengal, India",
+          "address": "Offbeat CCU | TopCat CCU, 36/F, Topsia Rd, Panchanna Pally, Topsia, Kolkata, West Bengal 700039, India",
           "url": "https://luma.com/claude-xrjz"
         },
         {
@@ -139,6 +147,14 @@
           "city": null,
           "address": null,
           "url": "https://luma.com/claude-7ju4"
+        },
+        {
+          "title": "Madrid | Claude Workshop",
+          "start": "2027-01-20T17:30:00Z",
+          "allDay": false,
+          "city": "Madrid",
+          "address": null,
+          "url": "https://luma.com/claude-jerl"
         },
         {
           "title": "Melbourne | Claude After Hours: CyberSecurity Edition",
@@ -277,12 +293,28 @@
           "url": "https://luma.com/claude-j1l2"
         },
         {
+          "title": "San Francisco | Claude Impact Lab for Nonprofits",
+          "start": "2027-01-29T17:00:00Z",
+          "allDay": false,
+          "city": "San Francisco",
+          "address": null,
+          "url": "https://luma.com/claude-8l79"
+        },
+        {
           "title": "Tokyo | Claude Meetup x Healthcare",
           "start": "2027-01-30T09:00:00Z",
           "allDay": false,
           "city": "Tokyo",
           "address": "Roppongi, Tokyo (exact venue shared with approved guests)",
           "url": "https://luma.com/claude-zked"
+        },
+        {
+          "title": "Surat | Claude For Everyone Meetup",
+          "start": "2027-02-06T10:30:00Z",
+          "allDay": false,
+          "city": "Surat",
+          "address": null,
+          "url": "https://luma.com/claude-surat"
         },
         {
           "title": "Melbourne | Claude Impact Lab",

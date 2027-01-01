@@ -1,17 +1,9 @@
 {
-  "updatedAt": "2026-12-31T18:20:04.287Z",
+  "updatedAt": "2027-01-01T18:40:05.245Z",
   "daysAhead": 120,
   "calendars": {
     "claude": {
       "events": [
-        {
-          "title": "Nairobi | Claude Impact Lab: Season Finale",
-          "start": "2026-12-31T14:00:00Z",
-          "allDay": false,
-          "city": "Nairobi",
-          "address": "Hackhouse Africa, Nairobi",
-          "url": "https://luma.com/claude-400p"
-        },
         {
           "title": "Claude Community Bhopal: New Year Meetup 2027 🎉",
           "start": "2027-01-01T12:30:00Z",
@@ -149,10 +141,10 @@
           "url": "https://luma.com/claude-7ju4"
         },
         {
-          "title": "Madrid | Claude Workshop",
+          "title": "Workshop — Build your second brain with Claude",
           "start": "2027-01-20T17:30:00Z",
           "allDay": false,
-          "city": "Madrid",
+          "city": null,
           "address": null,
           "url": "https://luma.com/claude-jerl"
         },
